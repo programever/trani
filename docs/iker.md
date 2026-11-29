@@ -23,6 +23,7 @@ What the plan knows about Iker, as of 22 October 2026. Iker asked on
 
 | Date | Race | Distance | Climb | Time | Rank |
 |---|---|---|---|---|---|
+| 2026-11-29 | Đồng Nai Marathon (road, 6-7 hills) | 42 km | hills | 4:18:39 | 119 of 225 ranked, age group 61st |
 | 2026-10-17 | Dinh Harvest Flowers 40K, Núi Dinh | 40 km | about 2000 m | 9:19:07 | 70th, age group 21st |
 | 2026-08-29 | Harvest Moon Breaking 50K, Núi Dinh (start at night) | 50 km | 2865 m | 12:45:28 | 68 of 162 |
 | 2026-07-25 | Kiss the Rain 40K, Núi Dinh | 40 km | 1900 m | 7:02:24 | 22 of 183 |
@@ -32,6 +33,12 @@ What the plan knows about Iker, as of 22 October 2026. Iker asked on
 
 Times from the finisher certificates and the UTMB page. Races by Trail
 Station are listed on https://tikpik.vn/events/ .
+
+## Next goal after the 65 km race
+
+- March 2027: DUT (Dalat Ultra Trail), 110 km (Iker, 2026-11-29). The exact
+  date, the climb and the time limit are not known yet. The plan after
+  27 December 2026 must lead to this race.
 
 ## What this means for the plan
 
