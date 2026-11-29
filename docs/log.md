@@ -35,6 +35,9 @@ are listed here only when Alpha copies them in.
   the left thigh. Iker can lift the knee. Alpha said it is more likely the
   long front thigh muscle (it runs from the hip to the knee) than a tendon,
   and gave the signs that need a doctor.
+- Then Iker said: sitting down and standing up is ok, but Iker cannot lift
+  the leg higher than the knee, and walking also hurts. Alpha said: no running
+  until a doctor checks it, because pain when walking is one of the signs.
 
 ## 2026-11-27 (Friday)
 
