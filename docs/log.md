@@ -41,6 +41,7 @@ are listed here only when Alpha copies them in.
 - Iker can stand on the left leg alone. Alpha said this is a good sign: a
   muscle strain in the groin or thigh is more likely than a cracked bone.
   Still no running while walking hurts.
+- Walking on the toes hurts less than normal walking.
 
 ## 2026-11-27 (Friday)
 
