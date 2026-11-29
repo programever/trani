@@ -105,6 +105,10 @@ are listed here only when Alpha copies them in.
   in the groin fold, at most about 8 hours per patch, no heat on top, no "hot"
   type in the first 2 days. The patch only makes the pain smaller, it does not
   heal the muscle, so the rule stays: no running while walking hurts.
+- Iker's pack is the normal Salonpas (green and blue, Hisamitsu Vietnam), the
+  right type. The groin has a spot of rubbed, broken skin from the race. Alpha
+  said: no patch on or near that spot; if the pain is right there, use ice
+  wrapped in a towel instead, and keep the broken skin clean and dry.
 
 ## 2026-11-27 (Friday)
 
