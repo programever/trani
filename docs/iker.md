@@ -53,6 +53,11 @@ Station are listed on https://tikpik.vn/events/ .
   - The hardest time limit is CP10: 50 km in 9 hours at night, about
     10:45 per km with stops. Iker did 10.5 min/km only once (July 2026).
   - Iker, 2026-11-29: the preparation for DUT starts in February 2027.
+  - Effort compared (km + climb in m / 100): Núi Dinh 65 km with about 3500 m
+    is about 100; DUT to CP13 (km 78, 2598 m) is about 104; all of DUT is about
+    154. So Iker is right that Núi Dinh 65 is like the first 80 km of DUT. Núi
+    Dinh is rockier, steeper and hot; Đà Lạt is cooler, more runnable, at night
+    and higher up.
 
 ## What this means for the plan
 
