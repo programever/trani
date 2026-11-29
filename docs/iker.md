@@ -52,6 +52,7 @@ Station are listed on https://tikpik.vn/events/ .
     Harvest Moon 50K (29 Aug 2026) and the 65 km of 27 Dec 2026 both count.
   - The hardest time limit is CP10: 50 km in 9 hours at night, about
     10:45 per km with stops. Iker did 10.5 min/km only once (July 2026).
+  - Iker, 2026-11-29: the preparation for DUT starts in February 2027.
 
 ## What this means for the plan
 
