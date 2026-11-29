@@ -53,6 +53,7 @@ are listed here only when Alpha copies them in.
   thigh, just under the underwear line. Alpha said: this is where the hip
   flexor muscles (the muscles that lift the knee) are. It fits a tired,
   strained hip flexor.
+- Pressing on the spot does not hurt at all. Alpha said: a good sign, no tear is likely.
 
 ## 2026-11-27 (Friday)
 
