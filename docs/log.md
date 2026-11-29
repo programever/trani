@@ -35,6 +35,10 @@ are listed here only when Alpha copies them in.
   Heart rate about 155-166 until km 33, highest 180 at the end. Steps 180 per
   minute, ground contact time 218 ms and bounce 7.7 cm stayed the same until
   km 33: the running form held. Without the pain, Alpha estimates about 4:05.
+- Food and salt in the race: salt and one gel at the start, then again every
+  5 km (about every 30 minutes, about 9 times). Alpha said this is a normal,
+  safe amount, and it worked: no cramp. For Núi Dinh, count by time, not by
+  km, because mountain km are slow.
 - No cramp. At km 33 Iker felt a pain like a tendon pain in the front of the
   left thigh. Iker still finished.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
