@@ -34,6 +34,11 @@ are listed here only when Alpha copies them in.
   disqualified (each missed at least one checkpoint) and 3 did not finish.
   So Iker is 119 of 225 runners with a place. The "260 did not finish" Iker
   read first was not right.
+- Iker says the pain was terrible, but Iker did not want to stop. Iker thinks
+  the cause is running down the hills too fast, sometimes at 4:00 per km.
+  Alpha agrees this is likely: fast downhill loads the front thigh muscle
+  very hard. For Núi Dinh: short, light steps downhill, and leg strength
+  work for going down (only after the leg heals). Not added to the plan yet.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
