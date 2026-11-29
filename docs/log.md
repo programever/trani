@@ -28,7 +28,12 @@ are listed here only when Alpha copies them in.
   2026). The goal of 4 hours was not reached.
 - Official result (Dong Nai Marathon, certificate): 4:18:39. Place 119 of 360
   overall, 109 among men, 61 in the age group 30-45. Iker is sad about the place.
-- 260 more runners did not finish or were disqualified, so about 620 started.
+- Alpha checked the 42 km results on accessrace.com (results not yet final):
+  353 signed up. 50 did not start, so 303 started. 254 finished: 225 with a
+  place (the slowest 5:34:31) and 29 finished later without a place. 46 were
+  disqualified (each missed at least one checkpoint) and 3 did not finish.
+  So Iker is 119 of 225 runners with a place. The "260 did not finish" Iker
+  read first was not right.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
