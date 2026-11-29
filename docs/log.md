@@ -100,6 +100,11 @@ are listed here only when Alpha copies them in.
   flexor muscles (the muscles that lift the knee) are. It fits a tired,
   strained hip flexor.
 - Pressing on the spot does not hurt at all. Alpha said: a good sign, no tear is likely.
+- Iker asked if a Salonpas patch on the groin is ok. Alpha said yes, the
+  normal cool type: on clean, dry skin with no rubbed or broken skin, not deep
+  in the groin fold, at most about 8 hours per patch, no heat on top, no "hot"
+  type in the first 2 days. The patch only makes the pain smaller, it does not
+  heal the muscle, so the rule stays: no running while walking hurts.
 
 ## 2026-11-27 (Friday)
 
