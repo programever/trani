@@ -38,7 +38,16 @@ are listed here only when Alpha copies them in.
   the cause is running down the hills too fast, sometimes at 4:00 per km.
   Alpha agrees this is likely: fast downhill loads the front thigh muscle
   very hard. For Núi Dinh: short, light steps downhill, and leg strength
-  work for going down (only after the leg heals). Not added to the plan yet.
+  work for going down (only after the leg heals).
+- Iker asked for a downhill plan. Alpha added it the same day:
+  - Home session A (Wednesdays 2, 9 and 16 December): a new exercise, the slow
+    step down from a stair (lower in 4 seconds), with a video.
+  - Steady stairs (Thursdays 3, 10 and 17 December): every way down is downhill
+    practice: short, quick, light steps.
+  - Núi Dinh (6 December) and race day: new notes on how to go down without
+    hurting the front thigh.
+  - Wednesday 2 December: if the left front thigh still hurts, skip the leg
+    exercises and do only core.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average

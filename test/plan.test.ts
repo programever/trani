@@ -185,7 +185,7 @@ test('mountain days by day, night runs in the park, the lighter weeks (Iker, 202
   assert.doesNotMatch(textOf(dayOf('2026-11-27')), /Nhón gót/);
   assert.equal(dayOf('2026-12-01').title, 'Chạy dễ 30 phút', 'no stair intervals after the marathon');
   const wed = R.generate('2026-12-02');
-  if (wed.type === 'weekday') assert.deepEqual(wed.pm, { kind: 'homeA', sets: 2, note: 'Tuần sau marathon: mỗi bài bớt 1 hiệp.' });
+  if (wed.type === 'weekday') assert.deepEqual(wed.pm, { kind: 'homeA', sets: 2, note: 'Tuần sau marathon: mỗi bài bớt 1 hiệp. Đùi trước trái còn đau thì bỏ các bài chân, chỉ làm core.' });
   assert.match(dayOf('2026-12-06').title, /Núi Dinh 6 - 7 tiếng/);
   assert.equal(dayOf('2026-12-20').title, 'Chạy dài 1 tiếng 30 phút', 'one week before the race');
   assert.match(dayOf('2026-11-17').title, /5 lần x 3 phút/, 'week 4 is lighter');
@@ -386,4 +386,12 @@ test('every exercise has a video, and every video is used (Iker, 2026-10-22)', (
     assert.ok(v.name && v.by && v.note.startsWith('Xem:'), v.name);
   }
   assert.ok(P.RACE_TAB_FROM < P.RACE && P.daysBetween(P.RACE_TAB_FROM, P.RACE) === 6, 'the race tab from the Monday of the race week');
+});
+
+test('downhill training starts after the marathon (Iker, 2026-11-29)', () => {
+  const names = (k: P.DayKey) => stepsOf(dayOf(k)).map(x => x.name);
+  assert.ok(!names('2026-11-11').includes('Bước xuống bậc chậm'), 'not in the leg sessions before the marathon');
+  assert.ok(names('2026-12-09').includes('Bước xuống bậc chậm'), 'session A has the slow step down');
+  assert.ok(names('2026-12-03').includes('Lượt xuống: tập đổ dốc'), 'the steady stairs train the way down');
+  assert.match(textOf(dayOf('2026-12-06')), /không đẩy thêm/, 'the mountain day says how to go down');
 });

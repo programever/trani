@@ -214,7 +214,7 @@ function hardSundayDay(date: P.DayKey, week: string, w: Week): P.Recipe | null {
     case '2026-12-01': return { date, week, type: 'weekday', title: 'Chạy dễ 30 phút', am: null,
       pm: { kind: 'run', min: 30, note: 'Hai ngày sau marathon: chỉ chạy dễ, không leo cầu thang biến tốc.' } };
     case '2026-12-02': return { date, week, type: 'weekday', am: { run: w.amMin },
-      pm: { kind: 'homeA', sets: w.sets - 1, note: 'Tuần sau marathon: mỗi bài bớt 1 hiệp.' } };
+      pm: { kind: 'homeA', sets: w.sets - 1, note: 'Tuần sau marathon: mỗi bài bớt 1 hiệp. Đùi trước trái còn đau thì bỏ các bài chân, chỉ làm core.' } };
     default: return null;
   }
 }

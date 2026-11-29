@@ -6,7 +6,7 @@
 export type VideoKey =
   | 'plank' | 'side' | 'deadbug' | 'birddog' | 'bridge' | 'bandbridge'
   | 'stepup' | 'split' | 'bandsquat' | 'sidewalk' | 'calf'
-  | 'bentcalf';
+  | 'bentcalf' | 'stepdown';
 
 /** id: the YouTube video id. name: the exercise as the plan calls it. by: the channel. note: what to look at. */
 export interface Video { id: string; name: string; by: string; note: string }
@@ -23,12 +23,13 @@ export const VIDEOS: Record<VideoKey, Video> = {
   bandsquat: { id: 'GiHdZ518VIE', name: 'Squat với dây dài', by: 'Horton Barbell', note: 'Xem: đứng lên dây, ngồi xuống như ngồi ghế, lưng thẳng, ngực mở.' },
   sidewalk: { id: 'M5uxEQH5BUM', name: 'Bước ngang với dây ngắn', by: 'NASM', note: 'Xem: dây trên gối, hơi khuỵu gối, bước ngang, dây luôn căng.' },
   calf: { id: 'OgVFFGsVOxk', name: 'Nhón gót một chân trên bậc thang', by: 'Mountain Ridge Physical Therapy', note: 'Xem: nửa bàn chân trên mép bậc, nhón lên cao, hạ chậm xuống thấp hơn bậc.' },
+  stepdown: { id: '7f2--gOtZu0', name: 'Bước xuống bậc chậm', by: 'Advanced Clinical Physiotherapy', note: 'Xem: đứng một chân trên bậc, hạ chân kia xuống thật chậm, gối trên hướng theo mũi chân.' },
   bentcalf: { id: '4i53Hkh1rdY', name: 'Nhón gót gối gập', by: 'Rehab My Patient', note: 'Xem: gối hơi gập và giữ gập suốt bài, nhón lên rồi hạ chậm.' },
 };
 
 /** The order on the tab: the core first, then the legs (session A), then the calves (session B). */
 export const GROUPS: readonly { name: string; keys: readonly VideoKey[] }[] = [
   { name: 'Core', keys: ['plank', 'side', 'deadbug', 'birddog', 'bridge', 'bandbridge'] },
-  { name: 'Bài ở nhà A: chân', keys: ['stepup', 'split', 'bandsquat', 'sidewalk', 'calf'] },
+  { name: 'Bài ở nhà A: chân', keys: ['stepup', 'split', 'stepdown', 'bandsquat', 'sidewalk', 'calf'] },
   { name: 'Bài ở nhà B: bắp chân', keys: ['bentcalf'] },
 ];

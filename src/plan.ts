@@ -233,6 +233,15 @@ const STAIRS_HOW = [
   'Tay đánh mạnh theo nhịp chân, như khi chống gậy.',
   'Xuống: đi từng bậc, nhẹ nhàng, nhìn bậc. Không nhảy, để giữ gối.',
 ];
+/** Downhill training starts after the marathon of 29 Nov: Iker hurt the front of the left thigh at km 33, after
+ *  running down the hills too fast, sometimes at 4:00 per km (Iker, 2026-11-29: "Lên kế hoạch tập downhill"). */
+export const DOWNHILL_FROM: DayKey = '2026-12-02';
+const DOWNHILL_STAIRS = [
+  'Mỗi lượt xuống là một lần tập đổ dốc. Xuống bằng chân, không bằng gối.',
+  'Bước ngắn, nhanh và nhẹ. Đặt chân ngay dưới người, không vươn chân ra xa.',
+  'Gối hơi gập khi chân chạm bậc. Nghe tiếng chân: càng nhỏ càng đúng.',
+  'Đùi trước trái đau nhói: dừng phần xuống nhanh, chỉ đi xuống từng bậc.',
+];
 const COOL_DOWN = ['Đi bộ chậm.', 'Giãn bắp chân và đùi trước, mỗi bên 30 giây.'];
 
 function intervals(reps: number, work: number): Item {
@@ -249,7 +258,7 @@ function intervals(reps: number, work: number): Item {
   };
 }
 
-function steady(min: number, pack: number, easy = false): Item {
+function steady(min: number, pack: number, easy = false, key: DayKey = '2026-01-01'): Item {
   const level = easy ? 'dễ (Z2)' : 'vừa (Z3)';
   const steps: Step[] = [
     { name: 'Khởi động', dose: '5 phút', note: ['Lên xuống cầu thang thật nhẹ.'] },
@@ -259,6 +268,7 @@ function steady(min: number, pack: number, easy = false): Item {
       '1 tầng 20 bậc cao khoảng 3 mét. 45 phút là khoảng 70 - 80 lượt.',
     ] },
   ];
+  if (key >= DOWNHILL_FROM) steps.push({ name: 'Lượt xuống: tập đổ dốc', note: DOWNHILL_STAIRS });
   if (pack) {
     steps.push({ name: `Đeo ba lô chạy trail có ${pack} chai nước`, note: [
       `Khoảng ${pack} kg.`, 'Giống ngày đua, vì trong giải bạn cũng đeo ba lô.', 'Chỉnh dây ba lô cho chặt, để ba lô không lắc.',
@@ -286,6 +296,14 @@ const SPLIT_SQUAT = [
   'Gối chân trước hướng theo mũi chân, không đổ vào trong. Lưng thẳng.',
   'Mỏi đùi trước và mông của chân trước là đúng. Hạ chậm giúp đùi trước chịu được đổ dốc lâu.',
   'Dễ hơn: hạ ít hơn, hoặc một tay vịn tường.',
+];
+const STEP_DOWN = [
+  'Đứng một chân trên bậc thang thứ nhất, chân kia thả ra ngoài mép bậc. Tay vịn nhẹ tường.',
+  'Gập gối chân trên, hạ chân kia xuống thật chậm, đếm 4 giây, đến khi gót chạm nhẹ sàn.',
+  'Không dồn sức xuống chân dưới. Đứng thẳng lên lại bằng chân trên.',
+  'Gối chân trên hướng theo mũi chân, không đổ vào trong. Hông ngang.',
+  'Bài này tập đúng việc đùi trước làm khi đổ dốc: giữ lực trong lúc gối gập dần.',
+  'Đau ở bẹn hoặc đùi trước: bậc thấp hơn, hoặc bỏ bài này hôm đó.',
 ];
 const BAND_SQUAT = [
   'Đứng lên giữa dây dài, hai chân rộng bằng vai. Hai tay giữ hai đầu dây ở ngang vai.',
@@ -315,6 +333,7 @@ function homeA(sets: number, key: DayKey): Step[] {
     { name: 'Khởi động', dose: '5 phút', note: ['Lên xuống cầu thang thật nhẹ nhàng 3 phút.', 'Xoay hông, xoay gối, xoay cổ chân, mỗi chỗ 10 vòng.'] },
     { name: 'Bước lên bậc (Step-up)', dose: `${sets} x 12 mỗi chân`, note: STEP_UP, video: 'stepup' },
     { name: 'Bulgarian Split Squat', dose: `${sets} x 10 mỗi chân`, note: SPLIT_SQUAT, video: 'split' },
+    ...(key >= DOWNHILL_FROM ? [{ name: 'Bước xuống bậc chậm', dose: `${sets} x 8 mỗi chân`, note: STEP_DOWN, video: 'stepdown' as const }] : []),
     { name: 'Squat với dây dài', dose: `${sets} x 15`, note: BAND_SQUAT, video: 'bandsquat' },
     { name: 'Bước ngang với dây ngắn', dose: `${sets} lần x 10 bước mỗi bên`, note: SIDE_WALK, video: 'sidewalk' },
     { name: 'Nhón gót một chân trên bậc thang', dose: `${sets} x 12 mỗi chân`, note: CALF, video: 'calf' },
@@ -396,7 +415,12 @@ const mountain = (hours: string): Item => ({
       'Cắm gậy gần chân, ngang hoặc hơi trước bàn chân. Không vươn gậy ra xa.',
       'Đẩy bằng cả lưng và thân người, không chỉ bằng tay.',
     ] },
-    { name: 'Đổ dốc nhanh nhưng kiểm soát', note: ['Bước ngắn và nhanh. Nhìn trước vài mét.', 'Không chạy hết tốc, để giữ sức cho đùi trước.'] },
+    { name: 'Đổ dốc: giữ đùi trước', note: [
+      'Bước ngắn, nhanh và nhẹ. Đặt chân ngay dưới người, không vươn chân ra xa. Nhìn trước vài mét.',
+      'Để dốc kéo người đi, không đẩy thêm. Đổ dốc nhanh chỉ được vài phút, nhưng làm hỏng đùi trước cho cả phần sau.',
+      'Dốc đứng: dùng gậy để đỡ, đi bộ nhanh xuống cũng được.',
+      'Marathon 29/11: đổ dốc tới 4:00 mỗi km làm đùi trước trái đau từ km 33. Không lặp lại.',
+    ] },
     { name: 'Không về sớm', note: ['Giải kết thúc vào buổi trưa nắng.', '1 - 2 tiếng cuối trong nắng là có mục đích: tập cho quen.', 'Đội nón, uống nhiều hơn, dội nước lên đầu và gáy.'] },
     ...EAT_DRINK,
   ],
@@ -601,7 +625,7 @@ export function raceDay(): Day {
         { time: 'Mỗi giờ', tag: 'eat', text: 'Uống theo cơn khát, khoảng 400 - 600 ml. 1 viên điện giải mỗi giờ, 2 viên khi trời nóng.' },
         { time: 'Giờ 3 - 5', tag: 'care', text: 'Chuột rút hay đến ở giờ thứ 5. Từ giờ thứ 3: chậm lại một chút, bước ngắn hơn khi leo, ăn và uống muối đều.' },
         { time: 'Chuột rút', tag: 'care', text: 'Đi chậm lại, bước ngắn hơn, ăn và uống. Giãn nhẹ cơ đó 20 - 30 giây, rồi đi tiếp thật chậm. Đừng dừng lại quá lâu.' },
-        { time: 'Nửa sau', tag: 'train', text: 'Còn khỏe thì tăng dần. Đổ dốc nhanh nhưng không hết tốc, để giữ đùi trước.' },
+        { time: 'Nửa sau', tag: 'train', text: 'Còn khỏe thì tăng dần. Đổ dốc bước ngắn và nhẹ, không đẩy thêm, để giữ đùi trước.' },
         { time: 'Trưa', tag: 'care', text: 'Từ 11 giờ trời nắng. Đội nón, uống nhiều hơn, dội nước lên đầu và gáy ở trạm.' },
       ] },
       { name: 'Sau khi về đích', items: [
@@ -631,7 +655,7 @@ function pmItem(pm: Pm, key: DayKey): Item {
   switch (pm.kind) {
     case 'intervals': return intervals(pm.reps, pm.work);
     case 'homeA': return { time: '17:45', tag: 'train', text: 'Bài ở nhà A: chân và core (khoảng 45 phút).', steps: homeA(pm.sets, key), note: pm.note };
-    case 'steady': return steady(pm.min, pm.pack, pm.easy ?? false);
+    case 'steady': return steady(pm.min, pm.pack, pm.easy ?? false, key);
     case 'homeB': return {
       time: '17:45', tag: 'train',
       text: pm.legs ? 'Bài ở nhà B: bắp chân và core, để chống chuột rút (khoảng 30 phút).' : 'Bài ở nhà B: chỉ core, tập nhẹ.',
