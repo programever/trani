@@ -247,7 +247,7 @@ const COOL_DOWN = ['Đi bộ chậm.', 'Giãn bắp chân và đùi trước, m�
 function intervals(reps: number, work: number, key: DayKey = '2026-01-01'): Item {
   // From 2 Dec the way down is controlled downhill running, not a slow walk (Iker, 2026-11-29: up and down in one session).
   const rest: Step = key >= DOWNHILL_FROM
-    ? { name: 'Sau mỗi lần: chạy xuống có kiểm soát', dose: '2 phút', note: [...DOWNHILL_STAIRS.slice(1), 'Xuống nhẹ thì tim vẫn chậm lại. Đến dưới thì đi bộ cho đủ 2 phút.', 'Uống vài ngụm nước.'] }
+    ? { name: 'Nghỉ sau mỗi lần: chạy xuống có kiểm soát', dose: '2 phút', note: [...DOWNHILL_STAIRS.slice(1), 'Xuống nhẹ thì tim vẫn chậm lại. Đến dưới thì đi bộ cho đủ 2 phút.', 'Uống vài ngụm nước.'] }
     : { name: 'Nghỉ sau mỗi lần', dose: '2 phút', note: ['Đi bộ chậm hoặc đứng thở.', 'Uống vài ngụm nước.'] };
   return {
     time: '17:45', tag: 'train', text: `Leo dốc biến tốc trên cầu thang: ${reps} lần x ${work} phút.`,
