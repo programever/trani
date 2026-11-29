@@ -58,6 +58,13 @@ Station are listed on https://tikpik.vn/events/ .
     154. So Iker is right that Núi Dinh 65 is like the first 80 km of DUT. Núi
     Dinh is rockier, steeper and hot; Đà Lạt is cooler, more runnable, at night
     and higher up.
+  - What Núi Dinh 65 must show for DUT (Alpha, 2026-11-29, effort = km +
+    climb/100): the hard limit is CP10, about 70 effort km in 9 hours (about
+    7:40 min per effort km). Past races: July 40K 7:09, October 40K 9:19,
+    Harvest Moon 50K 9:44 min per effort km. Targets for 27 Dec: about 13 hours
+    or less and km 45 by about 9 hours = confident; 13-14 hours = possible but
+    tight at CP10; over 14 hours = CP10 is a real risk. Also no cramp, no
+    injury, strong last hours.
 
 ## What this means for the plan
 
