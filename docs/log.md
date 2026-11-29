@@ -49,6 +49,10 @@ are listed here only when Alpha copies them in.
 - After sitting for 5 minutes, Iker can lift the left knee again.
 - The most pain is in the left groin, at the top of the thigh. In Iker's photo
   Alpha saw no swelling and no bruise.
+- When Iker lifts the knee, the pain is at the top middle of the front of the
+  thigh, just under the underwear line. Alpha said: this is where the hip
+  flexor muscles (the muscles that lift the knee) are. It fits a tired,
+  strained hip flexor.
 
 ## 2026-11-27 (Friday)
 
