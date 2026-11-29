@@ -36,9 +36,22 @@ Station are listed on https://tikpik.vn/events/ .
 
 ## Next goal after the 65 km race
 
-- March 2027: DUT (Dalat Ultra Trail), 110 km (Iker, 2026-11-29). The exact
-  date, the climb and the time limit are not known yet. The plan after
-  27 December 2026 must lead to this race.
+- DUT (Dalat Ultra Trail) 2027, 110 km "The Star" (Iker, 2026-11-29). The plan
+  after 27 December 2026 must lead to this race. Facts from the race page
+  (https://vietnammtbseries.com/vi/event/dalat-ultra-trail-2027), map of
+  13 October 2026:
+  - Start Friday 19 March 2027 at 20:00, Thung Lũng Tình Yêu, Đà Lạt. Most of
+    the first night is in the dark and cold (height 1200-2100 m).
+  - 110.5 km, 4348 m of climb, 4290 m down. Highest point Lang Biang, 2104 m,
+    at about km 97-100.
+  - Time limits (leave the checkpoint before): CP10 (km 50.3) 05:00, after
+    9 hours, with 2018 m of climb; CP12 (km 68.6) 09:00; CP15 (km 94.5) 18:00;
+    finish 22:00 on 20 March (26 hours).
+  - Drop bag at CP10. Main aid stations: CP8, CP10, CP15.
+  - Entry rule: one trail race of 42 km or more in the year before the race.
+    Harvest Moon 50K (29 Aug 2026) and the 65 km of 27 Dec 2026 both count.
+  - The hardest time limit is CP10: 50 km in 9 hours at night, about
+    10:45 per km with stops. Iker did 10.5 min/km only once (July 2026).
 
 ## What this means for the plan
 
