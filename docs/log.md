@@ -38,6 +38,9 @@ are listed here only when Alpha copies them in.
 - Then Iker said: sitting down and standing up is ok, but Iker cannot lift
   the leg higher than the knee, and walking also hurts. Alpha said: no running
   until a doctor checks it, because pain when walking is one of the signs.
+- Iker can stand on the left leg alone. Alpha said this is a good sign: a
+  muscle strain in the groin or thigh is more likely than a cracked bone.
+  Still no running while walking hurts.
 
 ## 2026-11-27 (Friday)
 
