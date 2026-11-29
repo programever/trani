@@ -42,6 +42,10 @@ are listed here only when Alpha copies them in.
   muscle strain in the groin or thigh is more likely than a cracked bone.
   Still no running while walking hurts.
 - Walking on the toes hurts less than normal walking.
+- Moving the left leg back and stretching the front of the hip makes the pain
+  go away for a while. After some walking it comes back. Alpha said: this
+  looks like a tight, tired muscle more than a torn one. Gentle stretching
+  is ok, never into pain.
 
 ## 2026-11-27 (Friday)
 
