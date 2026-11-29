@@ -393,5 +393,7 @@ test('downhill training starts after the marathon (Iker, 2026-11-29)', () => {
   assert.ok(!names('2026-11-11').includes('Bước xuống bậc chậm'), 'not in the leg sessions before the marathon');
   assert.ok(names('2026-12-09').includes('Bước xuống bậc chậm'), 'session A has the slow step down');
   assert.ok(names('2026-12-03').includes('Lượt xuống: tập đổ dốc'), 'the steady stairs train the way down');
+  assert.ok(names('2026-12-08').includes('Sau mỗi lần: chạy xuống có kiểm soát'), 'stair intervals: up hard, down controlled');
+  assert.ok(names('2026-11-17').includes('Nghỉ sau mỗi lần'), 'old interval days keep the walk down');
   assert.match(textOf(dayOf('2026-12-06')), /không đẩy thêm/, 'the mountain day says how to go down');
 });

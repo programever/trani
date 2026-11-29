@@ -244,14 +244,18 @@ const DOWNHILL_STAIRS = [
 ];
 const COOL_DOWN = ['Đi bộ chậm.', 'Giãn bắp chân và đùi trước, mỗi bên 30 giây.'];
 
-function intervals(reps: number, work: number): Item {
+function intervals(reps: number, work: number, key: DayKey = '2026-01-01'): Item {
+  // From 2 Dec the way down is controlled downhill running, not a slow walk (Iker, 2026-11-29: up and down in one session).
+  const rest: Step = key >= DOWNHILL_FROM
+    ? { name: 'Sau mỗi lần: chạy xuống có kiểm soát', dose: '2 phút', note: [...DOWNHILL_STAIRS.slice(1), 'Xuống nhẹ thì tim vẫn chậm lại. Đến dưới thì đi bộ cho đủ 2 phút.', 'Uống vài ngụm nước.'] }
+    : { name: 'Nghỉ sau mỗi lần', dose: '2 phút', note: ['Đi bộ chậm hoặc đứng thở.', 'Uống vài ngụm nước.'] };
   return {
     time: '17:45', tag: 'train', text: `Leo dốc biến tốc trên cầu thang: ${reps} lần x ${work} phút.`,
     steps: [
       { name: 'Khởi động', dose: '10 phút', note: ['Chạy chậm 5 phút.', 'Lên xuống cầu thang nhẹ nhàng 5 phút.'] },
       { name: 'Lên xuống cầu thang liên tục, mức nặng (Z4)', dose: `${reps} lần x ${work} phút`,
         note: [...STAIRS_HOW, 'Mức nặng (Z4): thở rất mạnh, chỉ nói được vài chữ.'] },
-      { name: 'Nghỉ sau mỗi lần', dose: '2 phút', note: ['Đi bộ chậm hoặc đứng thở.', 'Uống vài ngụm nước.'] },
+      rest,
       { name: 'Thả lỏng', dose: '5 phút', note: COOL_DOWN },
     ],
     note: 'Muốn đổi không khí: chạy lên một cây cầu gần nhà ở mức nặng, rồi chạy chậm xuống để nghỉ.',
@@ -653,7 +657,7 @@ export function titleOf(pm: Pm): string {
 
 function pmItem(pm: Pm, key: DayKey): Item {
   switch (pm.kind) {
-    case 'intervals': return intervals(pm.reps, pm.work);
+    case 'intervals': return intervals(pm.reps, pm.work, key);
     case 'homeA': return { time: '17:45', tag: 'train', text: 'Bài ở nhà A: chân và core (khoảng 45 phút).', steps: homeA(pm.sets, key), note: pm.note };
     case 'steady': return steady(pm.min, pm.pack, pm.easy ?? false, key);
     case 'homeB': return {

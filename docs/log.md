@@ -50,6 +50,10 @@ are listed here only when Alpha copies them in.
     exercises and do only core.
 - Iker's own lesson: careful on the way up, but too confident on the way down
   in this race. That was the mistake.
+- Iker said yes to up and down in one session: from the stair intervals of
+  Tuesday 8 December, the way down after each hard climb is controlled downhill
+  running (short, quick, light steps), not a slow walk. Iker also said: plan
+  the training as normal, no extra rest days. Iker will say when a rest is needed.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
