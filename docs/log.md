@@ -39,6 +39,8 @@ are listed here only when Alpha copies them in.
   5 km (about every 30 minutes, about 9 times). Alpha said this is a normal,
   safe amount, and it worked: no cramp. For Núi Dinh, count by time, not by
   km, because mountain km are slow.
+- The salt is Hammer (Endurolytes). The gel is a cheap Vietnamese banana gel.
+  Both worked in this race, no stomach problem was reported.
 - No cramp. At km 33 Iker felt a pain like a tendon pain in the front of the
   left thigh. Iker still finished.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
