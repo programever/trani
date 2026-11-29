@@ -31,6 +31,10 @@ are listed here only when Alpha copies them in.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
   Tuesday 1 December. The plan days are not changed yet.
 - Iker said: keep the plan as it is, Iker feels ok. Nothing changed.
+- Later Iker said: the pain goes from the groin to the knee, on the front of
+  the left thigh. Iker can lift the knee. Alpha said it is more likely the
+  long front thigh muscle (it runs from the hip to the knee) than a tendon,
+  and gave the signs that need a doctor.
 
 ## 2026-11-27 (Friday)
 
