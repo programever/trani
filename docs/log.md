@@ -41,6 +41,9 @@ are listed here only when Alpha copies them in.
   km, because mountain km are slow.
 - The salt is Hammer (Endurolytes). The gel is a cheap Vietnamese banana gel.
   Both worked in this race, no stomach problem was reported.
+- Iker took 1 capsule every 5 km (about every 30 minutes). Iker thinks it is
+  Endurolytes Extreme (about 200 mg sodium each, so about 400 mg per hour).
+  Not checked on the pack yet.
 - No cramp. At km 33 Iker felt a pain like a tendon pain in the front of the
   left thigh. Iker still finished.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
