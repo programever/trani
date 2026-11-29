@@ -61,10 +61,14 @@ Station are listed on https://tikpik.vn/events/ .
   - What Núi Dinh 65 must show for DUT (Alpha, 2026-11-29, effort = km +
     climb/100): the hard limit is CP10, about 70 effort km in 9 hours (about
     7:40 min per effort km). Past races: July 40K 7:09, October 40K 9:19,
-    Harvest Moon 50K 9:44 min per effort km. Targets for 27 Dec: about 13 hours
-    or less and km 45 by about 9 hours = confident; 13-14 hours = possible but
-    tight at CP10; over 14 hours = CP10 is a real risk. Also no cramp, no
-    injury, strong last hours.
+    Harvest Moon 50K 9:44 min per effort km (all three on Núi Dinh).
+    Iker said (same day): Núi Dinh is harder than Đà Lạt for the same effort
+    km (rock, steeper, heat). Alpha agrees; the formula does not see that.
+    Guess: Núi Dinh about 10-20% slower. Corrected targets for 27 Dec: about
+    14 hours or less = confident; 14-15 hours = possible but tight at CP10;
+    over 15 hours = CP10 is a real risk. Not measured; runners who did both
+    races could show the real difference. Also no cramp, no injury, strong
+    last hours.
 
 ## What this means for the plan
 
