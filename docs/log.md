@@ -26,6 +26,7 @@ are listed here only when Alpha copies them in.
   Weather 25 °C, 96% humidity.
 - This is a new best marathon: 7 and a half minutes faster than 4:26:21 (July
   2026). The goal of 4 hours was not reached.
+- Place: 119 of 360 runners. Iker is sad about it.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
