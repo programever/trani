@@ -47,6 +47,8 @@ are listed here only when Alpha copies them in.
   looks like a tight, tired muscle more than a torn one. Gentle stretching
   is ok, never into pain.
 - After sitting for 5 minutes, Iker can lift the left knee again.
+- The most pain is in the left groin, at the top of the thigh. In Iker's photo
+  Alpha saw no swelling and no bruise.
 
 ## 2026-11-27 (Friday)
 
