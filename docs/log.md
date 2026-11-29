@@ -30,6 +30,7 @@ are listed here only when Alpha copies them in.
   left thigh. Iker still finished.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
   Tuesday 1 December. The plan days are not changed yet.
+- Iker said: keep the plan as it is, Iker feels ok. Nothing changed.
 
 ## 2026-11-27 (Friday)
 
