@@ -28,6 +28,13 @@ are listed here only when Alpha copies them in.
   2026). The goal of 4 hours was not reached.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
+- Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
+  5:48 per km). Marathon distance (42.195 km) at 4:17:53. The last 9 km took
+  66 minutes (about 7:13 per km), with walking. Many km before km 33 were
+  faster than the plan of 5:39 (km 17 5:12, km 19 5:02, km 23 5:01).
+  Heart rate about 155-166 until km 33, highest 180 at the end. Steps 180 per
+  minute, ground contact time 218 ms and bounce 7.7 cm stayed the same until
+  km 33: the running form held. Without the pain, Alpha estimates about 4:05.
 - No cramp. At km 33 Iker felt a pain like a tendon pain in the front of the
   left thigh. Iker still finished.
 - Alpha suggested: rest on Monday 30, check the thigh before the run of
