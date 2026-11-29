@@ -109,6 +109,18 @@ are listed here only when Alpha copies them in.
   right type. The groin has a spot of rubbed, broken skin from the race. Alpha
   said: no patch on or near that spot; if the pain is right there, use ice
   wrapped in a towel instead, and keep the broken skin clean and dry.
+- Standing still and rising on the toes of the left leg, up and down, gives
+  pain in the groin and a sharp pain in the knee. Alpha said: groin pain with
+  knee pain, when the leg carries the weight, can come from the hip, and one
+  possible cause is a stress fracture (a small crack from overload) in the
+  neck of the thigh bone. That must be checked. Alpha also said its two
+  earlier "good signs" do not rule this out: this bone is deep, so pressing
+  does not hurt, and standing on one leg is not enough as a test. Advice: see
+  a bone doctor on Monday 30 November, ask about a stress fracture of the hip,
+  ask for an MRI (a scan that shows bone and muscle) if the X-ray is normal.
+  Until then: walk as little as possible, no more tests, no jumping. Go to the
+  hospital at once if Iker cannot put weight on the leg, or the pain suddenly
+  gets much worse. The plan page is not changed yet.
 
 ## 2026-11-27 (Friday)
 
