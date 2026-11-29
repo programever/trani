@@ -46,6 +46,7 @@ are listed here only when Alpha copies them in.
   go away for a while. After some walking it comes back. Alpha said: this
   looks like a tight, tired muscle more than a torn one. Gentle stretching
   is ok, never into pain.
+- After sitting for 5 minutes, Iker can lift the left knee again.
 
 ## 2026-11-27 (Friday)
 
