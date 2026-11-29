@@ -48,6 +48,8 @@ are listed here only when Alpha copies them in.
     hurting the front thigh.
   - Wednesday 2 December: if the left front thigh still hurts, skip the leg
     exercises and do only core.
+- Iker's own lesson: careful on the way up, but too confident on the way down
+  in this race. That was the mistake.
 - The course had many hills, 6 or 7 of them. Iker says the time would have
   been faster without the left leg pain from km 33.
 - Splits from the watch: half marathon 2:01:55. Km 33 at 3:11:24 (average
