@@ -18,6 +18,19 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-11-29 (Sunday), the marathon
+
+- Iker ran the marathon in Dong Xoai, Binh Phuoc. Start 03:30. Numbers from the
+  watch (Amazfit Bip Max): 42.31 km in 4:18:50, average pace 6:07 per km,
+  average heart rate 157, average cadence 180 steps per minute, 3219 calories.
+  Weather 25 °C, 96% humidity.
+- This is a new best marathon: 7 and a half minutes faster than 4:26:21 (July
+  2026). The goal of 4 hours was not reached.
+- No cramp. At km 33 Iker felt a pain like a tendon pain in the front of the
+  left thigh. Iker still finished.
+- Alpha suggested: rest on Monday 30, check the thigh before the run of
+  Tuesday 1 December. The plan days are not changed yet.
+
 ## 2026-11-27 (Friday)
 
 - It rains again today. The easy run of 30 minutes (moved here from Thursday)
