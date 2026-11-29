@@ -121,6 +121,11 @@ are listed here only when Alpha copies them in.
   Until then: walk as little as possible, no more tests, no jumping. Go to the
   hospital at once if Iker cannot put weight on the leg, or the pain suddenly
   gets much worse. The plan page is not changed yet.
+- Iker hopped on the left leg: no pain. Alpha said: a good sign. Doctors use
+  this test, and pain when hopping is a common sign of a crack in the hip
+  bone, so a crack is now less likely, but not ruled out. New advice: no more
+  hopping or tests. If walking or lifting the knee still hurts on Monday
+  morning, still see a doctor. If it is clearly better, wait and watch.
 
 ## 2026-11-27 (Friday)
 
