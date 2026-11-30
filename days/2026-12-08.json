@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "week": "Tuần 7 · tuần nặng nhất",
+  "type": "weekday",
+  "am": {
+    "run": 40
+  },
+  "pm": {
+    "kind": "intervals",
+    "reps": 6,
+    "work": 4
+  },
+  "locked": true
+}
