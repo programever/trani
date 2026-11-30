@@ -18,6 +18,20 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-11-30 (Monday)
+
+- The day after the marathon: Iker walks normally with no pain. Iker can lift
+  the left knee high, with only a small sharp feeling. Alpha said: a clear
+  improvement, a crack in the bone is now unlikely, no doctor needed unless
+  walking hurts again or the pain gets worse. It still looks like a strained
+  front thigh or hip muscle that is healing.
+- Advice for the week, plan page not changed: today rest with core as
+  planned (Dead Bug lifts the legs, so do it gently and stop if the groin
+  hurts). Tuesday 1 December: try the easy 30 minutes, start with 5 minutes of
+  walking, stop and walk home if the pain grows or Iker starts to limp.
+  Wednesday 2: the leg note on the page applies. Sunday 6 (6-7 hours on the
+  mountain, with downhills): decide later in the week, after the runs.
+
 ## 2026-11-29 (Sunday), the marathon
 
 - Iker ran the marathon in Dong Xoai, Binh Phuoc. Start 03:30. Numbers from the
