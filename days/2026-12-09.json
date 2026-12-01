@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "week": "Tuần 7 · tuần nặng nhất",
+  "type": "weekday",
+  "am": {
+    "run": 40
+  },
+  "pm": {
+    "kind": "homeA",
+    "sets": 3
+  }
+}
