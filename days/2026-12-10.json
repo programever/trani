@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-10",
+  "week": "Tuần 7 · tuần nặng nhất",
+  "type": "weekday",
+  "am": null,
+  "pm": {
+    "kind": "steady",
+    "min": 50,
+    "pack": 3
+  }
+}
