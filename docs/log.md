@@ -18,6 +18,16 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-05 (Saturday)
+
+- Iker cannot go to Núi Dinh tomorrow, Sunday 6 December (the plan said 6-7
+  hours on the mountain). Iker asked for a long run in the park instead.
+- Alpha proposed: 3 hours easy in the park, early in the morning, with a
+  short walk every 25-30 minutes, food and salt every hour, and the downhill
+  steps on any slope. Not longer, because the front thigh is still healing
+  after the marathon of 29 November. Waiting for Iker's yes before changing
+  the page.
+
 ## 2026-11-30 (Monday)
 
 - The day after the marathon: Iker walks normally with no pain. Iker can lift
