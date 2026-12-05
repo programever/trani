@@ -25,8 +25,8 @@ are listed here only when Alpha copies them in.
 - Alpha proposed: 3 hours easy in the park, early in the morning, with a
   short walk every 25-30 minutes, food and salt every hour, and the downhill
   steps on any slope. Not longer, because the front thigh is still healing
-  after the marathon of 29 November. Waiting for Iker's yes before changing
-  the page.
+  after the marathon of 29 November. Iker said yes. The page for 6 December
+  now shows a 3-hour easy long run, with the walk breaks and the stop rule.
 
 ## 2026-11-30 (Monday)
 

@@ -2,8 +2,9 @@
   "date": "2026-12-06",
   "week": "Tuần 6",
   "type": "sunday",
+  "why": "Iker đổi (5/12): không lên Núi Dinh, chạy dài trong công viên. Cứ 25 - 30 phút đi bộ 1 - 2 phút. Đùi trước hay háng đau lại, hoặc bắt đầu đi khập khiễng: dừng, đi bộ về.",
   "sun": {
-    "mountain": "6 - 7 tiếng"
+    "long": 180
   },
   "locked": true
 }
