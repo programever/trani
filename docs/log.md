@@ -29,6 +29,10 @@ are listed here only when Alpha copies them in.
   only, no intervals. Thursday 10 rest or easy 30 minutes instead of the
   stairs with a pack. Friday, Saturday and the night park run on Sunday 13
   stay as planned. Waiting for Iker's answer before changing the page.
+- Iker added: a long run in the park on Saturday 12 and Sunday 13 is no
+  problem (only the mountain is hard on weekends). Alpha advised one long
+  park run that weekend (the night run on Sunday 13), not two, because of the
+  mountain day on Wednesday.
 
 ## 2026-12-05 (Saturday)
 
