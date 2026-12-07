@@ -18,6 +18,18 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-07 (Monday)
+
+- Sunday 6 December: the park long run is marked done on the page. Alpha
+  does not know yet how it went.
+- Iker wants to go to Núi Dinh this week on Tuesday 8 or Wednesday 9
+  December, because weekends are hard for Iker now.
+- Alpha proposed Wednesday 9: 5-6 hours on the mountain by day (6 hours if
+  the leg felt fine on Sunday, 4 hours if it hurt). Tuesday 8 easy 40 minutes
+  only, no intervals. Thursday 10 rest or easy 30 minutes instead of the
+  stairs with a pack. Friday, Saturday and the night park run on Sunday 13
+  stay as planned. Waiting for Iker's answer before changing the page.
+
 ## 2026-12-05 (Saturday)
 
 - Iker cannot go to Núi Dinh tomorrow, Sunday 6 December (the plan said 6-7
