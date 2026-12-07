@@ -20,8 +20,8 @@ are listed here only when Alpha copies them in.
 
 ## 2026-12-07 (Monday)
 
-- Sunday 6 December: the park long run is marked done on the page. Alpha
-  does not know yet how it went.
+- Sunday 6 December: the 3-hour park long run was done. Iker said it was very
+  easy and the leg was no issue at all. So the mountain day can be 6 hours.
 - Iker wants to go to Núi Dinh this week on Tuesday 8 or Wednesday 9
   December, because weekends are hard for Iker now.
 - Alpha proposed Wednesday 9: 5-6 hours on the mountain by day (6 hours if
