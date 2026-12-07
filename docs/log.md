@@ -33,6 +33,11 @@ are listed here only when Alpha copies them in.
   problem (only the mountain is hard on weekends). Alpha advised one long
   park run that weekend (the night run on Sunday 13), not two, because of the
   mountain day on Wednesday.
+- Iker chose Thursday 10 December for Núi Dinh, and asked to change the
+  page. The page now shows: Tuesday 8 intervals as before; Wednesday 9 easy
+  40 minutes only, pack the gear, sleep early; Thursday 10 Núi Dinh 6 hours by
+  day; Friday 11 easy 30 minutes or full rest, no leg exercises; Saturday 12
+  25 minutes easy and Sunday 13 the night park run (2 h 30) as before.
 
 ## 2026-12-05 (Saturday)
 

@@ -2,11 +2,12 @@
   "date": "2026-12-09",
   "week": "Tuần 7 · tuần nặng nhất",
   "type": "weekday",
-  "am": {
-    "run": 40
-  },
+  "title": "Chạy dễ 40 phút",
+  "am": null,
   "pm": {
-    "kind": "homeA",
-    "sets": 3
-  }
+    "kind": "run",
+    "min": 40,
+    "note": "Ngày mai lên Núi Dinh: hôm nay chỉ chạy dễ, không tập chân. Tối nay chuẩn bị đồ: gậy, ba lô, 1,5 - 2 lít nước, đồ ăn khi chạy, viên điện giải, nón, điện thoại và đồng hồ sạc đầy. Ăn tối nhiều tinh bột. Đi ngủ sớm."
+  },
+  "locked": true
 }

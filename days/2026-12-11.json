@@ -2,12 +2,12 @@
   "date": "2026-12-11",
   "week": "Tuần 7 · tuần nặng nhất",
   "type": "weekday",
-  "am": {
-    "run": 40
-  },
+  "title": "Chạy dễ 30 phút, hoặc nghỉ",
+  "am": null,
   "pm": {
-    "kind": "homeB",
-    "sets": 3,
-    "legs": true
-  }
+    "kind": "run",
+    "min": 30,
+    "note": "Hôm qua lên núi 6 tiếng. Chân mỏi thì nghỉ hẳn. Hôm nay không tập chân."
+  },
+  "locked": true
 }
