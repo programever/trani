@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "week": "Tuần 8 · bắt đầu giảm",
+  "type": "weekday",
+  "title": "Bài ở nhà A: chân và core (nhẹ)",
+  "am": null,
+  "pm": {
+    "kind": "homeA",
+    "sets": 2,
+    "note": "Buổi tập chân cuối cùng trước giải. Tập nhẹ."
+  }
+}
