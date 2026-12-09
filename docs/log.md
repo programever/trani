@@ -26,6 +26,15 @@ are listed here only when Alpha copies them in.
   and stretching, and a calm finish. Not 7-8 hours of moving, because the race
   is in 17 days, the night park run is on Sunday 13, and the longest training
   day on the mountain since the plan started was 4 hours. Page not changed.
+- Iker asked Mega to make a route in Paco (Iker's running app) for 10 December.
+  Mega's route "HBS 2 vòng", start and finish at Hồ Bên Suối, no Cung Cam (Iker
+  finds it dangerous). Loop 1: up Má Kiều - Cô Hường to Đỉnh La Bàn, down Thiền
+  Viện, 14.9 km. Loop 2: up Di Đà Sơn - Ống Nước to La Bàn, down Suối Đá 5 hồ,
+  9.5 km. Total 24.4 km, about 1,200 m up and 1,200 m down, about 5 h 20 min
+  moving at 13 min/km. Food and water: Hồ Bên Suối (start, middle, end), Quán cô
+  Kiều km 2.3, Quán cô Hường km 6.4, Quán Tư Vui km 17.7; none on the downhills.
+  Longer option: loop 2 down Má Kiều, 29.6 km, about 6 h 25 min. Alpha advised
+  the 24.4 km route.
 
 ## 2026-12-07 (Monday)
 
