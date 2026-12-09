@@ -44,6 +44,16 @@ are listed here only when Alpha copies them in.
   so 3 loops would be 7 h or more. Loop 3 only if back at Hồ Bên Suối in under
   4 h 30 of moving with no cramp and no thigh or groin pain; then turn back at
   6 h of moving, and avoid the loop 3 descent if it is near Cung Cam.
+- Final route from Iker (Paco GPX "HBS 3 vòng"): 30.4 km, about 1,500 m up and
+  down (Alpha measured 1,575 m from the file with a 3 m filter), highest point
+  Đỉnh La Bàn about 440 m. Loop 1: up Suối Đá - Kim Cang to La Bàn, down Hang Mai
+  - Thiền Viện, Hồ Bên Suối at km 9.8. Loop 2: up Di Đà Sơn - Tư Vui - Ống Nước to
+  La Bàn, down Kim Cang - Suối Đá, Hồ Bên Suối at km 19.3. Loop 3: up and back
+  down the same Thiền Viện - Hang Mai trail (no Di Đà Sơn descent), finish km
+  30.4. Water only at Hồ Bên Suối and Quán Tư Vui (km 12.6). Alpha's time guess
+  at 14-15 min/km: loops 1+2 about 4 h 30 to 4 h 50, all 3 about 7 h to 7 h 35.
+  The rule for loop 3 stays: start it only under 4 h 30 of moving with no cramp
+  or thigh pain, and turn back at 6 h of moving.
 
 ## 2026-12-07 (Monday)
 
