@@ -18,6 +18,15 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-09 (Wednesday)
+
+- Iker said tomorrow, Thursday 10 December, there will be about 7-8 hours at
+  Núi Dinh, and asked how long to run. Alpha advised: keep about 6 hours of
+  moving, 6 hours 30 at most; use the rest of the time for the stops, eating
+  and stretching, and a calm finish. Not 7-8 hours of moving, because the race
+  is in 17 days, the night park run is on Sunday 13, and the longest training
+  day on the mountain since the plan started was 4 hours. Page not changed.
+
 ## 2026-12-07 (Monday)
 
 - Sunday 6 December: the 3-hour park long run was done. Iker said it was very
