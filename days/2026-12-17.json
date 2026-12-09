@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-17",
+  "week": "Tuần 8 · bắt đầu giảm",
+  "type": "weekday",
+  "am": null,
+  "pm": {
+    "kind": "steady",
+    "min": 30,
+    "pack": 0
+  }
+}
