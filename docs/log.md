@@ -35,6 +35,15 @@ are listed here only when Alpha copies them in.
   Kiều km 2.3, Quán cô Hường km 6.4, Quán Tư Vui km 17.7; none on the downhills.
   Longer option: loop 2 down Má Kiều, 29.6 km, about 6 h 25 min. Alpha advised
   the 24.4 km route.
+- Iker found the route too flat (24.0 km, about 1,036 m up in Paco) and liked a
+  new plan: 3 steep loops from Hồ Bên Suối to Đỉnh La Bàn and back (up Suối Đá
+  down Thiền Viện about 10 km and 490 m; up Di Đà Sơn - Ống Nước down Suối Đá
+  about 9.5 km and 500 m; up Thiền Viện down Di Đà Sơn about 11 km and 470 m).
+  Total about 30 km and 1,450 m. Mega asked Alpha. Alpha's answer: loops 1 and 2
+  for sure (about 20 km, 1,000 m). Plan 14-15 min/km on such steep loops, not 13,
+  so 3 loops would be 7 h or more. Loop 3 only if back at Hồ Bên Suối in under
+  4 h 30 of moving with no cramp and no thigh or groin pain; then turn back at
+  6 h of moving, and avoid the loop 3 descent if it is near Cung Cam.
 
 ## 2026-12-07 (Monday)
 
