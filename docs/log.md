@@ -54,6 +54,11 @@ are listed here only when Alpha copies them in.
   at 14-15 min/km: loops 1+2 about 4 h 30 to 4 h 50, all 3 about 7 h to 7 h 35.
   The rule for loop 3 stays: start it only under 4 h 30 of moving with no cramp
   or thigh pain, and turn back at 6 h of moving.
+- Iker is afraid of snakes and asked if it is fine to stay on the roads and
+  stairs at Núi Dinh. Alpha: yes, fine. The climb is what counts tomorrow, and
+  stairs and pagoda paths give the same climb. Some trail is still useful for
+  the race, so use trail only where it is open and clear. Alpha gave snake
+  safety tips and what to do after a bite.
 
 ## 2026-12-07 (Monday)
 
