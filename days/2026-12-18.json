@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "week": "Tuần 8 · bắt đầu giảm",
+  "type": "weekday",
+  "am": {
+    "run": 30
+  },
+  "pm": {
+    "kind": "homeB",
+    "sets": 2,
+    "legs": false
+  }
+}
