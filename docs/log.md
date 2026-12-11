@@ -18,6 +18,16 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-11 (Friday)
+
+- Iker wants to go to Núi Dinh again on Sunday 20 December, one week before the
+  race (the plan said an easy 1 h 30 run). Alpha advised: yes, but short and
+  easy, 2 hours, 2 h 30 at most, walk the steep climbs, slow downhills, and use
+  the day to test the race gear and the race-day breakfast. Not on Sunday 13:
+  too soon after 10 December, and the night park run is the only practice for
+  the race start in the dark. Iker said yes. The page now shows Núi Dinh 2 hours
+  on Sunday 20, and Saturday 19 packs the mountain gear.
+
 ## 2026-12-10 (Thursday), Núi Dinh
 
 - Iker ran at Núi Dinh by day. Only loop 1 of the route "HBS 3 vòng" was run as
