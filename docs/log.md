@@ -23,6 +23,11 @@ are listed here only when Alpha copies them in.
 - Iker ran at Núi Dinh by day. Only loop 1 of the route "HBS 3 vòng" was run as
   planned, because the GPX file (the route file in Paco) for loop 2 was wrong.
   Iker will fix the file later. In the end Iker ran about 26 km in total.
+- Time: from 07:30 to 15:00, with a 1-hour lunch break from 11:00 to 12:00. So
+  about 6 h 30 on the mountain without lunch (short stops included), about 15
+  min/km on average. This is the longest mountain training day of the plan, at
+  the upper limit Alpha gave (6 h 30). Alpha advised full rest or only an easy
+  walk on Friday 11, and the Sunday night run at 2 hours if the legs are heavy.
 - Haba for the day (Iker, told on 11 December): Drink, Jogging, Happy, Work.
 
 ## 2026-12-09 (Wednesday)
