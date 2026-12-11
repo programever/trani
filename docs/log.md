@@ -18,6 +18,13 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-10 (Thursday), Núi Dinh
+
+- Iker ran at Núi Dinh by day. Only loop 1 of the route "HBS 3 vòng" was run as
+  planned, because the GPX file (the route file in Paco) for loop 2 was wrong.
+  Iker will fix the file later. In the end Iker ran about 26 km in total.
+- Haba for the day (Iker, told on 11 December): Drink, Jogging, Happy, Work.
+
 ## 2026-12-09 (Wednesday)
 
 - Iker said tomorrow, Thursday 10 December, there will be about 7-8 hours at
