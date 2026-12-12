@@ -18,6 +18,16 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-12 (Saturday)
+
+- Iker asked how many Hammer Endurolytes Extreme capsules the 65 km race needs.
+  Alpha's answer (one capsule is about 300 mg of sodium as far as Alpha knows;
+  the diary of 29 November guessed 200 mg, not checked on the pack): 1 per hour
+  in the cool night hours (02:00 to about 08:00, about 6), then 1-2 per hour in
+  the heat (2 when it is hot and Iker sweats a lot), about 18-22 for 14-16 hours.
+  Carry about 25, plus about 5 spare in the drop bag. Never more than 2 per
+  hour. Test the plan on the Sunday 13 night run.
+
 ## 2026-12-11 (Friday)
 
 - Iker wants to go to Núi Dinh again on Sunday 20 December, one week before the
