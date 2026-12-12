@@ -27,6 +27,10 @@ are listed here only when Alpha copies them in.
   the heat (2 when it is hot and Iker sweats a lot), about 18-22 for 14-16 hours.
   Carry about 25, plus about 5 spare in the drop bag. Never more than 2 per
   hour. Test the plan on the Sunday 13 night run.
+- Iker asked (in Vietnamese) which salt to buy. Alpha: keep Hammer Endurolytes
+  Extreme, the one that worked in the marathon with no cramp and no stomach
+  problem. Nothing new on race day. If it cannot be found, SaltStick Caps or
+  Precision Fuel & Hydration capsules, tested on Sunday 20 first.
 
 ## 2026-12-11 (Friday)
 
