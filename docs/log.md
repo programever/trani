@@ -40,6 +40,14 @@ are listed here only when Alpha copies them in.
   boxes (268k, 60 capsules, enough for the race at 2 per hour), test them at Núi
   Dinh on Sunday 20. If the stomach is not fine that day, there is still a week
   to buy Hammer.
+- Correction, same day: the Hammer shop page (new packaging, jar of 120, 760k
+  after a 20% voucher) shows "110 mg sodium" on the label and says each capsule
+  has 300 mg sodium CHLORIDE (salt), which is only about 110-120 mg sodium. Alpha
+  had said about 300 mg sodium per Hammer capsule; that was wrong. So in the
+  marathon (2 capsules per hour) Iker took only about 220-240 mg sodium per hour,
+  with no cramp. The Vietnamese capsule (Udaqua-Electrolyte Caps Plus, about 145
+  mg sodium) has a little MORE sodium than one Hammer capsule and is cheaper. The
+  plan stays: Udaqua, 2 per hour, 3 at most, test on Sunday 20.
 
 ## 2026-12-12 (Saturday)
 
