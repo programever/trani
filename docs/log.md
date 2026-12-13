@@ -48,6 +48,10 @@ are listed here only when Alpha copies them in.
   with no cramp. The Vietnamese capsule (Udaqua-Electrolyte Caps Plus, about 145
   mg sodium) has a little MORE sodium than one Hammer capsule and is cheaper. The
   plan stays: Udaqua, 2 per hour, 3 at most, test on Sunday 20.
+- Confirmed by the official Vietnamese product declaration of the importer
+  (2018, sent by Iker): one Hammer Endurolytes Extreme capsule has sodium 120 mg,
+  chloride 180 mg, calcium 40 mg, magnesium 20 mg, potassium 75 mg, manganese
+  500 mcg.
 
 ## 2026-12-12 (Saturday)
 
