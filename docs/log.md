@@ -21,7 +21,8 @@ are listed here only when Alpha copies them in.
 ## 2026-12-13 (Sunday)
 
 - Salt for the race: Alpha first understood that 30 Hammer capsules cost about
-  500k. Iker then said 500k is for a jar of 120 (about 4.2k a capsule). Iker found a
+  500k. Iker then said 500k is for a jar of 120, and then corrected it: the
+  jar of 120 costs about 1.1 million (about 9.2k a capsule). Iker found a
   cheaper Vietnamese salt capsule: per capsule NaCl 320 mg, KCl 150 mg,
   trisodium citrate 80 mg, magnesium 12 mg. Alpha's count: about 145 mg sodium
   and 79 mg potassium per capsule, about half of Hammer Extreme. Iker bought 2
@@ -34,6 +35,11 @@ are listed here only when Alpha copies them in.
   as the Vietnamese one, with about twice the sodium, and already tested in the
   marathon. Alpha advised the Hammer jar: enough for the race (about 18-22), the
   training before it, and DUT 2027.
+- With the real price (1.1 million for 120), the salt per money is the same for
+  both: about 30k per gram of sodium. Alpha's final advice: buy the 2 Vietnamese
+  boxes (268k, 60 capsules, enough for the race at 2 per hour), test them at Núi
+  Dinh on Sunday 20. If the stomach is not fine that day, there is still a week
+  to buy Hammer.
 
 ## 2026-12-12 (Saturday)
 
