@@ -18,6 +18,17 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-13 (Sunday)
+
+- Salt for the race: Hammer is expensive (30 capsules about 500k). Iker found a
+  cheaper Vietnamese salt capsule: per capsule NaCl 320 mg, KCl 150 mg,
+  trisodium citrate 80 mg, magnesium 12 mg. Alpha's count: about 145 mg sodium
+  and 79 mg potassium per capsule, about half of Hammer Extreme. Iker bought 2
+  boxes of 30 (134k a box). Plan: 2 capsules per hour as the base (about 290 mg
+  sodium per hour); 1 per hour is fine in the cool night hours after porridge;
+  3 per hour at most in the midday heat. About 30-35 for the race. Test 2 per
+  hour at Núi Dinh on Sunday 20 first.
+
 ## 2026-12-12 (Saturday)
 
 - Iker asked how many Hammer Endurolytes Extreme capsules the 65 km race needs.
