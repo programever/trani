@@ -20,7 +20,8 @@ are listed here only when Alpha copies them in.
 
 ## 2026-12-13 (Sunday)
 
-- Salt for the race: Hammer is expensive (30 capsules about 500k). Iker found a
+- Salt for the race: Alpha first understood that 30 Hammer capsules cost about
+  500k. Iker then said 500k is for a jar of 120 (about 4.2k a capsule). Iker found a
   cheaper Vietnamese salt capsule: per capsule NaCl 320 mg, KCl 150 mg,
   trisodium citrate 80 mg, magnesium 12 mg. Alpha's count: about 145 mg sodium
   and 79 mg potassium per capsule, about half of Hammer Extreme. Iker bought 2
