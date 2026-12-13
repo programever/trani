@@ -28,6 +28,11 @@ are listed here only when Alpha copies them in.
   sodium per hour); 1 per hour is fine in the cool night hours after porridge;
   3 per hour at most in the midday heat. About 30-35 for the race. Test 2 per
   hour at Núi Dinh on Sunday 20 first.
+- Then Iker found a jar of 120 Hammer Endurolytes Extreme for 528k (12.12 sale,
+  voucher for 1 hour). That is about 4.4k per capsule, the same price per capsule
+  as the Vietnamese one, with about twice the sodium, and already tested in the
+  marathon. Alpha advised the Hammer jar: enough for the race (about 18-22), the
+  training before it, and DUT 2027.
 
 ## 2026-12-12 (Saturday)
 
