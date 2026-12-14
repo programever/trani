@@ -18,6 +18,15 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-14 (Monday)
+
+- The night park run of Sunday 13 is marked done on the page.
+- Iker plans to go to Núi Dinh on Thursday 17 December (10 days before the race).
+  Alpha proposed: Thursday 17 instead of Sunday 20, 2 h 30 to 3 hours, easy;
+  Wednesday 16 easy run only, no leg exercises; Friday 18 rest; Saturday 19 and
+  Sunday 20 easy park runs (Sunday back to 1 h 30). Test the salt capsules on
+  Thursday. Waiting for Iker's answer before changing the page.
+
 ## 2026-12-13 (Sunday)
 
 - Salt for the race: Alpha first understood that 30 Hammer capsules cost about
