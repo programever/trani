@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-22",
+  "week": "Tuần đua",
+  "type": "weekday",
+  "title": "Chạy dễ 40 phút, có leo dốc nhẹ",
+  "am": null,
+  "pm": {
+    "kind": "run",
+    "min": 40,
+    "text": "Chạy dễ 40 phút, trong đó có 4 lần x 2 phút leo dốc ở mức vừa (Z3).",
+    "note": "Leo trên cầu thang hoặc một cây cầu. Đi bộ 2 phút giữa các lần."
+  }
+}
