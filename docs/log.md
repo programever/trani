@@ -31,6 +31,11 @@ are listed here only when Alpha copies them in.
   Salt capsules: 1 per hour in the cool night (02:00-08:00), 2 per hour in the
   heat, 3 at most. With the gels this is about 340-490 mg sodium per hour.
   For the race: about 20 gels and 25-30 capsules. Test at the Núi Dinh long run.
+- Iker said yes: Núi Dinh on Thursday 17 December, about 3 hours, easy. Iker asked
+  if Alpha wants more. Alpha: no, 3 hours is enough, 10 days before the race.
+  Page changed (all locked): Wed 16 easy run 30 minutes, no leg exercises;
+  Thu 17 Núi Dinh 3 hours, test gel and salt; Fri 18 rest with light core;
+  Sat 19 easy 1 hour in the park; Sun 20 easy 1 hour 30 in the park.
 - Iker has only 9 gels left and asked if the gel is weak. Alpha: no, 24 g
   carbohydrate per gel is normal (most race gels have 20-25 g). It has no
   caffeine. 9 is not enough for 14 hours: buy one more box (it worked in the

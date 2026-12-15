@@ -3,6 +3,7 @@
   "week": "Tuần 8 · bắt đầu giảm",
   "type": "saturday",
   "min": 60,
-  "mountainTomorrow": true,
+  "mountainTomorrow": false,
+  "why": "Iker đổi (15/12): chạy dễ trong công viên.",
   "locked": true
 }

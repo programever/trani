@@ -2,11 +2,13 @@
   "date": "2026-12-16",
   "week": "Tuần 8 · bắt đầu giảm",
   "type": "weekday",
-  "title": "Bài ở nhà A: chân và core (nhẹ)",
+  "title": "Chạy dễ 30 phút",
+  "why": "Iker đổi (15/12): ngày mai lên Núi Dinh, nên hôm nay chỉ chạy dễ. Không tập chân.",
   "am": null,
   "pm": {
-    "kind": "homeA",
-    "sets": 2,
-    "note": "Buổi tập chân cuối cùng trước giải. Tập nhẹ."
-  }
+    "kind": "run",
+    "min": 30,
+    "note": "Chạy thật nhẹ. Tối nay ngủ sớm."
+  },
+  "locked": true
 }

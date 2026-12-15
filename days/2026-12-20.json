@@ -2,9 +2,9 @@
   "date": "2026-12-20",
   "week": "Tuần 8 · bắt đầu giảm",
   "type": "sunday",
-  "why": "Iker đổi (11/12): lên Núi Dinh, nhưng ngắn và dễ, vì còn 1 tuần là đến giải. Chỉ 2 tiếng, tối đa 2 tiếng 30. Leo dốc thì đi bộ, đổ dốc chậm, bước ngắn. Không cần ở lại trong nắng. Thử đồ đua và bữa sáng ngày đua.",
+  "why": "Iker đổi (15/12): đã lên Núi Dinh thứ Năm. Hôm nay chạy dễ 1 tiếng 30 trong công viên. Còn 1 tuần là đến giải.",
   "sun": {
-    "mountain": "2 tiếng"
+    "long": 90
   },
   "locked": true
 }

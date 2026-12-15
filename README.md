@@ -114,6 +114,7 @@ Iker's rules for the plan:
   (30 minutes on 26 Nov, 40 minutes on 3 Dec), and the night run of 13 Dec
   2 hours 30 minutes. The days Iker changed are written locked (the list `LOCKED` in
   `src/generate.ts`).
+- The week of 14 Dec (Iker, 2026-12-15): Núi Dinh on Thursday 17 Dec, about 3 hours, easy. Wednesday 16 is an easy run only, Friday 18 rest, Saturday 19 and Sunday 20 easy park runs (1 hour and 1 hour 30). Written locked in `days/`.
 - Weeks: a start week, weeks 1-3 build up, week 4 is lighter, weeks 5-7 build
   up, week 8 and the race week are lighter.
 - Meals only say how big they are (light, normal, heavy) and what they are rich
