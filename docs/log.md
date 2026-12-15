@@ -25,7 +25,7 @@ are listed here only when Alpha copies them in.
     potassium each. Best before 17/03/2027.
   - VicoGEL Banana (box of 24): per packet 33 g, 95 kcal, 24 g carbohydrate,
     130 mg sodium, 20 mg potassium. The gel also gives salt. The picture on
-    the box shows "Exp 12.2025"; Iker should check the real date on the packets.
+    the box shows "Exp 12.2025"; Iker checked the packets: good until July 2027.
 - Alpha's plan: about 1.5 gels per hour (one every 40 minutes, about 36 g
   carbohydrate per hour); a bowl of porridge at an aid station replaces one gel.
   Salt capsules: 1 per hour in the cool night (02:00-08:00), 2 per hour in the
