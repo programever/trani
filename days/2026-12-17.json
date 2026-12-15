@@ -2,9 +2,10 @@
   "date": "2026-12-17",
   "week": "Tuần 8 · bắt đầu giảm",
   "type": "sunday",
-  "why": "Iker đổi (15/12): lên Núi Dinh thứ Năm thay cho Chủ nhật 20/12. Khoảng 3 tiếng, mức dễ. Leo dốc thì đi bộ, đổ dốc chậm, bước ngắn. Thử gel và muối như ngày đua: 1 gel mỗi 40 phút, 1 - 2 viên muối Udaqua mỗi giờ.",
+  "why": "Iker đổi (15/12): lên Núi Lớn ở Vũng Tàu thứ Năm, thay cho Núi Dinh Chủ nhật 20/12. Khoảng 3 tiếng, mức dễ. Leo dốc thì đi bộ, đổ dốc chậm, bước ngắn. Thử gel và muối như ngày đua: 1 gel mỗi 40 phút, 1 - 2 viên muối Udaqua mỗi giờ.",
   "sun": {
-    "mountain": "3 tiếng"
+    "mountain": "3 tiếng",
+    "place": "Núi Lớn (Vũng Tàu)"
   },
   "locked": true
 }

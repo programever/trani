@@ -122,7 +122,7 @@ export type Am = { run: number } | { core: number; text: string; note?: string }
  * Sunday: a long run in the city (night: in the park from 03:00 with the headlamp), or Núi Dinh by day, or a road
  * marathon from 03:00 run easy as training (minutes: about how long it takes; Iker, 2026-11-10).
  */
-export type Sunday = { long: number; night?: boolean } | { mountain: string } | { marathon: number; goal?: number };
+export type Sunday = { long: number; night?: boolean } | { mountain: string; place?: string } | { marathon: number; goal?: number };
 
 /** week: the label over the title. why: one line under the title. locked: the daily job never rewrites it. */
 interface Base { date: DayKey; week: string; why?: string; locked?: boolean }
@@ -409,8 +409,8 @@ const longRun = (min: number, night: boolean): Item => ({
   steps: [{ name: 'Chạy đều mức dễ (Z2)', dose: dur(min), note: 'Lên cầu thì đi bộ nhanh hoặc chạy chậm. Không để nhịp tim lên Z4.' }, ...EAT_DRINK],
 });
 
-const mountain = (hours: string): Item => ({
-  time: '6:00', tag: 'train', text: `Chạy Núi Dinh ${hours}.`,
+const mountain = (hours: string, place = 'Núi Dinh'): Item => ({
+  time: '6:00', tag: 'train', text: `Chạy ${place} ${hours}.`,
   steps: [
     { name: 'Leo đều, mức dễ đến vừa (Z2 - Z3)', note: ['Không lên Z4. Bước ngắn và đều.', 'Dốc cao: đi bộ nhanh, có thể chống tay lên đùi.', 'Không bung sức sớm. Nửa đầu chậm là cách tốt nhất để không chuột rút.'] },
     { name: 'Chống gậy đúng cách', note: [
@@ -574,8 +574,8 @@ function sundayDay(week: string, s: Sunday): Day {
   } else if ('mountain' in s) {
     morning = [{ time: '4:00', tag: 'care', text: 'Thức dậy. Uống 1 ly nước.', note: 'Giờ có thể đổi tùy đường đi. Bắt đầu chạy lúc trời vừa sáng.' },
       eat('4:15', 'Ăn sáng vừa: nhiều tinh bột, ít dầu mỡ. Ăn trên xe cũng được.', 'Ăn 1,5 - 2 tiếng trước khi bắt đầu chạy.'),
-      mountain(s.mountain), recovery];
-    title = `Núi Dinh ${s.mountain}`;
+      mountain(s.mountain, s.place), recovery];
+    title = `${s.place ?? 'Núi Dinh'} ${s.mountain}`;
   } else if (s.night) {
     morning = [{ time: '2:00', tag: 'care', text: 'Thức dậy. Uống 1 ly nước.', note: 'Tối hôm trước đi ngủ lúc 19:30. Đèn đội đầu sạc đầy.' },
       eat('2:15', 'Ăn sáng nhẹ: tinh bột dễ tiêu, ít dầu mỡ.'), longRun(s.long, true), recovery];
