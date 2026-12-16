@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-24",
+  "week": "Tuần đua",
+  "type": "weekday",
+  "title": "Chạy dễ 30 phút và 4 lần chạy nhanh",
+  "am": null,
+  "pm": {
+    "kind": "run",
+    "min": 30,
+    "text": "Chạy dễ 30 phút. Cuối buổi chạy nhanh 4 lần, mỗi lần 20 giây.",
+    "note": "Đi bộ 1 phút giữa các lần chạy nhanh. Không mệt là đúng."
+  }
+}
