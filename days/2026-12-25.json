@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "week": "Tuần đua",
+  "type": "custom",
+  "day": {
+    "kind": "rest",
+    "title": "Nghỉ. Soạn đồ đua, ăn nhiều tinh bột.",
+    "week": "Tuần đua",
+    "sections": [
+      {
+        "name": "Sáng",
+        "items": [
+          {
+            "time": "6:30",
+            "tag": "care",
+            "text": "Thức dậy. Uống 1 ly nước."
+          },
+          {
+            "time": "7:30",
+            "tag": "eat",
+            "text": "Ăn sáng vừa: nhiều tinh bột."
+          }
+        ]
+      },
+      {
+        "name": "Trưa",
+        "items": [
+          {
+            "time": "12:00",
+            "tag": "eat",
+            "text": "Ăn trưa nặng: nhiều tinh bột, ít rau.",
+            "note": "Từ hôm nay đến ngày đua, ăn nhiều tinh bột hơn bình thường."
+          },
+          {
+            "time": "16:00",
+            "tag": "eat",
+            "text": "Ăn nhẹ: tinh bột."
+          }
+        ]
+      },
+      {
+        "name": "Tối",
+        "items": [
+          {
+            "time": "18:00",
+            "tag": "care",
+            "text": "Soạn đồ đua. Đồ bắt buộc của giải: Bình hoặc túi nước 1,5 lít. Vest hoặc ba lô. Còi. Điện thoại. Túi sơ cứu: băng thun, gạc, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt. Đèn đội đầu đủ sáng và pin dự phòng.",
+            "note": "Thêm: giày, gậy, nón, áo mưa, đồ ăn khi chạy, viên điện giải, tô, muỗng, ly, túi gửi đồ ghi số BIB và tên, sạc dự phòng."
+          },
+          {
+            "time": "19:00",
+            "tag": "eat",
+            "text": "Ăn tối nặng: nhiều tinh bột, ít dầu mỡ.",
+            "note": "Ăn món quen."
+          },
+          {
+            "time": "22:00",
+            "tag": "care",
+            "text": "Đi ngủ. Ngủ đủ 7 - 8 tiếng."
+          }
+        ]
+      }
+    ]
+  }
+}
