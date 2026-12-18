@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-26",
+  "week": "Tuần đua",
+  "type": "custom",
+  "day": {
+    "kind": "train",
+    "title": "Xuống Núi Dinh. Chạy rất nhẹ 20 phút. Ngủ sớm.",
+    "week": "Tuần đua",
+    "sections": [
+      {
+        "name": "Sáng",
+        "items": [
+          {
+            "time": "6:30",
+            "tag": "care",
+            "text": "Thức dậy. Uống 1 ly nước."
+          },
+          {
+            "time": "7:00",
+            "tag": "train",
+            "text": "Chạy rất nhẹ 20 phút (Z2).",
+            "note": "Chân nhẹ, không mệt. Chỉ để người không cứng."
+          },
+          {
+            "time": "7:45",
+            "tag": "eat",
+            "text": "Ăn sáng vừa: nhiều tinh bột."
+          },
+          {
+            "time": "9:00",
+            "tag": "care",
+            "text": "Đi ô tô xuống Núi Dinh. Mang theo nước và đồ ăn nhẹ."
+          }
+        ]
+      },
+      {
+        "name": "Trưa",
+        "items": [
+          {
+            "time": "12:00",
+            "tag": "eat",
+            "text": "Ăn trưa nặng: nhiều tinh bột, ít rau, ít dầu mỡ.",
+            "note": "Món quen. Không thử món mới."
+          },
+          {
+            "time": "13:00",
+            "tag": "care",
+            "text": "Ngủ trưa 2 tiếng.",
+            "note": "Tối nay ngủ ít, nên ngủ bù từ trưa."
+          },
+          {
+            "time": "15:30",
+            "tag": "eat",
+            "text": "Ăn nhẹ: tinh bột."
+          }
+        ]
+      },
+      {
+        "name": "Tối",
+        "items": [
+          {
+            "time": "17:00",
+            "tag": "care",
+            "text": "Kiểm tra lại đồ đua, số đeo (bib), sạc đồng hồ và đèn. Soạn sẵn đồ mặc lúc 23 giờ."
+          },
+          {
+            "time": "17:30",
+            "tag": "eat",
+            "text": "Ăn tối sớm, vừa: nhiều tinh bột, ít rau, ít dầu mỡ."
+          },
+          {
+            "time": "19:00",
+            "tag": "care",
+            "text": "Đi ngủ. Đặt báo thức 23:00.",
+            "note": "Ngủ được 4 tiếng là tốt. Không ngủ được cũng không sao: nằm nghỉ, nhắm mắt."
+          }
+        ]
+      }
+    ]
+  }
+}
