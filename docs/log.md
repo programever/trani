@@ -23,7 +23,8 @@ are listed here only when Alpha copies them in.
 - Iker ran only 35 minutes on Sunday 20 (the plan was 1 hour 30, easy). Reason: Iker
   was busy. Iker asked if today should be longer. Alpha: no. Six days before the
   race a missed run is not made up. Today stays rest with core, as planned.
-  The result of Núi Lớn on Thursday 17 is still not known.
+- Núi Lớn on Thursday 17: Iker said "all ok". The gels and the Udaqua salt
+  capsules worked, no stomach problem reported. The race plan for food and salt stays.
 
 ## 2026-12-15 (Tuesday)
 
