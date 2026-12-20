@@ -20,8 +20,8 @@ are listed here only when Alpha copies them in.
 
 ## 2026-12-21 (Monday)
 
-- Iker ran only 35 minutes on Sunday 20 (the plan was 1 hour 30, easy). Reason not
-  given yet. Iker asked if today should be longer. Alpha: no. Six days before the
+- Iker ran only 35 minutes on Sunday 20 (the plan was 1 hour 30, easy). Reason: Iker
+  was busy, no pain. Iker asked if today should be longer. Alpha: no. Six days before the
   race a missed run is not made up. Today stays rest with core, as planned.
   The result of Núi Lớn on Thursday 17 is still not known.
 
