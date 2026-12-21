@@ -25,6 +25,10 @@ are listed here only when Alpha copies them in.
   race a missed run is not made up. Today stays rest with core, as planned.
 - Núi Lớn on Thursday 17: Iker said "all ok". The gels and the Udaqua salt
   capsules worked, no stomach problem reported. The race plan for food and salt stays.
+- Iker leaves for Núi Dinh at 21:00 on Saturday 26 and asked for no run that day.
+  Alpha agreed and changed Saturday on the page: no run, sleep late, nap 2-3 hours,
+  check gear at 17:00, dinner 18:00, rest 19:00, leave 21:00. The race page now says
+  23:00 arrive at Núi Dinh (not wake up).
 
 ## 2026-12-15 (Tuesday)
 

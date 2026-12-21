@@ -201,10 +201,9 @@ test("the race week and the race day (the organizer's page, 2026-10-22)", () => 
   assert.match(dayOf('2026-12-25').title, /Soạn đồ/);
   assert.match(textOf(dayOf('2026-12-25')), /Còi/, 'the gear the organizer asks for is listed');
   const eve = dayOf('2026-12-26');
-  assert.match(eve.title, /Xuống Núi Dinh/);
-  assert.match(textOf(eve), /20 phút/);
-  assert.match(textOf(eve), /"19:00"/, 'early sleep: the race starts at 02:00');
-  assert.deepEqual(P.habaItems(eve), ['jog']);
+  assert.equal(eve.kind, 'rest', 'no run on Saturday: Iker leaves for Núi Dinh at 21:00 (Iker, 2026-12-21)');
+  assert.match(textOf(eve), /"21:00"/);
+  assert.ok(!eve.sections.some(s => s.items.some(i => i.tag === 'train')));
   const race = dayOf(P.RACE);
   assert.equal(race.kind, 'race');
   assert.deepEqual(race.sections.map(s => s.name), ['Thông tin giải', 'Trước giờ xuất phát', 'Trong giải', 'Sau khi về đích']);

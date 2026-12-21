@@ -3,33 +3,23 @@
   "week": "Tuần đua",
   "type": "custom",
   "day": {
-    "kind": "train",
-    "title": "Xuống Núi Dinh. Chạy rất nhẹ 20 phút. Ngủ sớm.",
+    "kind": "rest",
+    "title": "Nghỉ chạy. Ngủ bù. 21:00 đi Núi Dinh.",
     "week": "Tuần đua",
     "sections": [
       {
         "name": "Sáng",
         "items": [
           {
-            "time": "6:30",
-            "tag": "care",
-            "text": "Thức dậy. Uống 1 ly nước."
-          },
-          {
             "time": "7:00",
-            "tag": "train",
-            "text": "Chạy rất nhẹ 20 phút (Z2).",
-            "note": "Chân nhẹ, không mệt. Chỉ để người không cứng."
+            "tag": "care",
+            "text": "Thức dậy. Uống 1 ly nước.",
+            "note": "Ngủ thêm nếu được. Đêm nay ngủ rất ít."
           },
           {
-            "time": "7:45",
+            "time": "7:30",
             "tag": "eat",
             "text": "Ăn sáng vừa: nhiều tinh bột."
-          },
-          {
-            "time": "9:00",
-            "tag": "care",
-            "text": "Đi ô tô xuống Núi Dinh. Mang theo nước và đồ ăn nhẹ."
           }
         ]
       },
@@ -45,11 +35,11 @@
           {
             "time": "13:00",
             "tag": "care",
-            "text": "Ngủ trưa 2 tiếng.",
-            "note": "Tối nay ngủ ít, nên ngủ bù từ trưa."
+            "text": "Ngủ trưa 2 - 3 tiếng.",
+            "note": "Đêm nay ngủ rất ít, nên ngủ bù từ trưa."
           },
           {
-            "time": "15:30",
+            "time": "16:00",
             "tag": "eat",
             "text": "Ăn nhẹ: tinh bột."
           }
@@ -61,18 +51,24 @@
           {
             "time": "17:00",
             "tag": "care",
-            "text": "Kiểm tra lại đồ đua, số đeo (bib), sạc đồng hồ và đèn. Soạn sẵn đồ mặc lúc 23 giờ."
+            "text": "Kiểm tra lại đồ đua, số đeo (bib), sạc đồng hồ, đèn và điện thoại. Mặc sẵn hoặc soạn sẵn đồ chạy."
           },
           {
-            "time": "17:30",
+            "time": "18:00",
             "tag": "eat",
-            "text": "Ăn tối sớm, vừa: nhiều tinh bột, ít rau, ít dầu mỡ."
+            "text": "Ăn tối vừa: nhiều tinh bột, ít rau, ít dầu mỡ."
           },
           {
             "time": "19:00",
             "tag": "care",
-            "text": "Đi ngủ. Đặt báo thức 23:00.",
-            "note": "Ngủ được 4 tiếng là tốt. Không ngủ được cũng không sao: nằm nghỉ, nhắm mắt."
+            "text": "Nằm nghỉ, ngủ 1 - 1,5 tiếng nếu được.",
+            "note": "Không ngủ được cũng không sao: nằm nghỉ, nhắm mắt."
+          },
+          {
+            "time": "21:00",
+            "tag": "care",
+            "text": "Đi Núi Dinh. Mang theo bữa ăn trước giờ chạy và nước.",
+            "note": "Nếu không phải lái xe: ngủ trên xe."
           }
         ]
       }

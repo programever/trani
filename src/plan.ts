@@ -617,7 +617,7 @@ export function raceDay(): Day {
         { time: 'Trạm', tag: 'eat', text: 'Trạm có cháo và nước ngọt. Mang tô, muỗng, ly của mình.', note: 'Túi gửi đồ ở Expo. Xe về thành phố từ 12:00 đến 18:30.' },
       ] },
       { name: 'Trước giờ xuất phát', items: [
-        { time: '23:00', tag: 'care', text: 'Thức dậy, 3 tiếng trước giờ chạy. Uống 1 ly nước.' },
+        { time: '23:00', tag: 'care', text: 'Đến Núi Dinh (giờ tùy đường đi). Uống 1 ly nước. Còn thời gian thì nằm nghỉ.' },
         { time: '23:30', tag: 'eat', text: 'Ăn sáng vừa: nhiều tinh bột, ít dầu mỡ, món quen.', note: 'Không thử món mới.' },
         { time: '01:00', tag: 'eat', text: 'Uống 300 - 500 ml nước có điện giải. Kiểm tra đồ lần cuối. Đến chỗ tập trung.' },
       ] },

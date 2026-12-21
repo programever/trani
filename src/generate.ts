@@ -79,24 +79,24 @@ function gearDay(): P.Day {
 
 /** Saturday 26 Dec: a very short run, the drive to Núi Dinh, a long nap, early sleep (the race starts at 02:00). */
 function eveDay(): P.Day {
+  // Iker, 2026-12-21: leaves for Núi Dinh at 21:00 on Saturday, so no run that day.
   return {
-    kind: 'train', title: 'Xuống Núi Dinh. Chạy rất nhẹ 20 phút. Ngủ sớm.', week: 'Tuần đua',
+    kind: 'rest', title: 'Nghỉ chạy. Ngủ bù. 21:00 đi Núi Dinh.', week: 'Tuần đua',
     sections: [
       { name: 'Sáng', items: [
-        item('6:30', 'care', 'Thức dậy. Uống 1 ly nước.'),
-        item('7:00', 'train', 'Chạy rất nhẹ 20 phút (Z2).', 'Chân nhẹ, không mệt. Chỉ để người không cứng.'),
-        item('7:45', 'eat', 'Ăn sáng vừa: nhiều tinh bột.'),
-        item('9:00', 'care', 'Đi ô tô xuống Núi Dinh. Mang theo nước và đồ ăn nhẹ.'),
+        item('7:00', 'care', 'Thức dậy. Uống 1 ly nước.', 'Ngủ thêm nếu được. Đêm nay ngủ rất ít.'),
+        item('7:30', 'eat', 'Ăn sáng vừa: nhiều tinh bột.'),
       ] },
       { name: 'Trưa', items: [
         item('12:00', 'eat', 'Ăn trưa nặng: nhiều tinh bột, ít rau, ít dầu mỡ.', 'Món quen. Không thử món mới.'),
-        item('13:00', 'care', 'Ngủ trưa 2 tiếng.', 'Tối nay ngủ ít, nên ngủ bù từ trưa.'),
-        item('15:30', 'eat', 'Ăn nhẹ: tinh bột.'),
+        item('13:00', 'care', 'Ngủ trưa 2 - 3 tiếng.', 'Đêm nay ngủ rất ít, nên ngủ bù từ trưa.'),
+        item('16:00', 'eat', 'Ăn nhẹ: tinh bột.'),
       ] },
       { name: 'Tối', items: [
-        item('17:00', 'care', 'Kiểm tra lại đồ đua, số đeo (bib), sạc đồng hồ và đèn. Soạn sẵn đồ mặc lúc 23 giờ.'),
-        item('17:30', 'eat', 'Ăn tối sớm, vừa: nhiều tinh bột, ít rau, ít dầu mỡ.'),
-        item('19:00', 'care', 'Đi ngủ. Đặt báo thức 23:00.', 'Ngủ được 4 tiếng là tốt. Không ngủ được cũng không sao: nằm nghỉ, nhắm mắt.'),
+        item('17:00', 'care', 'Kiểm tra lại đồ đua, số đeo (bib), sạc đồng hồ, đèn và điện thoại. Mặc sẵn hoặc soạn sẵn đồ chạy.'),
+        item('18:00', 'eat', 'Ăn tối vừa: nhiều tinh bột, ít rau, ít dầu mỡ.'),
+        item('19:00', 'care', 'Nằm nghỉ, ngủ 1 - 1,5 tiếng nếu được.', 'Không ngủ được cũng không sao: nằm nghỉ, nhắm mắt.'),
+        item('21:00', 'care', 'Đi Núi Dinh. Mang theo bữa ăn trước giờ chạy và nước.', 'Nếu không phải lái xe: ngủ trên xe.'),
       ] },
     ],
   };
