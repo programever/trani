@@ -99,11 +99,14 @@ bottles when leaving. Time = the next part, good day to safe day.
 | WS1 | 25.8 | 6.1 km, flat then forest | 1:00-1:10 | 1 L | no food: gel |
 | CP2 | 31.9 | 4.9 km, climb +450 m | 1:20-1:30 | 1 L | eat; +1 salt |
 | CP1 lap 3 | 36.8 | 5.5 km, down to CP3 | 1:10-1:20 | 1 L | eat; start 2 salt per hour |
-| CP3 | 42.3 | 5.3 km, biggest climb, midday | 1:40-2:00 | **1.5 L full** | eat well, water on head; leave before 11:30 |
-| WS2 | 47.6 | 3.2 km | 0:45-0:55 | 1 L | no food: gel; water on head |
-| CP4 | 50.8 | 2.8 km | 0:30-0:35 | 0.75 L | eat; COT 15:15 |
-| CP1 lap 4 | 53.6 | 5.3 km, a hill then down | 1:10-1:30 | 1.25 L | eat; COT 16:00 |
+| CP3 | 42.3 | 5.3 km, biggest climb, midday | 1:40-2:00 | **2 L (1.5 L + extra 0.5 L flask)** | eat well, water on head; leave before 11:30 |
+| WS2 | 47.6 | 3.2 km | 0:45-0:55 | **1.5 L full** | no food: gel; water on head |
+| CP4 | 50.8 | 2.8 km | 0:30-0:35 | 1 L | eat; COT 15:15 |
+| CP1 lap 4 | 53.6 | 5.3 km, a hill then down | 1:10-1:30 | **1.5 L full** | eat; COT 16:00 |
 | WS3 | 58.9 | 5.5 km, last hill | 1:20-1:40 | **1.5 L full** | gel and salt for the last hill |
 
+Iker, 2026-12-22: "cung cam" (km 40-60) needs a lot of water. There, count about
+1 L per hour, drink 2 cups at every station before leaving, and keep 2-3 salt capsules
+per hour (much water without salt is a risk too).
 Rule: arrive at each station with a little water left. If a bottle was empty before a
 station, fill more at the next one.
