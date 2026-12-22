@@ -48,6 +48,10 @@ are listed here only when Alpha copies them in.
   Kiss the Rain 40K (July) Iker also had a cramp, but it was the regular race, not the
   "star" one, with less climbing. In Harvest Moon 50K and Harvest Flowers 40K: cramps,
   and at km 30-35 a feeling like "hitting the wall" in a marathon (out of energy).
+- Iker on why the marathon of 29 November went well: in that week Iker ate a lot of
+  carbohydrate and drank no alcohol, and in the race ate and took salt all the time,
+  every 30 minutes. Alpha proposed the same for this week and the race (every 30
+  minutes instead of 40). Waiting for Iker's yes.
 
 ## 2026-12-21 (Monday)
 
