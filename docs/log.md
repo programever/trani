@@ -24,6 +24,9 @@ are listed here only when Alpha copies them in.
   62.5 km and about 3000 m up (less than the 3500 m first published). The points and the
   hard parts are now in docs/race.md. Alpha sent a time plan per station for 14 hours,
   and the times that still finish in 16 hours.
+- Then Iker sent the official map: 64.4 km, 3448 m up, finish by 18:30, cut-offs
+  CP3 12:30, CP4 15:15, CP1 lap 4 16:00. Food only at the CPs. race.md updated.
+  Alpha sent new times: 14 hours = CP3 10:19, CP4 12:51, finish 16:00.
 
 ## 2026-12-21 (Monday)
 

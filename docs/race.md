@@ -32,35 +32,34 @@ memory. Iker is registered for the 65 km.
 - Page: https://tikpik.vn/events/dinh-harvest-final-2026/ (the rules PDF is
   linked there).
 
-## The course, from the GPX file (Iker sent it on 2026-12-22)
+## The official course (organizer's map, sent by Iker on 2026-12-22)
 
-Measured by Alpha from the file "65K Dinh Final 2026 - CP" (made with gpx.studio). The
-heights come from a map, not from a watch, so they are close but not exact.
+- **64.4 km, 3448 m up, 3442 m down.** Start 02:00, **finish by 18:30** (16 hours 30,
+  not 16 hours and 18:00 as first written above).
+- Cut-off times (COT: the latest time to leave a point; later runners are stopped):
+  CP3 Cam Plus 12:30, CP4 Betong 15:15, CP1 lap 4 16:00, finish 18:30.
+- What each point has: CP = water, electrolyte drink, fruit, real food, medical help.
+  WS = water, electrolyte drink, medical help only (no food). Start and finish have WC.
 
-- **62.5 km, about 3000 m up and 3000 m down.** Lowest point about 10 m, highest about 505 m.
-  Start and finish at the same place.
-- The track passes these points (km from the start). A point counts when the track
-  passes within 80 m of it. CP1 "chân ống nước" is passed many times; not every pass
-  may be a real stop.
+| km | Point | Food | COT |
+|---|---|---|---|
+| 0 | Start, Hồ Bên Suối | - | 02:00 start |
+| 7.1 | CP1 chân ống nước, lap 1 | yes | |
+| 17.1 | CP1 chân ống nước, lap 2 | yes | |
+| 25.8 | WS1 Hồ câu | no | |
+| 31.9 | CP2 Ngọc Sơn Dinh | yes | |
+| 36.8 | CP1 chân ống nước, lap 3 | yes | |
+| 42.3 | CP3 Cam Plus | yes | 12:30 |
+| 47.6 | WS2 Châu Pha | no | |
+| 50.8 | CP4 Betong | yes | 15:15 |
+| 53.6 | CP1 chân ống nước, lap 4 | yes | 16:00 |
+| 58.9 | WS3 Di đà sơn | no | |
+| 64.4 | Finish | yes | 18:30 |
 
-| km | Point | Height |
-|---|---|---|
-| 5.2 | WS3 Di đà sơn (water) | 199 m |
-| 6.9 | CP1 chân ống nước | 283 m |
-| 11.2 | CP4 Betong | 316 m |
-| 16.6 | CP1 chân ống nước | 283 m |
-| 25.1 | WS1 Hồ câu (water) | 12 m |
-| 31.0 | CP2 Ngọc Sơn Dinh | 41 m |
-| 35.7 | CP1 chân ống nước | 283 m |
-| 41.0 | CP3 Cam Plus | 32 m |
-| 46.2 | WS2 Châu Pha (water) | 315 m |
-| 49.3 | CP4 Betong | 316 m |
-| 52.1 | CP1 chân ống nước | 283 m |
-| 55.7 | CP1 chân ống nước | 283 m |
-| 57.2 | WS3 Di đà sơn (water) | 199 m |
-| 62.5 | Finish | 30 m |
-
-- Hard parts: km 0-11 climb about 550 m in the dark; km 17.5-20 a steep way down (about
-  320 m); km 20-27 almost flat; km 27-35 climb about 450 m; km 35-40 down about 500 m;
-  **km 40-46 the biggest climb, about 580 m, around 11:00-13:00 in the heat**; km 55-60
-  down about 350 m; a small hill in the last 2.5 km.
+- The GPX file Iker sent measures 62.5 km and about 3000 m up (heights from a map). The
+  official numbers above are used for the plan.
+- Hard parts (from the profile): km 0-11 the first long climb in the dark, up to about
+  470 m; a steep way down to about km 20; km 20-28 almost flat; climb to about 450 m
+  before km 36.8; down to CP3; **after CP3 (km 42.3) the biggest climb, to about 500 m,
+  around 11:00-13:00 in the heat**; a long way down after km 55; a small hill before the
+  finish.
