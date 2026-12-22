@@ -83,3 +83,27 @@ Main rules against the cramp (Iker's cramps come after about 4-5 hours on long c
 the front thigh and the calf): slow phases 1 and 2; salt every hour from the start; eat at
 every CP; poles on every climb; short steps on every way down; at the first twitch slow
 down, take one extra salt capsule, drink and eat. Leave CP3 (km 42.3) before 11:30.
+
+## At each station (Iker, 2026-12-22: no helper at the stations)
+
+Iker carries all gels (about 20) and salt (about 30) from the start; the stations give
+only water, electrolyte drink, and at the CPs fruit and real food. Water need: about
+0.5 L per hour at night, 0.7-0.8 L per hour in the heat. "Fill" = what to have in the
+bottles when leaving. Time = the next part, good day to safe day.
+
+| Leave | km | Next part | Time | Fill | Also |
+|---|---|---|---|---|---|
+| Start | 0 | 7.1 km, road and climb | 1:10-1:20 | 1 L | 1 salt at the start |
+| CP1 lap 1 | 7.1 | 10 km forest, dark | 2:00-2:25 | 1 L | eat a little, electrolyte cup |
+| CP1 lap 2 | 17.1 | 8.7 km, steep down then flat | 1:20-1:35 | 1 L | eat real food |
+| WS1 | 25.8 | 6.1 km, flat then forest | 1:00-1:10 | 1 L | no food: gel |
+| CP2 | 31.9 | 4.9 km, climb +450 m | 1:20-1:30 | 1 L | eat; +1 salt |
+| CP1 lap 3 | 36.8 | 5.5 km, down to CP3 | 1:10-1:20 | 1 L | eat; start 2 salt per hour |
+| CP3 | 42.3 | 5.3 km, biggest climb, midday | 1:40-2:00 | **1.5 L full** | eat well, water on head; leave before 11:30 |
+| WS2 | 47.6 | 3.2 km | 0:45-0:55 | 1 L | no food: gel; water on head |
+| CP4 | 50.8 | 2.8 km | 0:30-0:35 | 0.75 L | eat; COT 15:15 |
+| CP1 lap 4 | 53.6 | 5.3 km, a hill then down | 1:10-1:30 | 1.25 L | eat; COT 16:00 |
+| WS3 | 58.9 | 5.5 km, last hill | 1:20-1:40 | **1.5 L full** | gel and salt for the last hill |
+
+Rule: arrive at each station with a little water left. If a bottle was empty before a
+station, fill more at the next one.

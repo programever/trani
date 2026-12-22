@@ -32,6 +32,8 @@ are listed here only when Alpha copies them in.
   clothes, papers, the drop bag, and what to take on Saturday at 21:00.
 - Iker split the course into six phases and asked for a plan to finish without a cramp.
   Alpha measured each phase and wrote a plan per phase (in race.md: "Race plan by phase").
+- Iker has no helper at the stations and carries all gels and salt. Asked how much
+  water to take and what to do at each station. Table in race.md ("At each station").
 
 ## 2026-12-21 (Monday)
 
