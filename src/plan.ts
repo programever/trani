@@ -601,41 +601,52 @@ function sundayDay(week: string, s: Sunday): Day {
 /** What the organizer asks every 65 km runner to carry (Dinh Harvest Final 2026, read on 2026-10-22). */
 export const RACE_GEAR = 'Bình hoặc túi nước 1,5 lít. Vest hoặc ba lô. Còi. Điện thoại. Túi sơ cứu: băng thun, gạc, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt. Đèn đội đầu đủ sáng và pin dự phòng.';
 
-/** The race day: Dinh Harvest Final 2026, 65 km, start 02:00, 16 hours (the organizer's page, 2026-10-22). */
+/**
+ * The race day: a checklist only (Iker, 2026-12-22: "chỉ cần check list thôi"). The times per station and the GPX
+ * are in Iker's Pace app, not here. The course and the cut-offs are in docs/race.md.
+ */
 export function raceDay(): Day {
+  const c = (text: string, note?: string): Item => ({ time: '☐', tag: 'care', text, ...(note ? { note } : {}) });
   return {
-    kind: 'race', title: 'Ngày đua: 65 km Núi Dinh', week: 'Dinh Harvest Final 2026 · Chủ nhật 27/12',
+    kind: 'race', title: 'Ngày đua: 65 km Núi Dinh', week: 'Dinh Harvest Final 2026 · Chủ nhật 27/12 · xuất phát 02:00',
     sections: [
-      { name: 'Thông tin giải', items: [
-        { time: 'Xuất phát', tag: 'care', text: '02:00 tại Hồ Bên Suối. Tập trung 01:00 - 01:45, kiểm tra đồ bắt buộc.' },
-        { time: 'Giới hạn', tag: 'care', text: 'Về đích trước 18:00. Giới hạn 16 tiếng.',
-          note: 'Tức là trung bình 14 phút 45 giây mỗi km, tính cả lúc dừng ở trạm.' },
-        { time: 'Mục tiêu', tag: 'train', text: 'Trung bình 13 phút mỗi km: về đích khoảng 14 tiếng, dư 2 tiếng.', note: 'Dừng ở mỗi trạm không quá 5 phút.' },
-        { time: 'Leo', tag: 'care', text: 'Ban tổ chức chưa công bố số mét leo. Trang đăng ký ghi tạm khoảng 3.500 m.' },
-        { time: 'Đêm', tag: 'care', text: '4 tiếng đầu chạy trong đêm, trời sáng khoảng 6 giờ.' },
-        { time: 'Đồ bắt buộc', tag: 'care', text: RACE_GEAR, note: 'Thiếu đồ: bị cộng 30 phút hoặc bị loại.' },
-        { time: 'Trạm', tag: 'eat', text: 'Trạm có cháo và nước ngọt. Mang tô, muỗng, ly của mình.', note: 'Túi gửi đồ ở Expo. Xe về thành phố từ 12:00 đến 18:30.' },
+      { name: 'Đồ bắt buộc', items: [
+        c('Bình hoặc túi nước, tổng 1,5 lít.', 'Thiếu một món đồ bắt buộc: bị cộng 30 phút hoặc bị loại.'),
+        c('Vest chạy hoặc ba lô.'),
+        c('Còi.'),
+        c('Điện thoại, sạc đầy pin.'),
+        c('Túi sơ cứu: băng thun, gạc, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt.'),
+        c('Đèn đội đầu đủ sáng, sạc đầy, và pin dự phòng.'),
       ] },
-      { name: 'Trước giờ xuất phát', items: [
-        { time: '23:00', tag: 'care', text: 'Đến Núi Dinh (giờ tùy đường đi). Uống 1 ly nước. Còn thời gian thì nằm nghỉ.' },
-        { time: '23:30', tag: 'eat', text: 'Ăn sáng vừa: nhiều tinh bột, ít dầu mỡ, món quen.', note: 'Không thử món mới.' },
-        { time: '01:00', tag: 'eat', text: 'Uống 300 - 500 ml nước có điện giải. Kiểm tra đồ lần cuối. Đến chỗ tập trung.' },
+      { name: 'Ăn và muối', items: [
+        c('Khoảng 20 gói gel VicoGEL.', '1 gói mỗi 40 phút. Ở trạm CP có đồ ăn thật: ăn cháo, cơm, trái cây thay gel lần đó.'),
+        c('25 - 30 viên muối Udaqua, trong túi nhỏ chống nước.', 'Ban đêm 1 viên mỗi giờ. Trời nóng 2 viên mỗi giờ. Tối đa 3 viên mỗi giờ.'),
+        c('Tô, muỗng, ly của mình.', 'Trạm không có tô, ly cho vận động viên.'),
+        c('Một ít đồ ăn thật mình thích: chuối, xôi nắm nhỏ, kẹo mềm.'),
       ] },
-      { name: 'Trong giải', items: [
-        { time: 'Giờ 1 - 3', tag: 'train', text: 'Leo ở mức dễ (Z2). Dốc thì đi bộ nhanh, bước ngắn. Không đua với ai.',
-          note: 'Nửa đầu chậm là cách tốt nhất để không chuột rút.' },
-        { time: 'Gậy', tag: 'train', text: 'Dùng gậy từ con dốc đầu tiên. Luồn tay qua quai, cầm nhẹ.' },
-        { time: 'Mỗi giờ', tag: 'eat', text: 'Ăn khoảng 60 g tinh bột dễ ăn. Ăn ngay từ giờ đầu.' },
-        { time: 'Mỗi giờ', tag: 'eat', text: 'Uống theo cơn khát, khoảng 400 - 600 ml. 1 viên điện giải mỗi giờ, 2 viên khi trời nóng.' },
-        { time: 'Giờ 3 - 5', tag: 'care', text: 'Chuột rút hay đến ở giờ thứ 5. Từ giờ thứ 3: chậm lại một chút, bước ngắn hơn khi leo, ăn và uống muối đều.' },
-        { time: 'Chuột rút', tag: 'care', text: 'Đi chậm lại, bước ngắn hơn, ăn và uống. Giãn nhẹ cơ đó 20 - 30 giây, rồi đi tiếp thật chậm. Đừng dừng lại quá lâu.' },
-        { time: 'Nửa sau', tag: 'train', text: 'Còn khỏe thì tăng dần. Đổ dốc bước ngắn và nhẹ, không đẩy thêm, để giữ đùi trước.' },
-        { time: 'Trưa', tag: 'care', text: 'Từ 11 giờ trời nắng. Đội nón, uống nhiều hơn, dội nước lên đầu và gáy ở trạm.' },
+      { name: 'Mặc và mang', items: [
+        c('Giày chạy núi đã quen chân. Không dùng giày mới.'),
+        c('Vớ, và thêm 1 đôi dự phòng.'),
+        c('Gậy chạy núi.'),
+        c('Nón hoặc khăn che nắng, kính râm.'),
+        c('Kem chống nắng.'),
+        c('Vaseline hoặc kem chống cọ xát: nách, đùi trong, bàn chân.'),
+        c('Áo khoác mỏng cho lúc lạnh ban đêm.'),
+        c('Đồng hồ sạc đầy, bật chế độ tiết kiệm pin. Pace app đã có file GPX.'),
       ] },
-      { name: 'Sau khi về đích', items: [
-        { time: 'Ngay sau', tag: 'eat', text: 'Uống nước. Ăn nhẹ: tinh bột và đạm.' },
-        { time: '1 - 2 tiếng sau', tag: 'eat', text: 'Ăn nặng: nhiều tinh bột và nhiều đạm.' },
-        { time: 'Tuần sau', tag: 'care', text: 'Nghỉ chạy. Chỉ đi bộ nhẹ, ngủ nhiều.' },
+      { name: 'Giấy tờ', items: [
+        c('Số đeo áo (BIB) và kim gài.'),
+        c('Giấy tờ tùy thân và một ít tiền mặt.'),
+      ] },
+      { name: 'Túi gửi đồ (lấy lại ở đích)', items: [
+        c('Bộ đồ khô để thay.'),
+        c('Dép.'),
+        c('Khăn.'),
+        c('Đồ ăn sau khi chạy.'),
+      ] },
+      { name: 'Trước khi đi (thứ Bảy 21:00)', items: [
+        c('Bữa ăn trước giờ chạy: nhiều tinh bột, ít dầu mỡ, món quen. Ăn khoảng 23:00 - 23:30.'),
+        c('Nước để uống trên xe.'),
       ] },
     ],
   };

@@ -27,6 +27,9 @@ are listed here only when Alpha copies them in.
 - Then Iker sent the official map: 64.4 km, 3448 m up, finish by 18:30, cut-offs
   CP3 12:30, CP4 15:15, CP1 lap 4 16:00. Food only at the CPs. race.md updated.
   Alpha sent new times: 14 hours = CP3 10:19, CP4 12:51, finish 16:00.
+- Iker: the race page should be a checklist only; the times and the GPX are in the
+  Pace app. Alpha changed the race page to a checklist: required gear, food and salt,
+  clothes, papers, the drop bag, and what to take on Saturday at 21:00.
 
 ## 2026-12-21 (Monday)
 

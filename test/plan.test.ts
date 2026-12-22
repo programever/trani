@@ -50,7 +50,7 @@ test('every day has morning, noon and evening, with times', () => {
       for (const it of s.items) assert.ok(it.time && it.text && !it.text.includes('undefined'), `${k} ${it.text}`);
     }
     const eats = d.sections.flatMap(s => s.items).filter(i => i.tag === 'eat').length;
-    assert.ok(eats >= 3, `${k}: at least 3 meals`);
+    if (k !== P.RACE) assert.ok(eats >= 3, `${k}: at least 3 meals`); // the race page is a checklist (Iker, 2026-12-22)
   }
 });
 
@@ -206,10 +206,10 @@ test("the race week and the race day (the organizer's page, 2026-10-22)", () => 
   assert.ok(!eve.sections.some(s => s.items.some(i => i.tag === 'train')));
   const race = dayOf(P.RACE);
   assert.equal(race.kind, 'race');
-  assert.deepEqual(race.sections.map(s => s.name), ['Thông tin giải', 'Trước giờ xuất phát', 'Trong giải', 'Sau khi về đích']);
+  // A checklist only (Iker, 2026-12-22); times and the GPX are in the Pace app.
+  assert.ok(race.sections.every(s => s.items.every(i => i.time === '☐')), 'every line is a checklist line');
   const t = textOf(race);
-  for (const s of ['02:00', '16 tiếng', 'chưa công bố', '13 phút mỗi km', 'giờ thứ 5', 'Đèn đội đầu', 'tô, muỗng, ly']) assert.match(t, new RegExp(s), s);
-  assert.doesNotMatch(t, /4000|4\.000|3500|3\.500 m leo/, 'no climb number given as a fact');
+  for (const s of ['02:00', 'Còi', 'Đèn đội đầu', 'Tô, muỗng, ly', 'VicoGEL', 'Udaqua', 'BIB']) assert.match(t, new RegExp(s), s);
 });
 
 test('states and counts', () => {
