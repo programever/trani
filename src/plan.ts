@@ -619,12 +619,13 @@ export function raceDay(): Day {
         c('Đèn đội đầu đủ sáng, sạc đầy, và pin dự phòng.'),
       ] },
       { name: 'Ăn và muối', items: [
-        c('Khoảng 20 gói gel VicoGEL.', '1 gói mỗi 40 phút. Ở trạm CP có đồ ăn thật: ăn cháo, cơm, trái cây thay gel lần đó.'),
-        c('25 - 30 viên muối Udaqua, trong túi nhỏ chống nước.', 'Ban đêm 1 viên mỗi giờ. Trời nóng 2 viên mỗi giờ. Tối đa 3 viên mỗi giờ.'),
+        c('24 gói gel VicoGEL.', 'Mỗi 40 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm. Khoảng 21 lần trong 14 tiếng.'),
+        c('25 viên muối Udaqua, trong túi nhỏ chống nước.', 'Mỗi 40 phút 1 viên, cùng lúc với gel. Thêm 1 viên khi cơ bắt đầu giật.'),
         c('Tô, muỗng, ly của mình.', 'Trạm không có tô, ly cho vận động viên.'),
         c('Một ít đồ ăn thật mình thích: chuối, xôi nắm nhỏ, kẹo mềm.'),
       ] },
       { name: 'Mặc và mang', items: [
+        c('Quần dài và áo dài tay: mỏng, màu sáng, mau khô, đã mặc thử khi chạy dài.'),
         c('Giày chạy núi đã quen chân. Không dùng giày mới.'),
         c('Vớ, và thêm 1 đôi dự phòng.'),
         c('Gậy chạy núi.'),
