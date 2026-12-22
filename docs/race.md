@@ -64,73 +64,47 @@ memory. Iker is registered for the 65 km.
   around 11:00-13:00 in the heat**; a long way down after km 55; a small hill before the
   finish.
 
-## Race plan by phase (Iker and Alpha, 2026-12-22)
+## The race plan (Iker and Alpha, 2026-12-22; replaces the drafts of the same day)
 
-Iker split the course into six phases. Numbers measured by Alpha from the GPX file and
-scaled to the official 64.4 km and 3448 m. Times: a good day (finish about 16:00) and a
-safe day (finish about 17:30). The finish closes at 18:30.
+Target: 14 hours, finish about 16:00. Built from the official course, the GPX heights, and
+Iker's key fact: alone in training, cung cam (km 40-60) took 4 hours. Poles are not in this
+plan: Iker uses them on every climb and not on the way down, and the Pace app reminds him.
 
-| Phase | km | Ground | Up / down | End, good day | End, safe day |
+**Gel and salt (Iker's rule):** every 40 minutes 1 gel and 1 salt capsule, day and night
+(at 02:00 Iker already sweats a lot). About 21 of each for 14 hours: carry 24 gels and
+25 capsules. One extra capsule at the first twitch of a cramp.
+
+**Stops:** CP 5 minutes (water and food), WS 3 minutes (water only).
+
+| Point | km | Arrive | Part before it | Pace on that part | Food |
 |---|---|---|---|---|---|
-| 1 | 0-7.1 | road, flat then climbing | +370 / -60 | 03:15 | 03:25 |
-| 2 | 7.1-20 | forest, up and down, dark | +700 / -870 | 05:55 | 06:20 |
-| 3 | 20-29 | flat road | +50 / -170 | 07:10 | 07:40 |
-| 4 | 29-40 | forest, up and down | +870 / -700 | 10:00 | 10:50 |
-| 5 | 40-60 | "cung cam huyền thoại", hottest hours | +1210 / -1230 | 14:55 | 16:15 |
-| 6 | 60-64.4 | one hill, then the finish | +250 / -400 | 16:00 | 17:30 |
+| Start | 0 | 02:00 | | | - |
+| CP1 lap 1 | 7.1 | 03:09 | 7.1 km road, climbing | 9:43 per km | yes |
+| CP1 lap 2 | 17.1 | 05:15 | 10 km forest, dark | 12:06 per km | yes |
+| WS1 Hồ câu | 25.8 | 06:42 | steep down, then flat road | 9:26 per km | no |
+| CP2 Ngọc Sơn Dinh | 31.9 | 07:48 | flat, then into the forest | 10:20 per km | yes |
+| CP1 lap 3 | 36.8 | 09:11 | climb about 450 m | 15:55 per km | yes |
+| CP3 Cam Plus | 42.3 | 10:25 | down to CP3 | 12:33 per km | yes, COT 12:30 |
+| WS2 Châu Pha | 47.6 | 12:07 | biggest climb, midday | 18:18 per km | no |
+| CP4 Betong | 50.8 | 12:55 | | 14:03 per km | yes, COT 15:15 |
+| CP1 lap 4 | 53.6 | 13:28 | | 10:00 per km | yes, COT 16:00 |
+| WS3 Di đà sơn | 58.9 | 14:41 | a hill, then down | 12:50 per km | no |
+| Finish | 64.4 | 16:00 | last hill | 14:11 per km | yes, COT 18:30 |
 
-Main rules against the cramp (Iker's cramps come after about 4-5 hours on long climbs, in
-the front thigh and the calf): slow phases 1 and 2; salt every hour from the start; eat at
-every CP; poles on every climb; short steps on every way down; at the first twitch slow
-down, take one extra salt capsule, drink and eat. Leave CP3 (km 42.3) before 11:30.
+Checks: CP1 lap 2 about 05:15, WS1 about 06:42, CP3 about 10:25. More than 30 minutes late
+at CP3: drop the 14 hours, finish safely before 18:30, never chase time in the heat.
 
-## At each station (Iker, 2026-12-22: no helper at the stations)
+**Phase 3 (km 20-29, flat road): Iker had a cramp exactly here last time.** Reasons: it
+comes right after the steep way down (the front thigh is tired), it is hour 4-5 (Iker's
+cramp hour), and the same short running step is repeated for an hour. Plan: walk 3-5
+minutes at the bottom of the way down; then run 4 minutes, walk 1 minute, never faster than
+8:00 per km; change the step now and then; drink and take the gel and salt on time, also
+in the cool morning. That costs about 8 minutes, won back with shorter WS stops.
 
-Iker carries all gels (about 20) and salt (about 30) from the start; the stations give
-only water, electrolyte drink, and at the CPs fruit and real food. Water need: about
-0.5 L per hour at night, 0.7-0.8 L per hour in the heat. "Fill" = what to have in the
-bottles when leaving. Time = the next part, good day to safe day.
+**Water** (Iker: cung cam needs at least 1.5 L): leave every station from CP3 to WS3 with
+1.5 L full (CP3: 2 L if the extra 0.5 L soft flask is carried); drink 2 cups at each station
+before leaving there. Before cung cam: about 1 L when leaving each station is enough.
 
-| Leave | km | Next part | Time | Fill | Also |
-|---|---|---|---|---|---|
-| Start | 0 | 7.1 km, road and climb | 1:10-1:20 | 1 L | 1 salt at the start |
-| CP1 lap 1 | 7.1 | 10 km forest, dark | 2:00-2:25 | 1 L | eat a little, electrolyte cup |
-| CP1 lap 2 | 17.1 | 8.7 km, steep down then flat | 1:20-1:35 | 1 L | eat real food |
-| WS1 | 25.8 | 6.1 km, flat then forest | 1:00-1:10 | 1 L | no food: gel |
-| CP2 | 31.9 | 4.9 km, climb +450 m | 1:20-1:30 | 1 L | eat; +1 salt |
-| CP1 lap 3 | 36.8 | 5.5 km, down to CP3 | 1:10-1:20 | 1 L | eat; start 2 salt per hour |
-| CP3 | 42.3 | 5.3 km, biggest climb, midday | 1:40-2:00 | **2 L (1.5 L + extra 0.5 L flask)** | eat well, water on head; leave before 11:30 |
-| WS2 | 47.6 | 3.2 km | 0:45-0:55 | **1.5 L full** | no food: gel; water on head |
-| CP4 | 50.8 | 2.8 km | 0:30-0:35 | **1.5 L full** | eat; COT 15:15 |
-| CP1 lap 4 | 53.6 | 5.3 km, a hill then down | 1:10-1:30 | **1.5 L full** | eat; COT 16:00 |
-| WS3 | 58.9 | 5.5 km, last hill | 1:20-1:40 | **1.5 L full** | gel and salt for the last hill |
-
-Iker, 2026-12-22: "cung cam" (km 40-60) needs a lot of water. There, count about
-1 L per hour, drink 2 cups at every station before leaving, and keep 2-3 salt capsules
-per hour (much water without salt is a risk too).
-Iker, same day: on cung cam at least 1.5 L every time. So every station from CP3 to WS3
-is left with full bottles.
-Rule: arrive at each station with a little water left. If a bottle was empty before a
-station, fill more at the next one.
-
-## Target 14 hours (Iker, 2026-12-22)
-
-Iker's key fact: alone in training, cung cam (taken here as km 40-60) took 4 hours. In the
-race it comes after 40 km and in the midday heat, so the budget is about 4:55 with the
-five stations. Working back from a 16:00 finish:
-
-| Phase | km | Budget | Leave by | Speed guide |
-|---|---|---|---|---|
-| 1 | 0-7.1 | 1:15 | 03:15 | road: easy run on flat, walk the climb |
-| 2 | 7.1-20 | 2:40 | 05:55 | slower than it feels; steep way down at the end |
-| 3 | 20-29 | 1:15 | 07:10 | easy run about 7:30-8:00 per km, walk 1 min every 10 min |
-| 4 | 29-40 | 2:50 | 10:00 | climb steady with poles |
-| 5 | 40-60 | 4:55 | 14:55 | 4 hours in training + heat, tiredness and 5 stations |
-| 6 | 60-64.4 | 1:05 | 16:00 | push only from the top of the last hill |
-
-Checks on the way: CP1 lap 2 (km 17.1) about 05:15; WS1 (km 25.8) about 06:40; CP3
-(km 42.3) about 10:20. More than 30 minutes late at CP3: drop the 14-hour target and
-finish safely before 18:30; do not chase time in the heat. Early: do not spend it, keep
-it for cung cam. The first 40 km have about 2000 m of climb; in October the 40K with
-2000 m took 9:19, in July the 40K with 1900 m took 7:02, so 8 hours for them is possible
-but only with an even, calm pace.
+**Clothes:** Iker will wear long pants and a long-sleeved shirt, to feel safer. Fine if they
+are thin, light in color and quick-dry, and already tested on a long run. Wet the sleeves
+and the neck at the stations in the heat.

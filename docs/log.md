@@ -37,6 +37,11 @@ are listed here only when Alpha copies them in.
 - Iker on cung cam: at least 1.5 L at every station there. Target for the race: 14
   hours. Key fact from Iker: alone in training, cung cam took 4 hours. Plan with a time
   budget per phase in race.md ("Target 14 hours").
+- Iker: take the poles out of the plan (Pace app reminds him; poles up, no poles down).
+  What Iker needs: arrival time at each CP/WS, the pace per part, and where there is food.
+  Gel and salt: 1 gel + 1 salt every 40 minutes, day and night (Iker sweats a lot even at
+  02:00). Iker will wear long pants and long sleeves. Phase 3 (flat road km 20-29) is
+  exactly where Iker had a cramp last time. race.md now has one final plan.
 
 ## 2026-12-21 (Monday)
 
