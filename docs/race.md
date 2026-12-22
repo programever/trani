@@ -63,3 +63,23 @@ memory. Iker is registered for the 65 km.
   before km 36.8; down to CP3; **after CP3 (km 42.3) the biggest climb, to about 500 m,
   around 11:00-13:00 in the heat**; a long way down after km 55; a small hill before the
   finish.
+
+## Race plan by phase (Iker and Alpha, 2026-12-22)
+
+Iker split the course into six phases. Numbers measured by Alpha from the GPX file and
+scaled to the official 64.4 km and 3448 m. Times: a good day (finish about 16:00) and a
+safe day (finish about 17:30). The finish closes at 18:30.
+
+| Phase | km | Ground | Up / down | End, good day | End, safe day |
+|---|---|---|---|---|---|
+| 1 | 0-7.1 | road, flat then climbing | +370 / -60 | 03:15 | 03:25 |
+| 2 | 7.1-20 | forest, up and down, dark | +700 / -870 | 05:55 | 06:20 |
+| 3 | 20-29 | flat road | +50 / -170 | 07:10 | 07:40 |
+| 4 | 29-40 | forest, up and down | +870 / -700 | 10:00 | 10:50 |
+| 5 | 40-60 | "cung cam huyền thoại", hottest hours | +1210 / -1230 | 14:55 | 16:15 |
+| 6 | 60-64.4 | one hill, then the finish | +250 / -400 | 16:00 | 17:30 |
+
+Main rules against the cramp (Iker's cramps come after about 4-5 hours on long climbs, in
+the front thigh and the calf): slow phases 1 and 2; salt every hour from the start; eat at
+every CP; poles on every climb; short steps on every way down; at the first twitch slow
+down, take one extra salt capsule, drink and eat. Leave CP3 (km 42.3) before 11:30.

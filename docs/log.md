@@ -30,6 +30,8 @@ are listed here only when Alpha copies them in.
 - Iker: the race page should be a checklist only; the times and the GPX are in the
   Pace app. Alpha changed the race page to a checklist: required gear, food and salt,
   clothes, papers, the drop bag, and what to take on Saturday at 21:00.
+- Iker split the course into six phases and asked for a plan to finish without a cramp.
+  Alpha measured each phase and wrote a plan per phase (in race.md: "Race plan by phase").
 
 ## 2026-12-21 (Monday)
 
