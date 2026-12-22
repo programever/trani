@@ -79,7 +79,7 @@ plan: Iker uses them on every climb and not on the way down, and the Pace app re
 Each row: leave this point at this time, keep this pace on the next part, arrive at the
 next point at that time. Pace = minutes per km while moving, stops not counted.
 
-| Leave | km | Leave at | Water to carry | Pace to next | Next point | Arrive at | Food here |
+| Leave | km | Leave at | Water to carry | Minutes per km to next | Next point | Arrive at | Food here |
 |---|---|---|---|---|---|---|---|
 | Start | 0 | 02:00 | 1 L | 9:43 | CP1 lap 1 (7.1) | 03:09 | - |
 | CP1 lap 1 | 7.1 | 03:14 | 1 L | 12:06 | CP1 lap 2 (17.1) | 05:15 | yes |
