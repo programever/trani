@@ -18,6 +18,13 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-22 (Tuesday)
+
+- Iker sent the official GPX file of the 65 km and asked for a race plan. Alpha measured
+  62.5 km and about 3000 m up (less than the 3500 m first published). The points and the
+  hard parts are now in docs/race.md. Alpha sent a time plan per station for 14 hours,
+  and the times that still finish in 16 hours.
+
 ## 2026-12-21 (Monday)
 
 - Iker ran only 35 minutes on Sunday 20 (the plan was 1 hour 30, easy). Reason: Iker

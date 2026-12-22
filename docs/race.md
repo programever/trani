@@ -31,3 +31,36 @@ memory. Iker is registered for the 65 km.
   20 km 06:30 (7 hours), 10 km 07:00 (5 hours).
 - Page: https://tikpik.vn/events/dinh-harvest-final-2026/ (the rules PDF is
   linked there).
+
+## The course, from the GPX file (Iker sent it on 2026-12-22)
+
+Measured by Alpha from the file "65K Dinh Final 2026 - CP" (made with gpx.studio). The
+heights come from a map, not from a watch, so they are close but not exact.
+
+- **62.5 km, about 3000 m up and 3000 m down.** Lowest point about 10 m, highest about 505 m.
+  Start and finish at the same place.
+- The track passes these points (km from the start). A point counts when the track
+  passes within 80 m of it. CP1 "chân ống nước" is passed many times; not every pass
+  may be a real stop.
+
+| km | Point | Height |
+|---|---|---|
+| 5.2 | WS3 Di đà sơn (water) | 199 m |
+| 6.9 | CP1 chân ống nước | 283 m |
+| 11.2 | CP4 Betong | 316 m |
+| 16.6 | CP1 chân ống nước | 283 m |
+| 25.1 | WS1 Hồ câu (water) | 12 m |
+| 31.0 | CP2 Ngọc Sơn Dinh | 41 m |
+| 35.7 | CP1 chân ống nước | 283 m |
+| 41.0 | CP3 Cam Plus | 32 m |
+| 46.2 | WS2 Châu Pha (water) | 315 m |
+| 49.3 | CP4 Betong | 316 m |
+| 52.1 | CP1 chân ống nước | 283 m |
+| 55.7 | CP1 chân ống nước | 283 m |
+| 57.2 | WS3 Di đà sơn (water) | 199 m |
+| 62.5 | Finish | 30 m |
+
+- Hard parts: km 0-11 climb about 550 m in the dark; km 17.5-20 a steep way down (about
+  320 m); km 20-27 almost flat; km 27-35 climb about 450 m; km 35-40 down about 500 m;
+  **km 40-46 the biggest climb, about 580 m, around 11:00-13:00 in the heat**; km 55-60
+  down about 350 m; a small hill in the last 2.5 km.
