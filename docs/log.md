@@ -41,7 +41,9 @@ are listed here only when Alpha copies them in.
   What Iker needs: arrival time at each CP/WS, the pace per part, and where there is food.
   Gel and salt: 1 gel + 1 salt every 40 minutes, day and night (Iker sweats a lot even at
   02:00). Iker will wear long pants and long sleeves. Phase 3 (flat road km 20-29) is
-  exactly where Iker had a cramp last time. race.md now has one final plan.
+  exactly where Iker had a cramp last time.
+- Iker: keep Trani normal; the race plan goes to Mega. Alpha sent the full plan to
+  Mega and removed it from race.md. The race checklist stays on the page.
 
 ## 2026-12-21 (Monday)
 
