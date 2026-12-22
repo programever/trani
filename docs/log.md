@@ -44,6 +44,10 @@ are listed here only when Alpha copies them in.
   exactly where Iker had a cramp last time.
 - Iker: keep Trani normal; the race plan goes to Mega. Alpha sent the full plan to
   Mega and removed it from race.md. The race checklist stays on the page.
+- Iker asked about a 15:30 finish (13:30). Talk, nothing decided yet. Iker's facts: in
+  Kiss the Rain 40K (July) Iker also had a cramp, but it was the regular race, not the
+  "star" one, with less climbing. In Harvest Moon 50K and Harvest Flowers 40K: cramps,
+  and at km 30-35 a feeling like "hitting the wall" in a marathon (out of energy).
 
 ## 2026-12-21 (Monday)
 
