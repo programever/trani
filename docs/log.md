@@ -34,6 +34,9 @@ are listed here only when Alpha copies them in.
   Alpha measured each phase and wrote a plan per phase (in race.md: "Race plan by phase").
 - Iker has no helper at the stations and carries all gels and salt. Asked how much
   water to take and what to do at each station. Table in race.md ("At each station").
+- Iker on cung cam: at least 1.5 L at every station there. Target for the race: 14
+  hours. Key fact from Iker: alone in training, cung cam took 4 hours. Plan with a time
+  budget per phase in race.md ("Target 14 hours").
 
 ## 2026-12-21 (Monday)
 

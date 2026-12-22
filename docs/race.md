@@ -112,3 +112,25 @@ Iker, same day: on cung cam at least 1.5 L every time. So every station from CP3
 is left with full bottles.
 Rule: arrive at each station with a little water left. If a bottle was empty before a
 station, fill more at the next one.
+
+## Target 14 hours (Iker, 2026-12-22)
+
+Iker's key fact: alone in training, cung cam (taken here as km 40-60) took 4 hours. In the
+race it comes after 40 km and in the midday heat, so the budget is about 4:55 with the
+five stations. Working back from a 16:00 finish:
+
+| Phase | km | Budget | Leave by | Speed guide |
+|---|---|---|---|---|
+| 1 | 0-7.1 | 1:15 | 03:15 | road: easy run on flat, walk the climb |
+| 2 | 7.1-20 | 2:40 | 05:55 | slower than it feels; steep way down at the end |
+| 3 | 20-29 | 1:15 | 07:10 | easy run about 7:30-8:00 per km, walk 1 min every 10 min |
+| 4 | 29-40 | 2:50 | 10:00 | climb steady with poles |
+| 5 | 40-60 | 4:55 | 14:55 | 4 hours in training + heat, tiredness and 5 stations |
+| 6 | 60-64.4 | 1:05 | 16:00 | push only from the top of the last hill |
+
+Checks on the way: CP1 lap 2 (km 17.1) about 05:15; WS1 (km 25.8) about 06:40; CP3
+(km 42.3) about 10:20. More than 30 minutes late at CP3: drop the 14-hour target and
+finish safely before 18:30; do not chase time in the heat. Early: do not spend it, keep
+it for cung cam. The first 40 km have about 2000 m of climb; in October the 40K with
+2000 m took 9:19, in July the 40K with 1900 m took 7:02, so 8 hours for them is possible
+but only with an even, calm pace.
