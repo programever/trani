@@ -76,20 +76,22 @@ plan: Iker uses them on every climb and not on the way down, and the Pace app re
 
 **Stops:** CP 5 minutes (water and food), WS 3 minutes (water only).
 
-| Point | km | Arrive | Part before it | Pace on that part | Food |
-|---|---|---|---|---|---|
-| Start | 0 | 02:00 | | | - |
-| CP1 lap 1 | 7.1 | 03:09 | 7.1 km road, climbing | 9:43 per km | yes |
-| CP1 lap 2 | 17.1 | 05:15 | 10 km forest, dark | 12:06 per km | yes |
-| WS1 Hồ câu | 25.8 | 06:42 | steep down, then flat road | 9:26 per km | no |
-| CP2 Ngọc Sơn Dinh | 31.9 | 07:48 | flat, then into the forest | 10:20 per km | yes |
-| CP1 lap 3 | 36.8 | 09:11 | climb about 450 m | 15:55 per km | yes |
-| CP3 Cam Plus | 42.3 | 10:25 | down to CP3 | 12:33 per km | yes, COT 12:30 |
-| WS2 Châu Pha | 47.6 | 12:07 | biggest climb, midday | 18:18 per km | no |
-| CP4 Betong | 50.8 | 12:55 | | 14:03 per km | yes, COT 15:15 |
-| CP1 lap 4 | 53.6 | 13:28 | | 10:00 per km | yes, COT 16:00 |
-| WS3 Di đà sơn | 58.9 | 14:41 | a hill, then down | 12:50 per km | no |
-| Finish | 64.4 | 16:00 | last hill | 14:11 per km | yes, COT 18:30 |
+Each row: leave this point at this time, keep this pace on the next part, arrive at the
+next point at that time. Pace = minutes per km while moving, stops not counted.
+
+| Leave | km | Leave at | Water to carry | Pace to next | Next point | Arrive at | Food here |
+|---|---|---|---|---|---|---|---|
+| Start | 0 | 02:00 | 1 L | 9:43 | CP1 lap 1 (7.1) | 03:09 | - |
+| CP1 lap 1 | 7.1 | 03:14 | 1 L | 12:06 | CP1 lap 2 (17.1) | 05:15 | yes |
+| CP1 lap 2 | 17.1 | 05:20 | 1 L | 9:26 | WS1 (25.8) | 06:42 | yes |
+| WS1 Hồ câu | 25.8 | 06:45 | 1 L | 10:20 | CP2 (31.9) | 07:48 | no |
+| CP2 Ngọc Sơn Dinh | 31.9 | 07:53 | 1 L | 15:55 | CP1 lap 3 (36.8) | 09:11 | yes |
+| CP1 lap 3 | 36.8 | 09:16 | 1 L | 12:33 | CP3 (42.3) | 10:25 | yes |
+| CP3 Cam Plus | 42.3 | 10:30 | 1.5 L (+0.5 L flask) | 18:18 | WS2 (47.6) | 12:07 | yes, COT 12:30 |
+| WS2 Châu Pha | 47.6 | 12:10 | 1.5 L | 14:04 | CP4 (50.8) | 12:55 | no |
+| CP4 Betong | 50.8 | 13:00 | 1.5 L | 10:00 | CP1 lap 4 (53.6) | 13:28 | yes, COT 15:15 |
+| CP1 lap 4 | 53.6 | 13:33 | 1.5 L | 12:50 | WS3 (58.9) | 14:41 | yes, COT 16:00 |
+| WS3 Di đà sơn | 58.9 | 14:44 | 1.5 L | 13:49 | Finish (64.4) | 16:00 | no |
 
 Checks: CP1 lap 2 about 05:15, WS1 about 06:42, CP3 about 10:25. More than 30 minutes late
 at CP3: drop the 14 hours, finish safely before 18:30, never chase time in the heat.
