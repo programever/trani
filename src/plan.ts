@@ -619,8 +619,8 @@ export function raceDay(): Day {
         c('Đèn đội đầu đủ sáng, sạc đầy, và pin dự phòng.'),
       ] },
       { name: 'Ăn và muối', items: [
-        c('24 gói gel VicoGEL.', 'Mỗi 40 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm. Khoảng 21 lần trong 14 tiếng.'),
-        c('25 viên muối Udaqua, trong túi nhỏ chống nước.', 'Mỗi 40 phút 1 viên, cùng lúc với gel. Thêm 1 viên khi cơ bắt đầu giật.'),
+        c('30 gói gel VicoGEL.', 'Mỗi 30 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm, như cuộc marathon. Khoảng 28 lần trong 14 tiếng.'),
+        c('30 viên muối Udaqua, trong túi nhỏ chống nước.', 'Mỗi 30 phút 1 viên, cùng lúc với gel. Thêm 1 viên khi cơ bắt đầu giật.'),
         c('Tô, muỗng, ly của mình.', 'Trạm không có tô, ly cho vận động viên.'),
         c('Một ít đồ ăn thật mình thích: chuối, xôi nắm nhỏ, kẹo mềm.'),
       ] },

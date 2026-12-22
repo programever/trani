@@ -51,7 +51,9 @@ are listed here only when Alpha copies them in.
 - Iker on why the marathon of 29 November went well: in that week Iker ate a lot of
   carbohydrate and drank no alcohol, and in the race ate and took salt all the time,
   every 30 minutes. Alpha proposed the same for this week and the race (every 30
-  minutes instead of 40). Waiting for Iker's yes.
+  minutes instead of 40).
+- Iker decided: target 16:00 (14 hours), told to Mega. Gel and salt every 30 minutes;
+  Iker has enough and trusts the stomach. Race checklist changed to 30 gels and 30 salt.
 
 ## 2026-12-21 (Monday)
 
