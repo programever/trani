@@ -14,7 +14,9 @@ What the plan knows about Iker, as of 22 October 2026. Iker asked on
 - Easy pace on flat road: 7:00 min/km. Best 5 km: about 5:15 min/km.
 - UTMB index 430 (50K 432, 20K 190), 32 finished races, best score 636.
   Profile: https://utmb.world/runner/8524594.trinh.tranduc
-- Weak point: cramps in the front thigh and the calf on long climbs. In both
+- Weak point: cramps in the front thigh (always, on trail; Iker 2026-12-23: often after
+  running the way down too fast) and sometimes the calf in road marathons.
+  Older note: cramps in the front thigh and the calf on long climbs. In both
   slow races the cramps came about five hours after the start.
 - Goes to Núi Dinh by car the day before the race. No night training on the
   mountain; a night run in the park is fine.

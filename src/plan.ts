@@ -628,6 +628,7 @@ export function raceDay(): Day {
         { time: 'CP3', tag: 'care', text: 'Đến CP3 trễ hơn 11:10: bỏ mục tiêu giờ, chạy an toàn để về trước 18:30.' },
         { time: '30 phút', tag: 'care', text: 'Mỗi 30 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm. Ở trạm CP ăn thêm đồ thật.' },
         { time: 'Trạm', tag: 'care', text: 'Dừng 5 phút ở CP, 3 phút ở WS. Uống 1 - 2 ly tại trạm rồi mới đi.' },
+        { time: 'Xuống dốc', tag: 'train', text: 'Xuống dốc là để nghỉ, không để lấy thời gian. Không nhanh hơn 6:30 mỗi km, kể cả đường dễ. Dốc gắt có đá: đi bộ, bước ngắn.', note: 'Đùi trước nóng rát hoặc gối đau: chậm lại ngay. Cài cảnh báo pace trên đồng hồ.' },
         { time: 'Km 20 - 29', tag: 'train', text: 'Đường bằng: xuống hết dốc thì đi bộ 3 - 5 phút, rồi chạy 4 phút, đi bộ 1 phút. Không nhanh hơn 8 phút mỗi km.' },
       ] },
       { name: 'Đồ bắt buộc', items: [
