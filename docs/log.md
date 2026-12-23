@@ -35,8 +35,8 @@ are listed here only when Alpha copies them in.
 - Iker: the cramp is always in the front thigh; only in road marathons sometimes the
   calf. That fits the "way down too fast" lesson (the front thigh brakes the body). Rule
   agreed: the way down is for rest, never faster than 6:30 per km (Iker asked 6:30
-  instead of Alpha's 7:00; fine on easy ground), steep and rocky: walk. On the race page
-  and sent to Mega.
+  instead of Alpha's 7:00; fine on easy ground), steep and rocky: walk. On the race page.
+  Not sent to Mega (Mega was offline); Iker said no need, Iker will remember it.
 
 ## 2026-12-22 (Tuesday)
 
