@@ -25,6 +25,8 @@ are listed here only when Alpha copies them in.
   Iker agreed: target still 16:00, first 25.8 km 23 minutes slower (WS1 at 07:05, CP3 at
   10:38). New fallback: later than 11:10 at CP3, drop the time target. Sent to Mega for
   Iker's phone. The race page now shows the station times and rules above the checklist.
+- Iker: cung cam is the part Iker fears most. In Harvest Flowers 40K (October) cung cam
+  was very painful.
 
 ## 2026-12-22 (Tuesday)
 
