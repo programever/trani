@@ -27,6 +27,7 @@ What the plan knows about Iker, as of 22 October 2026. Iker asked on
 | 2026-10-17 | Dinh Harvest Flowers 40K, Núi Dinh | 40 km | about 2000 m | 9:19:07 | 70th, age group 21st |
 | 2026-08-29 | Harvest Moon Breaking 50K, Núi Dinh (start at night) | 50 km | 2865 m | 12:45:28 | 68 of 162 |
 | 2026-07-25 | Kiss the Rain 40K, Núi Dinh | 40 km | 1900 m | 7:02:24 | 22 of 183 |
+| 2026 (first Dinh race) | The Explorer Trail 35K, Núi Dinh | 35 km | ? | 8:52:28 | 85 overall, 71 men, age group 32 |
 | July 2026 | Mekong Delta Cross Country Marathon (road) | 42 km | flat | 4:26:21 | 113th, age group 22nd |
 | 2026-04-25 | The Explorer Trail 35K | 35 km | 1867 m | 8:53:13 | 85 of 174 |
 | 2026-03-07 | Măng Đen LaLa Trail 25 km | 25 km | 890 m | 6:59:34 | 355 of 603 |

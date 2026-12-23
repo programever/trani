@@ -27,6 +27,11 @@ are listed here only when Alpha copies them in.
   Iker's phone. The race page now shows the station times and rules above the checklist.
 - Iker: cung cam is the part Iker fears most. In Harvest Flowers 40K (October) cung cam
   was very painful.
+- Iker's own lesson: in all past Dinh races except The Explorer Trail 35K (Iker's first
+  Dinh race: 8:52:28, rank 85 overall, 71 among men, 32 in age group) and Kiss the Rain,
+  Iker ran the way down too hard, so the muscles and the knees got tired. In the 42 km
+  marathon in November Iker also ran a way down at about 4:00 per km (a mistake).
+  Iker wants to watch the speed on the way down.
 
 ## 2026-12-22 (Tuesday)
 
