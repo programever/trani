@@ -206,10 +206,12 @@ test("the race week and the race day (the organizer's page, 2026-10-22)", () => 
   assert.ok(!eve.sections.some(s => s.items.some(i => i.tag === 'train')));
   const race = dayOf(P.RACE);
   assert.equal(race.kind, 'race');
-  // A checklist only (Iker, 2026-12-22); times and the GPX are in the Pace app.
-  assert.ok(race.sections.every(s => s.items.every(i => i.time === '☐')), 'every line is a checklist line');
+  // Station times and rules first (Iker, 2026-12-23), then the checklist (Iker, 2026-12-22).
+  assert.match(race.sections[0]!.name, /Giờ đến từng trạm/);
+  assert.equal(race.sections[0]!.items.length, 12, 'start, 10 stations, finish');
+  assert.ok(race.sections.slice(2).every(s => s.items.every(i => i.time === '☐')), 'the checklist lines');
   const t = textOf(race);
-  for (const s of ['02:00', 'Còi', 'Đèn đội đầu', 'Tô, muỗng, ly', 'VicoGEL', 'Udaqua', 'BIB']) assert.match(t, new RegExp(s), s);
+  for (const s of ['02:00', '11:10', '16:00', 'Còi', 'Đèn đội đầu', 'Tô, muỗng, ly', 'VicoGEL', 'Udaqua', 'BIB']) assert.match(t, new RegExp(s), s);
 });
 
 test('states and counts', () => {

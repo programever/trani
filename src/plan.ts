@@ -602,14 +602,34 @@ function sundayDay(week: string, s: Sunday): Day {
 export const RACE_GEAR = 'Bình hoặc túi nước 1,5 lít. Vest hoặc ba lô. Còi. Điện thoại. Túi sơ cứu: băng thun, gạc, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt. Đèn đội đầu đủ sáng và pin dự phòng.';
 
 /**
- * The race day: a checklist only (Iker, 2026-12-22: "chỉ cần check list thôi"). The times per station and the GPX
- * are in Iker's Pace app, not here. The course and the cut-offs are in docs/race.md.
+ * The race day: the station times (Iker, 2026-12-23: start slower, finish 16:00), a few rules, and the checklist
+ * (Iker, 2026-12-22). The course and the cut-offs are in docs/race.md.
  */
 export function raceDay(): Day {
   const c = (text: string, note?: string): Item => ({ time: '☐', tag: 'care', text, ...(note ? { note } : {}) });
   return {
     kind: 'race', title: 'Ngày đua: 65 km Núi Dinh', week: 'Dinh Harvest Final 2026 · Chủ nhật 27/12 · xuất phát 02:00',
     sections: [
+      { name: 'Giờ đến từng trạm (về đích 16:00)', items: [
+        { time: '02:00', tag: 'train', text: 'Xuất phát · km 0', note: 'Mang 1 lít. Đến CP1 lần 1: 10 phút 59 giây mỗi km.' },
+        { time: '03:18', tag: 'train', text: 'CP1 lần 1 · km 7,1 · có ăn', note: 'Rời 03:23 với 1 lít. Đến CP1 lần 2: 13 phút 12 giây mỗi km.' },
+        { time: '05:35', tag: 'train', text: 'CP1 lần 2 · km 17,1 · có ăn', note: 'Rời 05:40 với 1 lít. Đến WS1: 9 phút 46 giây mỗi km.' },
+        { time: '07:05', tag: 'train', text: 'WS1 Hồ câu · km 25,8 · chỉ nước', note: 'Rời 07:08 với 1 lít. Đến CP2: 10 phút 00 giây mỗi km.' },
+        { time: '08:09', tag: 'train', text: 'CP2 Ngọc Sơn Dinh · km 31,9 · có ăn', note: 'Rời 08:14 với 1 lít. Đến CP1 lần 3: 15 phút 06 giây mỗi km.' },
+        { time: '09:28', tag: 'train', text: 'CP1 lần 3 · km 36,8 · có ăn', note: 'Rời 09:33 với 1 lít. Đến CP3: 11 phút 49 giây mỗi km.' },
+        { time: '10:38', tag: 'train', text: 'CP3 Cam Plus · km 42,3 · có ăn · đóng cửa 12:30', note: 'Rời 10:43 với 1,5 lít (thêm 0,5 lít nếu có bình mềm). Đến WS2: 18 phút 18 giây mỗi km.' },
+        { time: '12:20', tag: 'train', text: 'WS2 Châu Pha · km 47,6 · chỉ nước', note: 'Rời 12:23 với 1,5 lít. Đến CP4: 13 phút 26 giây mỗi km.' },
+        { time: '13:06', tag: 'train', text: 'CP4 Betong · km 50,8 · có ăn · đóng cửa 15:15', note: 'Rời 13:11 với 1,5 lít. Đến CP1 lần 4: 10 phút 00 giây mỗi km.' },
+        { time: '13:39', tag: 'train', text: 'CP1 lần 4 · km 53,6 · có ăn · đóng cửa 16:00', note: 'Rời 13:44 với 1,5 lít. Đến WS3: 12 phút 16 giây mỗi km.' },
+        { time: '14:49', tag: 'train', text: 'WS3 Di đà sơn · km 58,9 · chỉ nước', note: 'Rời 14:52 với 1,5 lít. Về đích: 12 phút 22 giây mỗi km.' },
+        { time: '16:00', tag: 'train', text: 'Về đích · km 64,4 · đóng cửa 18:30' },
+      ] },
+      { name: 'Quy tắc', items: [
+        { time: 'CP3', tag: 'care', text: 'Đến CP3 trễ hơn 11:10: bỏ mục tiêu giờ, chạy an toàn để về trước 18:30.' },
+        { time: '30 phút', tag: 'care', text: 'Mỗi 30 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm. Ở trạm CP ăn thêm đồ thật.' },
+        { time: 'Trạm', tag: 'care', text: 'Dừng 5 phút ở CP, 3 phút ở WS. Uống 1 - 2 ly tại trạm rồi mới đi.' },
+        { time: 'Km 20 - 29', tag: 'train', text: 'Đường bằng: xuống hết dốc thì đi bộ 3 - 5 phút, rồi chạy 4 phút, đi bộ 1 phút. Không nhanh hơn 8 phút mỗi km.' },
+      ] },
       { name: 'Đồ bắt buộc', items: [
         c('Bình hoặc túi nước, tổng 1,5 lít.', 'Thiếu một món đồ bắt buộc: bị cộng 30 phút hoặc bị loại.'),
         c('Vest chạy hoặc ba lô.'),

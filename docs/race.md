@@ -64,4 +64,6 @@ memory. Iker is registered for the 65 km.
   around 11:00-13:00 in the heat**; a long way down after km 55; a small hill before the
   finish.
 
-The race plan (station times, water, phases) is kept by Mega, not here (Iker, 2026-12-22).
+The full race plan is kept by Mega. Since 2026-12-23 (Iker) the race page also shows the
+station times (start slower, finish 16:00) and the rules, above the checklist. Fallback:
+later than 11:10 at CP3, drop the time target and finish safely before 18:30.

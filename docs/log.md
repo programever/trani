@@ -18,6 +18,14 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-23 (Wednesday)
+
+- Iker sent pace tables from a Facebook post (sub 13 to sub 16). Alpha's view: their slower
+  first 25 km fits Iker (cramps and "the wall" after 4-5 hours in the last Dinh races).
+  Iker agreed: target still 16:00, first 25.8 km 23 minutes slower (WS1 at 07:05, CP3 at
+  10:38). New fallback: later than 11:10 at CP3, drop the time target. Sent to Mega for
+  Iker's phone. The race page now shows the station times and rules above the checklist.
+
 ## 2026-12-22 (Tuesday)
 
 - Iker sent the official GPX file of the 65 km and asked for a race plan. Alpha measured
