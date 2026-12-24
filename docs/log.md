@@ -18,6 +18,13 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-24 (Thursday)
+
+- Iker ate and drank a lot in the last days, on purpose, before the race: weight went
+  from 56 kg to 57.1 kg in 7 days.
+- Iker asked about 100 km races (a friend finished Prenn 100K in 26:28). Decision: finish
+  Dinh first, then talk about it.
+
 ## 2026-12-23 (Wednesday)
 
 - Iker sent pace tables from a Facebook post (sub 13 to sub 16). Alpha's view: their slower
