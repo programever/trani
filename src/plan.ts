@@ -632,11 +632,11 @@ export function raceDay(): Day {
         { time: 'Km 20 - 29', tag: 'train', text: 'Đường bằng: xuống hết dốc thì đi bộ 3 - 5 phút, rồi chạy 4 phút, đi bộ 1 phút. Không nhanh hơn 8 phút mỗi km.' },
       ] },
       { name: 'Đồ bắt buộc', items: [
-        c('Bình hoặc túi nước, tổng 1,5 lít.', 'Thiếu một món đồ bắt buộc: bị cộng 30 phút hoặc bị loại.'),
+        c('Bình hoặc túi nước, tổng 1,5 lít.', 'Thiếu bình 1,5 lít, vest hoặc còi: cộng 30 phút. Thiếu điện thoại, bộ sơ cứu hoặc đèn: bị loại.'),
         c('Vest chạy hoặc ba lô.'),
         c('Còi.'),
         c('Điện thoại, sạc đầy pin.'),
-        c('Túi sơ cứu: băng thun, gạc, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt.'),
+        c('Bộ sơ cứu, đủ 5 thứ: cuộn băng thun, gạc vô trùng, băng cá nhân, thuốc giảm đau, chăn giữ nhiệt.'),
         c('Đèn đội đầu đủ sáng, sạc đầy, và pin dự phòng.'),
       ] },
       { name: 'Ăn và muối', items: [
@@ -644,6 +644,8 @@ export function raceDay(): Day {
         c('30 viên muối Udaqua, trong túi nhỏ chống nước.', 'Mỗi 30 phút 1 viên, cùng lúc với gel. Thêm 1 viên khi cơ bắt đầu giật.'),
         c('Tô, muỗng, ly của mình.', 'Trạm không có tô, ly cho vận động viên.'),
         c('Một ít đồ ăn thật mình thích: chuối, xôi nắm nhỏ, kẹo mềm.'),
+        c('Bình mềm 0,5 lít cho cung Cam.', 'Nên có. Đổ đầy ở CP3.'),
+        c('Túi nhỏ đựng rác, cho vỏ gel.', 'Xả rác trên đường có thể bị hủy kết quả.'),
       ] },
       { name: 'Mặc và mang', items: [
         c('Quần dài và áo dài tay: mỏng, màu sáng, mau khô, đã mặc thử khi chạy dài.'),
@@ -655,12 +657,16 @@ export function raceDay(): Day {
         c('Vaseline hoặc kem chống cọ xát: nách, đùi trong, bàn chân.'),
         c('Áo khoác mỏng cho lúc lạnh ban đêm.'),
         c('Đồng hồ sạc đầy, bật chế độ tiết kiệm pin. Pace app đã có file GPX.'),
+        c('Sạc dự phòng nhỏ và dây sạc.'),
+        c('Khăn giấy.'),
+        c('Áo mưa mỏng, nếu trời báo mưa.'),
       ] },
       { name: 'Giấy tờ', items: [
-        c('Số đeo áo (BIB) và kim gài.'),
-        c('Giấy tờ tùy thân và một ít tiền mặt.'),
+        c('Số đeo áo (BIB), chip tính giờ và kim gài.', 'BIB đeo phía trước. Không có chip: không có kết quả.'),
+        c('CCCD và một ít tiền mặt.'),
       ] },
       { name: 'Túi gửi đồ (lấy lại ở đích)', items: [
+        c('Ghi số BIB và tên lên túi.', 'Gửi túi từ 01:00 đến 01:45.'),
         c('Bộ đồ khô để thay.'),
         c('Dép.'),
         c('Khăn.'),

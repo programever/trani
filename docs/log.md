@@ -18,6 +18,15 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-25 (Friday)
+
+- Iker asked if two rest days are needed. Alpha: one is enough, an easy 20 minutes would
+  be fine too. Iker chose to rest today and tomorrow.
+- Iker asked Alpha to check the gear list again. Alpha compared it with the official rules
+  and pictures. The six mandatory things were complete. Added to the race page: timing
+  chip, power bank and cable, small trash bag, 0.5 L soft flask, tissues, thin raincoat,
+  BIB number and name on the drop bag. Iker already has the BIB and signed the waiver.
+
 ## 2026-12-24 (Thursday)
 
 - Iker ate and drank a lot in the last days, on purpose, before the race: weight went
