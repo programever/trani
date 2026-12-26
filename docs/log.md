@@ -23,6 +23,8 @@ are listed here only when Alpha copies them in.
 - Race day: Iker leaves at 21:00, the start is at 02:00 on Sunday. The legs have no pain.
 - Iker's throat is a little sore this morning. The air conditioner blew on Iker's head
   during the night.
+- Iker sent a description of the course with local place names. Alpha matched the names
+  with the GPX file. The table is in race.md.
 
 ## 2026-12-25 (Friday)
 

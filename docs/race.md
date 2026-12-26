@@ -64,6 +64,58 @@ memory. Iker is registered for the 65 km.
   around 11:00-13:00 in the heat**; a long way down after km 55; a small hill before the
   finish.
 
+## Place names along the course (2026-12-26)
+
+A runner described the course to Iker with local place names. Alpha compared the words
+with the GPX file and with public map data. "Sure" means that a map or an older GPX file
+has the position. "Guess" means that Alpha used only the order of the names and the shape
+of the hills. The error of a guess can be 1 km. The km numbers use the official scale
+(GPX distance x 1.03).
+
+| km | Place | Position |
+|---|---|---|
+| 2.7 | Má Kiều, foot of the mountain | guess |
+| 6.2 | Quán Tư Vui | sure |
+| 7.1 | CP1 chân ống nước, lap 1 | sure |
+| 8.7 | Đỉnh La Bàn, first time | sure |
+| 12.4 | Quán cô Hường, first time | guess |
+| 12.4-14.8 | Dốc Vàng, down | guess |
+| 14.8-15.8 | Dốc Nấm, up | guess |
+| 17.1 | CP1, lap 2 | sure |
+| 18.0 | Chùa Hang Tổ, first time | sure |
+| 18.8 | Chùa Kim Cang, then dốc Sư Tánh, down | sure (Sư Tánh: guess) |
+| 20.6 | Suối Đá, Hồ 5 | sure |
+| 21.1 | Hồ Bên Suối | sure |
+| 25.8 | WS1 Hồ câu | sure |
+| 30.0 | Chùa Tây Phương, on the way up | sure |
+| 31.4 | Thiền viện Minh Đức, after the way down | sure |
+| 31.9 | CP2 Ngọc Sơn Dinh | sure |
+| 33.7 | Chùa Hang Mai, on the way up | sure |
+| 35.3 | Đỉnh La Bàn, second time | sure |
+| 36.8 | CP1, lap 3 | sure |
+| 38.0-39.0 | Dốc Nấm, down | guess |
+| 39.0 | Cung Cam starts | guess |
+| 40.0 | Chùa Như Lâm | sure |
+| 42.3 | CP3 Cam Plus, then the big climb | sure |
+| 46.1 | Đỉnh Sân Bay, the highest point | guess |
+| 47.6 | WS2 Châu Pha | sure |
+| 49.1 | Nách Châu Pha, top of the climb | guess |
+| 50.8 | CP4 Betong | sure |
+| 51.6 | Quán cô Hường, second time | guess |
+| 53.0 | Ngã ba 3 màu | guess |
+| 53.6 | CP1, lap 4 | sure |
+| 55.2 | Đỉnh La Bàn, third time | sure |
+| 56.5 | Chùa Hang Tổ, second time | sure |
+| 58.1 | Quán Tư Vui, second time | sure |
+| 58.9 | WS3, named "Di đà sơn" | sure |
+| 61.2 | Má Kiều, second time | guess |
+| 61.9 | Bồng Lai, foot of the last climb | guess |
+| 63.4 | Chùa Di Đà Sơn, near the top of the last climb | sure |
+| 64.4 | Finish, Hồ Bên Suối | sure |
+
+**WS3 is not at the temple Chùa Di Đà Sơn.** WS3 is at km 58.9. The temple is about
+4.5 km later, after a way down and one more climb of about 200 m.
+
 The full race plan is kept by Mega. Since 2026-12-23 (Iker) the race page also shows the
 station times (start slower, finish 16:00) and the rules, above the checklist. Fallback:
 later than 11:10 at CP3, drop the time target and finish safely before 18:30.
