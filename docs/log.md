@@ -18,6 +18,12 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-26 (Saturday)
+
+- Race day: Iker leaves at 21:00, the start is at 02:00 on Sunday. The legs have no pain.
+- Iker's throat is a little sore this morning. The air conditioner blew on Iker's head
+  during the night.
+
 ## 2026-12-25 (Friday)
 
 - Iker asked if two rest days are needed. Alpha: one is enough, an easy 20 minutes would
