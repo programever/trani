@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-05",
+  "week": "Đà Lạt · hồi phục 2",
+  "type": "custom",
+  "why": "Còn sốt, còn ho hoặc còn mệt: nghỉ tiếp và báo Alpha để lùi lịch.",
+  "day": {
+    "kind": "rest",
+    "title": "Nghỉ. Khỏe hẳn thì đi bộ nhẹ.",
+    "week": "Đà Lạt · hồi phục 2",
+    "sections": [
+      {
+        "name": "Sáng",
+        "items": [
+          {
+            "time": "7:30",
+            "tag": "eat",
+            "text": "Ăn sáng vừa: tinh bột và đạm."
+          }
+        ]
+      },
+      {
+        "name": "Trưa",
+        "items": [
+          {
+            "time": "12:00",
+            "tag": "eat",
+            "text": "Ăn trưa vừa: tinh bột, đạm và rau."
+          },
+          {
+            "time": "Khi rảnh",
+            "tag": "care",
+            "text": "Đi bộ nhẹ 20 phút, nếu đã hết sốt và thấy khỏe hẳn.",
+            "note": "Còn sốt, còn ho hoặc còn mệt: nghỉ tiếp và báo Alpha để lùi lịch."
+          }
+        ]
+      },
+      {
+        "name": "Tối",
+        "items": [
+          {
+            "time": "19:00",
+            "tag": "eat",
+            "text": "Ăn tối vừa: tinh bột, đạm và rau."
+          },
+          {
+            "time": "22:00",
+            "tag": "care",
+            "text": "Đi ngủ. Ngủ đủ 8 tiếng."
+          }
+        ]
+      }
+    ]
+  }
+}
