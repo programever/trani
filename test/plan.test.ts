@@ -19,15 +19,17 @@ const stepsOf = (d: P.Day): P.Step[] => d.sections.flatMap(s => s.items).flatMap
 
 test('dates of the plan', () => {
   assert.equal(P.weekday(P.START), 2, 'START (21 Oct 2026) is a Wednesday');
-  assert.equal(P.weekday(P.RACE), 6, 'the race (27 Dec 2026) is a Sunday');
-  assert.equal(P.daysBetween(P.START, P.RACE), 67);
-  assert.equal(ALL.length, 68, 'one recipe per day, start to race');
+  assert.equal(P.weekday(P.DINH), 6, 'the first race (27 Dec 2026) is a Sunday');
+  assert.equal(P.weekday(P.RACE), 4, 'Đà Lạt (19 Mar 2027) is a Friday');
+  assert.equal(P.daysBetween(P.START, P.RACE), 149);
+  assert.equal(ALL.length, 150, 'one recipe per day, start to race');
   assert.deepEqual(P.windowKeys('2026-10-22'),
     ['2026-10-22', '2026-10-23', '2026-10-24', '2026-10-25', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29'], 'today and the next 7 days');
   assert.equal(P.weekIndex('2026-10-19'), 0);
   assert.equal(P.weekIndex('2026-11-03'), 2);
-  assert.equal(P.weekIndex(P.RACE), 9);
-  assert.equal(R.generateAll('2026-12-25', '2027-01-05').length, 3, 'never past the race');
+  assert.equal(P.weekIndex(P.DINH), 9);
+  assert.equal(P.weekIndex(P.RACE), 21);
+  assert.equal(R.generateAll('2027-03-17', '2027-03-25').length, 3, 'never past the race');
 });
 
 test('the 04:00 rule and day maths', () => {
@@ -44,13 +46,13 @@ test('every day has morning, noon and evening, with times', () => {
   for (const k of allDays()) {
     const d = dayOf(k);
     assert.ok(d.title && d.week, k);
-    if (k !== P.RACE) assert.deepEqual(d.sections.map(s => s.name), ['Sáng', 'Trưa', 'Tối'], k);
+    if (dayOf(k).kind !== 'race') assert.deepEqual(d.sections.map(s => s.name), ['Sáng', 'Trưa', 'Tối'], k);
     for (const s of d.sections) {
       assert.ok(s.items.length > 0, `${k} ${s.name}`);
       for (const it of s.items) assert.ok(it.time && it.text && !it.text.includes('undefined'), `${k} ${it.text}`);
     }
     const eats = d.sections.flatMap(s => s.items).filter(i => i.tag === 'eat').length;
-    if (k !== P.RACE) assert.ok(eats >= 3, `${k}: at least 3 meals`); // the race page is a checklist (Iker, 2026-12-22)
+    if (dayOf(k).kind !== 'race') assert.ok(eats >= 3, `${k}: at least 3 meals`); // the race page is a checklist (Iker, 2026-12-22)
   }
 });
 
@@ -60,7 +62,7 @@ test('meals only say light or heavy, carbs or protein, never a dish (Iker, 2026-
   for (const k of allDays()) {
     for (const it of dayOf(k).sections.flatMap(s => s.items).filter(i => i.tag === 'eat')) {
       assert.doesNotMatch(words(it.text + ' ' + (it.note ?? '')), dish, `${k} ${it.text}`);
-      if (k !== P.RACE && it.text.startsWith('Ăn')) assert.match(it.text, /nhẹ|vừa|nặng/, `${k} ${it.text}`);
+      if (dayOf(k).kind !== 'race' && it.text.startsWith('Ăn')) assert.match(it.text, /nhẹ|vừa|nặng/, `${k} ${it.text}`);
     }
   }
 });
@@ -204,7 +206,7 @@ test("the race week and the race day (the organizer's page, 2026-10-22)", () => 
   assert.equal(eve.kind, 'rest', 'no run on Saturday: Iker leaves for Núi Dinh at 21:00 (Iker, 2026-12-21)');
   assert.match(textOf(eve), /"21:00"/);
   assert.ok(!eve.sections.some(s => s.items.some(i => i.tag === 'train')));
-  const race = dayOf(P.RACE);
+  const race = dayOf(P.DINH);
   assert.equal(race.kind, 'race');
   // Station times and rules first (Iker, 2026-12-23), then the checklist (Iker, 2026-12-22).
   assert.match(race.sections[0]!.name, /Giờ đến từng trạm/);
@@ -218,7 +220,7 @@ test('states and counts', () => {
   const today = '2026-10-28'; // Wednesday
   const done = new Set(['2026-10-21', '2026-10-25', '2026-10-26', '2026-10-28']);
   assert.equal(plan.stateOf('2026-10-20', today, done), 'out', 'before the start');
-  assert.equal(plan.stateOf('2026-12-28', today, done), 'out', 'after the race');
+  assert.equal(plan.stateOf('2027-03-20', today, done), 'out', 'after the race');
   assert.equal(plan.stateOf('2026-10-21', today, done), 'done');
   assert.equal(plan.stateOf('2026-10-23', today, done), 'missed', 'Friday is a training day');
   assert.equal(plan.stateOf('2026-10-26', today, done), 'done', 'a Monday has core: it is marked like any day (Iker, 2026-10-26)');
@@ -227,7 +229,7 @@ test('states and counts', () => {
   assert.equal(plan.stateOf('2026-10-28', today, new Set()), 'open', 'today, not done yet');
   assert.equal(plan.stateOf('2026-10-29', today, done), 'future');
   // 21 done, 22 23 24 missed, 25 26 done, 27 missed, 28 done
-  assert.deepEqual(plan.summary(today, done), { done: 4, missed: 4, daysToRace: 60 });
+  assert.deepEqual(plan.summary(today, done), { done: 4, missed: 4, daysToRace: 142 });
   assert.ok(plan.canMark('2026-10-22', today), 'a past day can still be marked');
   assert.ok(!plan.canMark('2026-10-29', today), 'not a future day');
   assert.ok(plan.canMark('2026-10-26', today), 'a Monday with core can be marked');
@@ -301,7 +303,7 @@ test('a cramp makes the next training day lighter (Iker, 2026-10-22)', () => {
   const early = R.generate('2026-11-28', ctx({ '2026-11-27': 'cramp' }));
   assert.ok(early.type === 'saturday' && early.min === 25, 'the short Saturday never gets longer');
   assert.equal(R.generate('2026-10-23', ctx({ '2026-10-22': 'cramp' })).why, undefined, 'the fixed first days do not change');
-  assert.ok(P.makePlan(R.generateAll(P.START, P.RACE, ctx({ '2026-11-14': 'cramp', '2026-11-20': 'hard', '2026-11-21': 'hard' }))).days.size === 68);
+  assert.ok(P.makePlan(R.generateAll(P.START, P.RACE, ctx({ '2026-11-14': 'cramp', '2026-11-20': 'hard', '2026-11-21': 'hard' }))).days.size === 150);
 });
 
 test('the daily job: what it keeps and what it writes', () => {
@@ -362,6 +364,7 @@ test('a done day marks jogging and/or core in Haba (Iker, 2026-10-21)', () => {
   assert.equal(items('2026-10-29'), '');         // stairs only
   assert.equal(items('2026-10-30'), 'jog core'); // easy run and home session B
   assert.equal(items('2026-11-01'), 'jog');      // Núi Dinh
+  assert.equal(items(P.DINH), 'jog');
   assert.equal(items(P.RACE), 'jog');
   for (const k of allDays()) {
     const d = dayOf(k);
@@ -386,7 +389,32 @@ test('every exercise has a video, and every video is used (Iker, 2026-10-22)', (
     assert.match(v.id, /^[\w-]{11}$/, v.name);
     assert.ok(v.name && v.by && v.note.startsWith('Xem:'), v.name);
   }
-  assert.ok(P.RACE_TAB_FROM < P.RACE && P.daysBetween(P.RACE_TAB_FROM, P.RACE) === 6, 'the race tab from the Monday of the race week');
+  assert.ok(P.RACE_TAB_FROM < P.RACE && P.daysBetween(P.RACE_TAB_FROM, P.RACE) === 4, 'the race tab from the Monday of the race week');
+});
+
+test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
+  for (let k = P.DALAT_FROM; k <= '2027-01-10'; k = P.addDays(k, 1)) {
+    assert.ok(!P.hasTraining(dayOf(k)), `${k}: no training after the fever`);
+    assert.equal(plan.stateOf(k, '2027-02-01', new Set()), 'rest', `${k}: never counts as missed`);
+  }
+  assert.deepEqual(['2027-01-12', '2027-01-14', '2027-01-17'].map(k => dayOf(k).title), ['Chạy dễ 20 phút', 'Chạy dễ 30 phút', 'Chạy dễ 40 phút']);
+  const titles: Record<string, RegExp> = {
+    '2027-01-24': /^Chạy dài 1 tiếng 30 phút$/, '2027-01-31': /^Chạy dài 2 tiếng 30 phút$/, '2027-02-06': /Tết/,
+    '2027-02-07': /^Chạy dài 2 tiếng 30 phút$/, '2027-02-14': /Núi Dinh 4 - 5 tiếng/, '2027-02-20': /Núi Dinh 6 tiếng/,
+    '2027-02-21': /^Chạy dài 1 tiếng 30 phút$/, '2027-02-27': /Chạy đêm 5 tiếng 30 phút, bắt đầu 20:00/,
+    '2027-03-07': /^Chạy dài 2 tiếng 30 phút$/, '2027-03-14': /^Chạy dài 1 tiếng 15 phút$/, '2027-03-19': /Dalat Ultra Trail/,
+  };
+  for (const [k, re] of Object.entries(titles)) assert.match(dayOf(k).title, re, k);
+  for (const k of ['2027-02-14', '2027-02-20']) {
+    assert.equal(dayOf(k).sections[0]!.items.find(i => i.tag === 'train')?.time, '6:00', `${k}: the mountain only by day`);
+    assert.doesNotMatch(textOf(dayOf(k)), /trưa nắng/, 'no heat training for Đà Lạt');
+    assert.match(textOf(dayOf(k)), /mỗi 30 phút/, 'gel and salt every 30 minutes');
+  }
+  for (const [k, d] of plan.days) assert.doesNotMatch(textOf(d), /(?<!\d)0 (phút|lần)|x 0 /, `${k}: no empty session`);
+  // The full rest day after the night run is skipped: a cramp in the night run still makes Tuesday lighter.
+  const tue = R.generate('2027-03-02', { done: new Set(['2027-02-27']), feels: new Map([['2027-02-27', 'cramp' as const]]) });
+  assert.match(tue.why ?? '', /chuột rút/);
+  assert.match(textOf(dayOf(P.RACE)), /CP10.*05:00/);
 });
 
 test('downhill training starts after the marathon (Iker, 2026-11-29)', () => {

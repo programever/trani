@@ -14,12 +14,13 @@
 // training day lighter, and "nặng" twice in a row does the same.
 
 import * as P from './plan.ts';
+import { DALAT_WEEKS, dalatDate, isFullRest } from './dalat.ts';
 
 /** What the plan knows about the past: the done days and how they felt. */
 export interface Ctx { done: ReadonlySet<P.DayKey>; feels: ReadonlyMap<P.DayKey, P.Feel> }
 export const EMPTY: Ctx = { done: new Set(), feels: new Map() };
 
-interface Week {
+export interface Week {
   label: string;           // shown above the day title
   am: readonly number[];   // weekdays (0 = Monday) with an easy run in the morning
   amMin: number;
@@ -53,6 +54,7 @@ const WEEKS: readonly Week[] = [
   { label: 'Tuần 8 · bắt đầu giảm', am: [1, 4], amMin: 30, reps: 5, work: 3, steady: 30, pack: 0, sets: 2, sat: 60,
     sun: { long: 90 }, lastLegs: true },
   { label: 'Tuần đua', am: [], amMin: 0, reps: 0, work: 0, steady: 0, pack: 0, sets: 2, sat: 0, sun: { long: 0 } },
+  ...DALAT_WEEKS,
 ];
 
 const item = (time: string, tag: P.Tag, text: string, note?: string): P.Item => note ? { time, tag, text, note } : { time, tag, text };
@@ -124,13 +126,13 @@ function special(date: P.DayKey): P.Recipe | null {
         note: 'Đi bộ 1 phút giữa các lần chạy nhanh. Không mệt là đúng.' } };
     case '2026-12-25': return { date, week: raceWeek, type: 'custom', day: gearDay() };
     case '2026-12-26': return { date, week: raceWeek, type: 'custom', day: eveDay() };
-    case P.RACE: return { date, week: raceWeek, type: 'race' };
+    case P.DINH: return { date, week: raceWeek, type: 'race' };
     default: return null;
   }
 }
 
-/** Mondays and the Friday before the race are rest days. */
-function isRest(date: P.DayKey): boolean { return P.weekday(date) === 0 || date === '2026-12-25'; }
+/** Mondays, the Friday before the first race and the full rest days of the Đà Lạt plan are rest days. */
+function isRest(date: P.DayKey): boolean { return P.weekday(date) === 0 || date === '2026-12-25' || isFullRest(date); }
 
 /** The reason for a lighter day, or null: a cramp on the last training day, or "nặng" two training days in a row. */
 export function lighterWhy(date: P.DayKey, ctx: Ctx): string | null {
@@ -240,7 +242,8 @@ export function generate(date: P.DayKey, ctx: Ctx = EMPTY): P.Recipe {
   const base = { date, week: w.label };
   const moved = movedDay(date, w.label, w) ?? hardSundayDay(date, w.label, w);
   let r: P.Recipe;
-  if (moved) r = moved;
+  const dalat = dalatDate(date, w.label, w);
+  if (moved ?? dalat) r = (moved ?? dalat)!;
   else switch (wd) {
     case 0: r = { ...base, type: 'rest', coreSets: 3 }; break;
     case 1: r = { ...base, type: 'weekday', am, pm: { kind: 'intervals', reps: w.reps, work: w.work } }; break;

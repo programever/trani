@@ -1,7 +1,8 @@
 # Trani
 
-A small website for one training plan: the 65 km race at Núi Dinh on Sunday
-27 December 2026 (Dinh Harvest Final 2026). Alpha built it on 2026-10-21 for
+A small website for Iker's training plan. Now it leads to Dalat Ultra Trail
+110 km on Friday 19 March 2027. The first race was the 65 km at Núi Dinh on
+Sunday 27 December 2026 (Dinh Harvest Final 2026): finished in 14:19:33. Alpha built it on 2026-10-21 for
 Iker, and rebuilt it on 2026-10-22 as a plan of seven days at a time.
 
 The page is on GitHub Pages: https://programever.github.io/trani/
@@ -87,7 +88,29 @@ a new day every day. So:
   came about five hours into both slow races (Iker, 2026-10-22), so the plan
   also says: salt and food every hour, slow first half.
 
-Iker's rules for the plan:
+**The plan for Đà Lạt (Iker said yes on 2026-12-28).** It is in `src/dalat.ts`: one
+row per week, and the dates that are different. The days before 28 December did not
+change.
+
+| Week | Main work |
+|---|---|
+| 28 Dec - 10 Jan | No training: Iker had a fever on race day. These days cannot be marked and never count as missed |
+| 11 - 17 Jan | Three easy runs: 20, 30 and 40 minutes |
+| 18 - 31 Jan | Normal weeks again, long run 1 h 30, then 2 h 30 |
+| 1 - 7 Feb (Tết) | Light, no training on 6 Feb, long run 2 h 30 on Sunday |
+| 8 - 14 Feb | Núi Dinh by day, 4 - 5 hours, on Sunday |
+| 15 - 21 Feb | Núi Dinh by day, 6 hours, on Saturday; easy run 1 h 30 on Sunday |
+| 22 - 28 Feb | The hardest week: night run in the park, Saturday 20:00, 5 h 30 |
+| 1 - 7 Mar | Less: long run 2 h 30 |
+| 8 - 14 Mar | Light: long run 1 h 15 |
+| 15 - 19 Mar | Rest, one easy run, then the race |
+
+If the fever stays longer, move the weeks by hand in `src/dalat.ts`. **To do before
+15 March 2027**, when the race tab opens: the race page has only the time limits.
+Add the station times, the gear list and the checklist.
+
+Iker's rules for the plan (written for the first race; the days at home, the free
+times and "no mountain at night" stay the same):
 
 - Training at home only: one floor of stairs (20 steps) and two resistance
   bands, one short and one long. No gym, no treadmill (Iker, 2026-10-21).

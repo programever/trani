@@ -22,6 +22,10 @@ are listed here only when Alpha copies them in.
 
 - Iker has had a fever since race day, with a sore throat and a sore nose, and is very
   tired. No training until the fever is gone.
+- Iker is registered for Dalat Ultra Trail 110 km (19 March 2027) and the organizer
+  accepted the entry. Alpha proposed a plan of 12 weeks and Iker said yes. It starts with
+  two weeks of rest. The weeks are in the README.
+- Iker is sad about the fever on race day, and thinks that it cost at least 45 minutes.
 
 ## 2026-12-27 (Sunday)
 

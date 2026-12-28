@@ -1,6 +1,6 @@
 # Iker, the runner
 
-What the plan knows about Iker, as of 22 October 2026. Iker asked on
+What the plan knows about Iker, first written on 22 October 2026. Iker asked on
 2026-10-22 to keep this in the repo, not in Alpha's memory. Iker said on
 2026-10-26 that weight, height and birth year may be public here.
 
@@ -25,6 +25,7 @@ What the plan knows about Iker, as of 22 October 2026. Iker asked on
 
 | Date | Race | Distance | Climb | Time | Rank |
 |---|---|---|---|---|---|
+| 2026-12-27 | Dinh Harvest Final 65 km, Núi Dinh (start 02:00, with a fever, no cramp) | 64.4 km | 3448 m | 14:19:33 | 37th, 30 in gender, age group 12th |
 | 2026-11-29 | Đồng Nai Marathon (road, 6-7 hills) | 42 km | hills | 4:18:39 | 119 of 225 ranked, age group 61st |
 | 2026-10-17 | Dinh Harvest Flowers 40K, Núi Dinh | 40 km | about 2000 m | 9:19:07 | 70th, age group 21st |
 | 2026-08-29 | Harvest Moon Breaking 50K, Núi Dinh (start at night) | 50 km | 2865 m | 12:45:28 | 68 of 162 |
@@ -72,6 +73,14 @@ Station are listed on https://tikpik.vn/events/ .
     over 15 hours = CP10 is a real risk. Not measured; runners who did both
     races could show the real difference. Also no cramp, no injury, strong
     last hours.
+
+  - After the race (Alpha, 2026-12-28): Iker finished Núi Dinh in 14:19:33 with a fever
+    and no cramp. That is about 8:40 min per effort km. With Núi Dinh 10-20% slower than
+    Đà Lạt, CP10 comes after about 8 h 30 to 9 h 15. The limit is 9 hours. So CP10 is
+    possible but tight. The whole race: a guess of 21-24 hours, the limit is 26 hours.
+  - Iker thinks that the fever cost at least 45 minutes (2026-12-28). With a time of about
+    13:35, CP10 would come after about 8 h 05 to 8 h 50.
+  - Iker is registered, and the organizer accepted the entry (Iker, 2026-12-28).
 
 ## What this means for the plan
 

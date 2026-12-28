@@ -1,4 +1,5 @@
-// Trani: the training plan for the 65 km Núi Dinh race (Dinh Harvest Final 2026), and the day maths.
+// Trani: Iker's training plan and the day maths. First race: 65 km Núi Dinh (27 Dec 2026, finished). Now the plan leads
+// to Dalat Ultra Trail 110 km (19 Mar 2027). The weeks to Đà Lạt are in src/dalat.ts.
 // No browser things in here, so it can also run under node for the tests (see test/plan.test.ts).
 //
 // Since 2026-10-22 the plan is not a fixed ten-week table any more (Iker: "chỉ cần kế hoạch 7 ngày tới").
@@ -14,14 +15,17 @@
 /** A day key looks like "2026-10-21". */
 export type DayKey = string;
 
-/** First day of the plan (the day Trani was made) and the race day. */
+/** First day of the plan (the day Trani was made), the race the plan leads to, and the first race (finished). */
 export const START: DayKey = '2026-10-21';
-export const RACE: DayKey = '2026-12-27';
+export const RACE: DayKey = '2027-03-19';
+export const DINH: DayKey = '2026-12-27';
+/** First day of the plan for Đà Lạt (Iker, 2026-12-28). Texts for days before it never change. */
+export const DALAT_FROM: DayKey = '2026-12-28';
 export const DAY_START_HOUR = 4;
 /** Days after today that are planned and shown (Iker, 2026-10-22: "7 ngày tới"). */
 export const AHEAD = 7;
 /** The race page gets its own tab only in the race week (Iker, 2026-10-22). */
-export const RACE_TAB_FROM: DayKey = '2026-12-21';
+export const RACE_TAB_FROM: DayKey = '2027-03-15';
 
 import type { Guide } from './guide.ts';
 import type { VideoKey } from './videos.ts';
@@ -201,11 +205,12 @@ const BRIDGE = [
 const PACE_HOLD = 6;
 const PACE_BRIDGE = 5;
 
-/** Plank and side plank seconds by week (start week, weeks 1-8, race week): they grow, and drop in the lighter weeks. */
+/** Plank and side plank seconds by week (start week, weeks 1-8, race week, then the 12 weeks to Đà Lạt): they grow, and
+ *  drop in the lighter weeks. */
 const PLAN_MONDAY: DayKey = '2026-10-19';
-const PLANK_SEC = [30, 30, 35, 40, 30, 45, 45, 45, 30, 30];
-const SIDE_SEC = [20, 20, 25, 25, 20, 30, 30, 30, 20, 20];
-/** 0 for the start week up to 9 for the race week. */
+const PLANK_SEC = [30, 30, 35, 40, 30, 45, 45, 45, 30, 30, 30, 30, 30, 30, 35, 30, 40, 45, 45, 30, 30, 30];
+const SIDE_SEC = [20, 20, 25, 25, 20, 30, 30, 30, 20, 20, 20, 20, 20, 20, 25, 20, 25, 30, 30, 20, 20, 20];
+/** 0 for the start week, 9 for the week of the first race, up to 21 for the week of Đà Lạt. */
 export function weekIndex(key: DayKey): number {
   return Math.min(PLANK_SEC.length - 1, Math.max(0, Math.floor(daysBetween(PLAN_MONDAY, key) / 7)));
 }
@@ -401,15 +406,22 @@ const EAT_DRINK: Step[] = [
   { name: 'Uống', dose: '400 - 600 ml mỗi giờ', note: 'Uống theo cơn khát. 1 viên điện giải mỗi giờ, 2 viên khi trời nóng. Muối đều đặn giúp bớt chuột rút.' },
 ];
 
-const longRun = (min: number, night: boolean): Item => ({
+/** For Đà Lạt: 1 gel and 1 salt capsule every 30 minutes. With this Iker had no cramp on 27 Dec 2026. */
+const EAT_DRINK_DALAT: Step[] = [
+  { name: 'Ăn gel và uống muối', dose: 'mỗi 30 phút', note: '1 gel và 1 viên muối, bắt đầu từ 30 phút đầu. Giống ngày 27/12, ngày không bị chuột rút.' },
+  { name: 'Uống', dose: '400 - 600 ml mỗi giờ', note: 'Uống theo cơn khát, từng ngụm nhỏ.' },
+];
+const eatDrink = (key: DayKey): Step[] => key >= DALAT_FROM ? EAT_DRINK_DALAT : EAT_DRINK;
+
+const longRun = (min: number, night: boolean, key: DayKey): Item => ({
   time: night ? '3:00' : '5:45', tag: 'train',
   text: night ? `Chạy dài ${dur(min)} trong công viên, bắt đầu lúc 3 giờ sáng với đèn đội đầu, mức dễ (Z2).`
     : `Chạy dài ${dur(min)}, mức dễ (Z2), có cầu và dốc.`,
   note: night ? 'Giống 4 tiếng đầu của giải: chạy trong đêm, trời còn tối. Chỉ ở công viên, không lên núi ban đêm.' : undefined,
-  steps: [{ name: 'Chạy đều mức dễ (Z2)', dose: dur(min), note: 'Lên cầu thì đi bộ nhanh hoặc chạy chậm. Không để nhịp tim lên Z4.' }, ...EAT_DRINK],
+  steps: [{ name: 'Chạy đều mức dễ (Z2)', dose: dur(min), note: 'Lên cầu thì đi bộ nhanh hoặc chạy chậm. Không để nhịp tim lên Z4.' }, ...eatDrink(key)],
 });
 
-const mountain = (hours: string, place = 'Núi Dinh'): Item => ({
+const mountain = (hours: string, place = 'Núi Dinh', key: DayKey = DINH): Item => ({
   time: '6:00', tag: 'train', text: `Chạy ${place} ${hours}.`,
   steps: [
     { name: 'Leo đều, mức dễ đến vừa (Z2 - Z3)', note: ['Không lên Z4. Bước ngắn và đều.', 'Dốc cao: đi bộ nhanh, có thể chống tay lên đùi.', 'Không bung sức sớm. Nửa đầu chậm là cách tốt nhất để không chuột rút.'] },
@@ -425,8 +437,9 @@ const mountain = (hours: string, place = 'Núi Dinh'): Item => ({
       'Dốc đứng: dùng gậy để đỡ, đi bộ nhanh xuống cũng được.',
       'Marathon 29/11: đổ dốc tới 4:00 mỗi km làm đùi trước trái đau từ km 33. Không lặp lại.',
     ] },
-    { name: 'Không về sớm', note: ['Giải kết thúc vào buổi trưa nắng.', '1 - 2 tiếng cuối trong nắng là có mục đích: tập cho quen.', 'Đội nón, uống nhiều hơn, dội nước lên đầu và gáy.'] },
-    ...EAT_DRINK,
+    // Đà Lạt is cool and ends in the evening: no training in the heat for it.
+    ...(key >= DALAT_FROM ? [] : [{ name: 'Không về sớm', note: ['Giải kết thúc vào buổi trưa nắng.', '1 - 2 tiếng cuối trong nắng là có mục đích: tập cho quen.', 'Đội nón, uống nhiều hơn, dội nước lên đầu và gáy.'] }]),
+    ...eatDrink(key),
   ],
 });
 
@@ -543,6 +556,34 @@ export function eveningLongDay(week: string, min: number, note: string): Day {
   };
 }
 
+/**
+ * The long night run for Đà Lạt: from 20:00, like the start of the race, on an easy road (Iker, 2026-12-28). The hard
+ * limit of Đà Lạt is CP10: 50 km in 9 hours in the night. Not on the mountain: no night training there.
+ */
+export function nightLongDay(week: string, min: number): Day {
+  return {
+    kind: 'train', title: `Chạy đêm ${dur(min)}, bắt đầu 20:00`, week,
+    sections: [
+      { name: 'Sáng', items: [wake('7:00'), eat('7:30', 'Ăn sáng vừa: nhiều tinh bột, có đạm.')] },
+      { name: 'Trưa', items: [eat('12:00', 'Ăn trưa nặng: nhiều tinh bột, có đạm.'),
+        { time: '13:30', tag: 'care', text: 'Ngủ trưa 1 - 2 tiếng.', note: 'Giống ngày thi: đêm nay ngủ rất ít.' }] },
+      { name: 'Tối', items: [
+        eat('17:30', 'Ăn tối vừa: nhiều tinh bột, ít rau, ít dầu mỡ.', 'Món quen.'),
+        { time: '20:00', tag: 'train', text: `Chạy đêm ${dur(min)} trong công viên, mức dễ (Z2).`,
+          note: 'Đây là buổi nặng nhất của kế hoạch. Chỉ chạy nếu khỏe và không đau. Không lên núi ban đêm.',
+          steps: [
+            { name: 'Chạy đều, có đi bộ', dose: '8:00 - 8:30 phút/km', note: 'Tốc độ này tính cả lúc đi bộ và dừng. Chạy 9 phút, đi bộ 1 phút, lặp lại từ đầu đến cuối. Không quá 40 km, kể cả khi còn khỏe.' },
+            { name: 'Đèn và đồ của ngày thi', note: ['Mang đèn đội đầu, vest và giày sẽ dùng ở Đà Lạt.', 'Mang theo điện thoại. Báo cho người nhà biết bạn chạy ở đâu.'] },
+            ...EAT_DRINK_DALAT,
+          ] },
+        { time: 'Sau chạy', tag: 'care', text: 'Đi bộ và giãn cơ 5 - 10 phút trước khi về.', note: 'Buồn ngủ thì đừng tự lái xe. Nhờ người đón hoặc gọi xe.' },
+        recovery,
+        { time: 'Về nhà', tag: 'care', text: 'Đi ngủ ngay. Sáng mai không đặt báo thức.' },
+      ] },
+    ],
+  };
+}
+
 /** The same road marathon, raced for a goal time (Iker, 2026-11-22: "4hour"). goal: minutes. */
 const marathonRace = (goal: number): Item => {
   const sec = Math.round(goal * 60 / 42.195);
@@ -561,7 +602,7 @@ const marathonRace = (goal: number): Item => {
   };
 };
 
-function sundayDay(week: string, s: Sunday): Day {
+function sundayDay(week: string, s: Sunday, key: DayKey): Day {
   const isLong = !('mountain' in s);
   let morning: Item[], title: string;
   if ('marathon' in s) {
@@ -574,14 +615,14 @@ function sundayDay(week: string, s: Sunday): Day {
   } else if ('mountain' in s) {
     morning = [{ time: '4:00', tag: 'care', text: 'Thức dậy. Uống 1 ly nước.', note: 'Giờ có thể đổi tùy đường đi. Bắt đầu chạy lúc trời vừa sáng.' },
       eat('4:15', 'Ăn sáng vừa: nhiều tinh bột, ít dầu mỡ. Ăn trên xe cũng được.', 'Ăn 1,5 - 2 tiếng trước khi bắt đầu chạy.'),
-      mountain(s.mountain, s.place), recovery];
+      mountain(s.mountain, s.place, key), recovery];
     title = `${s.place ?? 'Núi Dinh'} ${s.mountain}`;
   } else if (s.night) {
     morning = [{ time: '2:00', tag: 'care', text: 'Thức dậy. Uống 1 ly nước.', note: 'Tối hôm trước đi ngủ lúc 19:30. Đèn đội đầu sạc đầy.' },
-      eat('2:15', 'Ăn sáng nhẹ: tinh bột dễ tiêu, ít dầu mỡ.'), longRun(s.long, true), recovery];
+      eat('2:15', 'Ăn sáng nhẹ: tinh bột dễ tiêu, ít dầu mỡ.'), longRun(s.long, true, key), recovery];
     title = `Chạy dài ${dur(s.long)} trong đêm`;
   } else {
-    morning = [wake('4:45'), eat('5:00', 'Ăn sáng nhẹ: tinh bột dễ tiêu, ít dầu mỡ.'), longRun(s.long, false), recovery];
+    morning = [wake('4:45'), eat('5:00', 'Ăn sáng nhẹ: tinh bột dễ tiêu, ít dầu mỡ.'), longRun(s.long, false, key), recovery];
     title = `Chạy dài ${dur(s.long)}`;
   }
   return {
@@ -680,6 +721,33 @@ export function raceDay(): Day {
   };
 }
 
+/**
+ * The race day of Đà Lạt. The time limits are from the map of 13 October 2026 (docs/iker.md). Alpha adds the plan per
+ * station and the checklist when the organizer gives the final course and the gear list.
+ */
+export function dalatDay(): Day {
+  const limit = (time: string, text: string, note?: string): Item => ({ time, tag: 'train', text, ...(note ? { note } : {}) });
+  return {
+    kind: 'race', title: 'Ngày đua: Dalat Ultra Trail 110 km', week: 'Dalat Ultra Trail 2027 · Thứ Sáu 19/3 · xuất phát 20:00',
+    sections: [
+      { name: 'Giờ đóng cửa từng trạm', items: [
+        limit('20:00', 'Xuất phát · Thung Lũng Tình Yêu · km 0'),
+        limit('05:00', 'CP10 · km 50,3 · đóng cửa 05:00', 'Chỗ khó nhất: 50 km trong 9 tiếng. Túi gửi đồ ở đây.'),
+        limit('09:00', 'CP12 · km 68,6 · đóng cửa 09:00'),
+        limit('18:00', 'CP15 · km 94,5 · đóng cửa 18:00'),
+        limit('22:00', 'Về đích · km 110,5 · đóng cửa 22:00 thứ Bảy 20/3'),
+      ] },
+      { name: 'Quy tắc', items: [
+        { time: '30 phút', tag: 'care', text: 'Mỗi 30 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm.' },
+        { time: 'Xuống dốc', tag: 'care', text: 'Xuống dốc không nhanh hơn 6:30 mỗi km.' },
+      ] },
+      { name: 'Đồ mang theo', items: [
+        { time: '☐', tag: 'care', text: 'Chưa có danh sách chính thức. Alpha sẽ thêm khi ban tổ chức công bố.' },
+      ] },
+    ],
+  };
+}
+
 // ---------- expand ----------
 
 /** The title of a weekday from its evening session, when the recipe gives none. */
@@ -720,8 +788,8 @@ export function expand(r: Recipe): Day {
       break;
     }
     case 'saturday': day = r.early ? earlySaturdayDay(r.week) : saturdayDay(r.week, r.min, r.mountainTomorrow); break;
-    case 'sunday': day = sundayDay(r.week, r.sun); break;
-    case 'race': day = raceDay(); break;
+    case 'sunday': day = sundayDay(r.week, r.sun, r.date); break;
+    case 'race': day = r.date === DINH ? raceDay() : dalatDay(); break;
     case 'custom': day = r.day; break;
   }
   return r.why ? { ...day, why: r.why } : day;

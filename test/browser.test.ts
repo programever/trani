@@ -50,12 +50,12 @@ test('the page shows the plan and saves a done day', async () => {
     await page.waitForSelector('.stats b', { timeout: 20000 });
     await page.waitForSelector('#grid .cell', { timeout: 20000 });
     assert.equal(await page.locator('#status').innerText(), '', 'no error message');
-    assert.equal(await page.locator('#grid .wk:not(.head) > .cell').count(), 70, '10 weeks of 7 days on the calendar');
+    assert.equal(await page.locator('#grid .wk:not(.head) > .cell').count(), 154, '22 weeks of 7 days on the calendar');
     await page.screenshot({ path: '/tmp/trani-cal.png', fullPage: true });
 
     await page.goto(url + '#video');
     await page.waitForSelector('#video-list .vcard', { timeout: 20000 });
-    assert.equal(await page.locator('#video-list .vcard').count(), 12, 'one card per exercise');
+    assert.equal(await page.locator('#video-list .vcard').count(), 13, 'one card per exercise');
     await page.click('#v-deadbug .vplay');
     assert.equal(await page.locator('#v-deadbug iframe').count(), 1, 'the video loads when pressed');
     await page.screenshot({ path: '/tmp/trani-video.png', fullPage: true });

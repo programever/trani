@@ -115,7 +115,7 @@ function renderDay(key: P.DayKey, todayKey: P.DayKey): void {
   $('date-line').textContent = (key === todayKey ? 'Hôm nay, ' : '') + longDay(key);
 
   const left = P.daysBetween(todayKey, P.RACE);
-  $('countdown').textContent = left > 0 ? `Còn ${left} ngày đến ngày đua (Chủ Nhật 27/12).`
+  $('countdown').textContent = left > 0 ? `Còn ${left} ngày đến ngày đua (Thứ Sáu 19/3).`
     : left === 0 ? 'Hôm nay là ngày đua. Chúc may mắn!' : 'Giải đã xong.';
 
   const st = plan.stateOf(key, todayKey, state.done);
@@ -232,7 +232,7 @@ function renderCal(todayKey: P.DayKey, selected: P.DayKey): void {
       const st = plan.stateOf(k, todayKey, state.done);
       const feel = state.feel.get(k);
       const cls = `cell s-${st}${k === todayKey ? ' today' : ''}${k === selected && location.hash.startsWith('#day-') ? ' sel' : ''}`;
-      const text = `${dateOf(k).getDate()}${feel ? `<i class="fi">${FEEL_ICON[feel]}</i>` : ''}${k === P.RACE ? '<i class="flag">🏁</i>' : ''}`;
+      const text = `${dateOf(k).getDate()}${feel ? `<i class="fi">${FEEL_ICON[feel]}</i>` : ''}${k === P.RACE || k === P.DINH ? '<i class="flag">🏁</i>' : ''}`;
       const d = plan.dayOf(k);
       if (!d) html += `<span class="${cls}">${text}</span>`;
       else {
@@ -267,7 +267,7 @@ function playVideo(box: HTMLElement): void {
 }
 
 function renderRace(): void {
-  $('race-body').innerHTML = dayHtml(plan.dayOf(P.RACE) ?? P.raceDay(), P.RACE);
+  $('race-body').innerHTML = dayHtml(plan.dayOf(P.RACE) ?? P.dalatDay(), P.RACE);
 }
 
 // ---------- tabs ----------
