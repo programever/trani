@@ -18,6 +18,19 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-28 (Monday)
+
+- Iker has had a fever since race day, with a sore throat and a sore nose, and is very
+  tired. No training until the fever is gone.
+
+## 2026-12-27 (Sunday)
+
+- **Race: Dinh Harvest Final 2026, finished in 14:19:33.** The certificate says "60K"
+  (the 65 km race; the official map says 64.4 km). Rank 37 overall, 30 in gender, 12 in
+  age group. The target was 14:00, the time limit was 16:30.
+- **No cramp.** Harvest Moon 50K and Harvest Flowers 40K both had cramps.
+- Iker ran with a fever and was very tired because of it.
+
 ## 2026-12-26 (Saturday)
 
 - Race day: Iker leaves at 21:00, the start is at 02:00 on Sunday. The legs have no pain.
