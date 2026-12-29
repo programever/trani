@@ -80,6 +80,8 @@ Station are listed on https://tikpik.vn/events/ .
     possible but tight. The whole race: a guess of 21-24 hours, the limit is 26 hours.
   - Iker thinks that the fever cost at least 45 minutes (2026-12-28). With a time of about
     13:35, CP10 would come after about 8 h 05 to 8 h 50.
+  - **Target: 21 hours (Iker, 2026-12-29)**, finish on Saturday 20 March at 17:00. The limit
+    is 26 hours. This is the fast end of Alpha's guess of 21-24 hours.
   - Iker is registered, and the organizer accepted the entry (Iker, 2026-12-28).
 
 ## What this means for the plan

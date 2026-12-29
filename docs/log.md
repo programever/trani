@@ -18,6 +18,12 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-29 (Tuesday)
+
+- Iker set the target for Dalat Ultra Trail: finish in 21 hours (Saturday 20 March, 17:00).
+- Iker wants to jog today for recovery, two days after the race. Yesterday Iker still had a
+  fever. Alpha asked about the fever first. The page is not changed yet.
+
 ## 2026-12-28 (Monday)
 
 - Iker has had a fever since race day, with a sore throat and a sore nose, and is very
