@@ -118,7 +118,7 @@ export type Pm =
   | { kind: 'homeA'; sets: number; note?: string }
   | { kind: 'steady'; min: number; pack: number; easy?: boolean }
   | { kind: 'homeB'; sets: number; legs: boolean; note?: string }
-  | { kind: 'run'; min: number; text?: string; note?: string }
+  | { kind: 'run'; min: number; text?: string; note?: string; tempo?: boolean }
   | { kind: 'trialAB' };
 /** The morning of a weekday: an easy run (minutes), core at home, or nothing. */
 export type Am = { run: number } | { core: number; text: string; note?: string } | null;
@@ -572,7 +572,7 @@ export function nightLongDay(week: string, min: number): Day {
         { time: '20:00', tag: 'train', text: `Chạy đêm ${dur(min)} trong công viên, mức dễ (Z2).`,
           note: 'Đây là buổi nặng nhất của kế hoạch. Chỉ chạy nếu khỏe và không đau. Không lên núi ban đêm.',
           steps: [
-            { name: 'Chạy đều, có đi bộ', dose: '8:00 - 8:30 phút/km', note: 'Tốc độ này tính cả lúc đi bộ và dừng. Chạy 9 phút, đi bộ 1 phút, lặp lại từ đầu đến cuối. Không quá 40 km, kể cả khi còn khỏe.' },
+            { name: 'Chạy đều, có đi bộ', dose: '7:30 - 8:00 phút/km', note: 'Tốc độ này tính cả lúc đi bộ và dừng. Chạy 9 phút, đi bộ 1 phút, lặp lại từ đầu đến cuối. Không quá 42 km, kể cả khi còn khỏe.' },
             { name: 'Đèn và đồ của ngày thi', note: ['Mang đèn đội đầu, vest và giày sẽ dùng ở Đà Lạt.', 'Mang theo điện thoại. Báo cho người nhà biết bạn chạy ở đâu.'] },
             ...EAT_DRINK_DALAT,
           ] },
@@ -722,7 +722,8 @@ export function raceDay(): Day {
 }
 
 /**
- * The race day of Đà Lạt. The time limits are from the map of 13 October 2026 (docs/iker.md). Alpha adds the plan per
+ * The race day of Đà Lạt, with the times for a finish in 21 hours (Iker, 2026-12-29). Effort = km + climb in m / 100:
+ * 8 h 30 to CP10, then slower and slower. The climb between CP13 and CP15 is not known, so CP15 is a guess. The time limits are from the map of 13 October 2026 (docs/iker.md). Alpha adds the plan per
  * station and the checklist when the organizer gives the final course and the gear list.
  */
 export function dalatDay(): Day {
@@ -730,14 +731,15 @@ export function dalatDay(): Day {
   return {
     kind: 'race', title: 'Ngày đua: Dalat Ultra Trail 110 km', week: 'Dalat Ultra Trail 2027 · Thứ Sáu 19/3 · xuất phát 20:00',
     sections: [
-      { name: 'Giờ đóng cửa từng trạm', items: [
+      { name: 'Giờ đến từng trạm (mục tiêu 21 tiếng, về đích 17:00)', items: [
         limit('20:00', 'Xuất phát · Thung Lũng Tình Yêu · km 0'),
-        limit('05:00', 'CP10 · km 50,3 · đóng cửa 05:00', 'Chỗ khó nhất: 50 km trong 9 tiếng. Túi gửi đồ ở đây.'),
-        limit('09:00', 'CP12 · km 68,6 · đóng cửa 09:00'),
-        limit('18:00', 'CP15 · km 94,5 · đóng cửa 18:00'),
-        limit('22:00', 'Về đích · km 110,5 · đóng cửa 22:00 thứ Bảy 20/3'),
+        limit('04:30', 'CP10 · km 50,3 · đóng cửa 05:00', 'Chỗ khó nhất: 50 km trong 9 tiếng. Túi gửi đồ ở đây: dừng tối đa 10 phút.'),
+        limit('07:35', 'CP12 · km 68,6 · đóng cửa 09:00'),
+        limit('13:00', 'CP15 · km 94,5 · đóng cửa 18:00', 'Giờ này là ước tính. Sau CP15 là đỉnh Lang Biang, điểm cao nhất.'),
+        limit('17:00', 'Về đích · km 110,5 · đóng cửa 22:00 thứ Bảy 20/3'),
       ] },
       { name: 'Quy tắc', items: [
+        { time: 'CP12', tag: 'care', text: 'Đến CP12 trễ hơn 08:15: bỏ mục tiêu 21 tiếng, chạy an toàn để về trước 22:00.' },
         { time: '30 phút', tag: 'care', text: 'Mỗi 30 phút: 1 gel và 1 viên muối, cả ngày lẫn đêm.' },
         { time: 'Xuống dốc', tag: 'care', text: 'Xuống dốc không nhanh hơn 6:30 mỗi km.' },
       ] },
@@ -757,7 +759,7 @@ export function titleOf(pm: Pm): string {
     case 'homeA': return 'Bài ở nhà A: chân và core';
     case 'steady': return `Leo cầu thang đều ${pm.min} phút`;
     case 'homeB': return pm.legs ? 'Bài ở nhà B: bắp chân và core' : 'Bài ở nhà B: core (nhẹ)';
-    case 'run': return `Chạy dễ ${dur(pm.min)}`;
+    case 'run': return pm.tempo ? `Chạy đều mức vừa ${dur(pm.min)}` : `Chạy dễ ${dur(pm.min)}`;
     case 'trialAB': return 'Tập thử bài ở nhà A và B';
   }
 }
@@ -772,7 +774,10 @@ function pmItem(pm: Pm, key: DayKey): Item {
       text: pm.legs ? 'Bài ở nhà B: bắp chân và core, để chống chuột rút (khoảng 30 phút).' : 'Bài ở nhà B: chỉ core, tập nhẹ.',
       steps: homeB(pm.sets, pm.legs, key), note: pm.note,
     };
-    case 'run': return { ...easyRun(pm.min, '17:45'), ...(pm.text ? { text: pm.text } : {}), ...(pm.note ? { note: pm.note } : {}) };
+    // For the 21 hours of Đà Lạt: running at an even speed, because the first 50 km are runnable (Iker, 2026-12-29).
+    case 'run': return pm.tempo ? { time: '17:45', tag: 'train', text: `Chạy đều mức vừa ${dur(pm.min)} (Z3), khoảng 6:15 - 6:30 phút mỗi km.`,
+      note: 'Đường bằng. 10 phút đầu chạy chậm để khởi động. Thở mạnh hơn, chỉ nói được câu ngắn. Đau hoặc mệt lạ: chuyển sang chạy dễ.' }
+      : { ...easyRun(pm.min, '17:45'), ...(pm.text ? { text: pm.text } : {}), ...(pm.note ? { note: pm.note } : {}) };
     case 'trialAB': return trialAB(key);
   }
 }

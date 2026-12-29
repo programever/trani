@@ -1,5 +1,5 @@
 // The 12 weeks from the 65 km at Núi Dinh to Dalat Ultra Trail 110 km, Friday 19 March 2027, 20:00 (Iker said yes on
-// 2026-12-28). Iker had a fever on the race day of 27 Dec, so the first two weeks have no training at all.
+// 2026-12-28). The target is 21 hours (Iker, 2026-12-29); the limit is 26 hours. Iker had a fever on the race day of 27 Dec, so the first two weeks have no training at all.
 // If the fever stays longer, move the weeks by hand. The hard limit of the race is CP10: 50 km in 9 hours in the night.
 // So the plan has stairs and Núi Dinh by day, and one long night run on an easy road. Never on the mountain at night.
 
@@ -15,9 +15,9 @@ export const DALAT_WEEKS: readonly Week[] = [
   { ...REST, label: 'Đà Lạt · chạy lại' },
   { label: 'Đà Lạt · tập đều lại 1', am: [], amMin: 0, reps: 0, work: 0, steady: 30, pack: 0, sets: 2, sat: 40, sun: { long: 90 } },
   { label: 'Đà Lạt · tập đều lại 2', am: [1], amMin: 30, reps: 5, work: 3, steady: 35, pack: 0, sets: 3, sat: 60, sun: { long: 150 } },
-  { label: 'Đà Lạt · tuần Tết, tập nhẹ', am: [], amMin: 0, reps: 4, work: 3, steady: 30, pack: 0, sets: 2, sat: 0, sun: { long: 150 } },
-  { label: 'Đà Lạt · tuần núi 1', am: [1, 4], amMin: 30, reps: 6, work: 3, steady: 40, pack: 2, sets: 3, sat: 40, sun: { mountain: '4 - 5 tiếng' } },
-  { label: 'Đà Lạt · tuần núi 2', am: [1, 2], amMin: 40, reps: 6, work: 4, steady: 40, pack: 2, sets: 3, sat: 0, sun: { long: 90 } },
+  { label: 'Đà Lạt · tuần Tết, tập nhẹ', am: [], amMin: 0, reps: 4, work: 3, steady: 30, pack: 0, sets: 2, sat: 0, sun: { long: 180 } },
+  { label: 'Đà Lạt · tuần núi 1', am: [1, 4], amMin: 30, reps: 6, work: 3, steady: 40, pack: 2, sets: 3, sat: 60, sun: { mountain: '5 tiếng' } },
+  { label: 'Đà Lạt · tuần núi 2', am: [1, 2], amMin: 40, reps: 6, work: 4, steady: 40, pack: 2, sets: 3, sat: 0, sun: { long: 120 } },
   { label: 'Đà Lạt · tuần nặng nhất', am: [1, 2], amMin: 40, reps: 6, work: 4, steady: 30, pack: 0, sets: 3, sat: 0, sun: { long: 0 } },
   { label: 'Đà Lạt · bắt đầu giảm', am: [], amMin: 0, reps: 0, work: 0, steady: 30, pack: 0, sets: 2, sat: 60, sun: { long: 150 } },
   { label: 'Đà Lạt · tuần nhẹ', am: [], amMin: 0, reps: 4, work: 3, steady: 20, pack: 0, sets: 2, sat: 40, sun: { long: 75 }, lastLegs: true },
@@ -49,6 +49,7 @@ export function dalatDate(date: P.DayKey, week: string, w: Week): P.Recipe | nul
   // The page shows only training items, so the advice of a rest day goes in the line under the title too.
   const rest = (title: string, care: P.Item): P.Recipe => ({ date, week, type: 'custom', why: care.note ?? care.text, day: fullRest(week, title, care) });
   const run = (min: number, note?: string): P.Recipe => ({ date, week, type: 'weekday', am: null, pm: { kind: 'run', min, ...(note ? { note } : {}) } });
+  const tempo = (min: number): P.Recipe => ({ date, week, type: 'weekday', am: null, pm: { kind: 'run', min, tempo: true } });
   if (date <= '2027-01-03') return rest('Nghỉ hoàn toàn cho hết bệnh.', item('Cả ngày', 'care', 'Ngủ nhiều, uống nước đều. Không tập gì.',
     'Sốt từ 39 độ, tức ngực, khó thở hoặc nước tiểu nâu sẫm: đi cấp cứu ngay.'));
   if (date <= '2027-01-10') return rest('Nghỉ. Khỏe hẳn thì đi bộ nhẹ.', item('Khi rảnh', 'care', 'Đi bộ nhẹ 20 phút, nếu đã hết sốt và thấy khỏe hẳn.',
@@ -58,6 +59,10 @@ export function dalatDate(date: P.DayKey, week: string, w: Week): P.Recipe | nul
     case '2027-01-14': return run(30, 'Thật chậm. Thấy mệt lạ, tức ngực hoặc tim đập nhanh: dừng lại và đi khám.');
     case '2027-01-17': return run(40);
     case '2027-01-19': return run(40);
+    case '2027-01-28': return tempo(40);
+    case '2027-02-11': return tempo(50);
+    case '2027-02-25': return tempo(50);
+    case '2027-03-04': return tempo(40);
     case '2027-02-06': return rest('Mùng 1 Tết. Nghỉ.', item('Cả ngày', 'care', 'Nghỉ, chơi với gia đình.'));
     case '2027-02-19': return { date, week, type: 'weekday', am: null, pm: { kind: 'homeB', sets: 2, legs: false, note: 'Ngày mai lên núi 6 tiếng: hôm nay chỉ core. Soạn đồ: nước, gel, muối, nón, điện thoại sạc đầy.' } };
     case '2027-02-20': return { date, week, type: 'sunday', sun: { mountain: '6 tiếng' } };

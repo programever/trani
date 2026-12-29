@@ -400,8 +400,8 @@ test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
   assert.deepEqual(['2027-01-12', '2027-01-14', '2027-01-17'].map(k => dayOf(k).title), ['Chạy dễ 20 phút', 'Chạy dễ 30 phút', 'Chạy dễ 40 phút']);
   const titles: Record<string, RegExp> = {
     '2027-01-24': /^Chạy dài 1 tiếng 30 phút$/, '2027-01-31': /^Chạy dài 2 tiếng 30 phút$/, '2027-02-06': /Tết/,
-    '2027-02-07': /^Chạy dài 2 tiếng 30 phút$/, '2027-02-14': /Núi Dinh 4 - 5 tiếng/, '2027-02-20': /Núi Dinh 6 tiếng/,
-    '2027-02-21': /^Chạy dài 1 tiếng 30 phút$/, '2027-02-27': /Chạy đêm 5 tiếng 30 phút, bắt đầu 20:00/,
+    '2027-02-07': /^Chạy dài 3 tiếng$/, '2027-02-14': /Núi Dinh 5 tiếng/, '2027-02-20': /Núi Dinh 6 tiếng/,
+    '2027-02-21': /^Chạy dài 2 tiếng$/, '2027-02-11': /^Chạy đều mức vừa 50 phút$/, '2027-02-27': /Chạy đêm 5 tiếng 30 phút, bắt đầu 20:00/,
     '2027-03-07': /^Chạy dài 2 tiếng 30 phút$/, '2027-03-14': /^Chạy dài 1 tiếng 15 phút$/, '2027-03-19': /Dalat Ultra Trail/,
   };
   for (const [k, re] of Object.entries(titles)) assert.match(dayOf(k).title, re, k);
@@ -415,6 +415,11 @@ test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
   const tue = R.generate('2027-03-02', { done: new Set(['2027-02-27']), feels: new Map([['2027-02-27', 'cramp' as const]]) });
   assert.match(tue.why ?? '', /chuột rút/);
   assert.match(textOf(dayOf(P.RACE)), /CP10.*05:00/);
+  assert.match(textOf(dayOf(P.RACE)), /mục tiêu 21 tiếng, về đích 17:00/);
+  // a lighter tempo day says its new, shorter time
+  const soft = P.expand(R.generate('2027-02-11', { done: new Set(['2027-02-10']), feels: new Map([['2027-02-10', 'cramp' as const]]) }));
+  assert.equal(soft.title, 'Chạy đều mức vừa 40 phút');
+  assert.match(textOf(soft), /Chạy đều mức vừa 40 phút \(Z3\)/);
 });
 
 test('downhill training starts after the marathon (Iker, 2026-11-29)', () => {

@@ -97,17 +97,21 @@ change.
 | 28 Dec - 10 Jan | No training: Iker had a fever on race day. These days cannot be marked and never count as missed |
 | 11 - 17 Jan | Three easy runs: 20, 30 and 40 minutes |
 | 18 - 31 Jan | Normal weeks again, long run 1 h 30, then 2 h 30 |
-| 1 - 7 Feb (Tết) | Light, no training on 6 Feb, long run 2 h 30 on Sunday |
-| 8 - 14 Feb | Núi Dinh by day, 4 - 5 hours, on Sunday |
-| 15 - 21 Feb | Núi Dinh by day, 6 hours, on Saturday; easy run 1 h 30 on Sunday |
+| 1 - 7 Feb (Tết) | Light, no training on 6 Feb, long run 3 h on Sunday |
+| 8 - 14 Feb | Núi Dinh by day, 5 hours, on Sunday |
+| 15 - 21 Feb | Núi Dinh by day, 6 hours, on Saturday; easy run 2 h on Sunday with tired legs |
 | 22 - 28 Feb | The hardest week: night run in the park, Saturday 20:00, 5 h 30 |
 | 1 - 7 Mar | Less: long run 2 h 30 |
 | 8 - 14 Mar | Light: long run 1 h 15 |
 | 15 - 19 Mar | Rest, one easy run, then the race |
 
+The target is 21 hours (Iker, 2026-12-29). For it, the plan has four even runs at a
+medium speed (28 Jan, 11 Feb, 25 Feb, 4 Mar), because the first 50 km of the race are
+runnable. The race page has the times for 21 hours.
+
 If the fever stays longer, move the weeks by hand in `src/dalat.ts`. **To do before
-15 March 2027**, when the race tab opens: the race page has only the time limits.
-Add the station times, the gear list and the checklist.
+15 March 2027**, when the race tab opens: the race page has the times
+for only four points. Add the other stations, the gear list and the checklist.
 
 Iker's rules for the plan (written for the first race; the days at home, the free
 times and "no mountain at night" stay the same):

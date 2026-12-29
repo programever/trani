@@ -23,6 +23,9 @@ are listed here only when Alpha copies them in.
 - Iker set the target for Dalat Ultra Trail: finish in 21 hours (Saturday 20 March, 17:00).
 - Iker wants to jog today for recovery, two days after the race. Yesterday Iker still had a
   fever. Alpha asked about the fever first. The page is not changed yet.
+- Iker asked for a plan that supports 21 hours. Alpha kept the two weeks of rest and made
+  the later weeks stronger: longer long runs in February, two hours on the day after the
+  6 hours at Núi Dinh, four even runs at a medium speed, and a faster night run.
 
 ## 2026-12-28 (Monday)
 
