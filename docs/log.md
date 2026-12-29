@@ -26,6 +26,9 @@ are listed here only when Alpha copies them in.
 - Iker asked for a plan that supports 21 hours. Alpha kept the two weeks of rest and made
   the later weeks stronger: longer long runs in February, two hours on the day after the
   6 hours at Núi Dinh, four even runs at a medium speed, and a faster night run.
+- Morning temperature 36, no fever medicine. Throat and legs are fine, only a runny nose.
+- Iker wants to train this week. New week: walks and light core, an easy run of 20 minutes
+  on Thursday 31 December and 30 minutes on Sunday 3 January, only if the fever stays away.
 
 ## 2026-12-28 (Monday)
 

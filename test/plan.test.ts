@@ -393,11 +393,16 @@ test('every exercise has a video, and every video is used (Iker, 2026-10-22)', (
 });
 
 test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
-  for (let k = P.DALAT_FROM; k <= '2027-01-10'; k = P.addDays(k, 1)) {
-    assert.ok(!P.hasTraining(dayOf(k)), `${k}: no training after the fever`);
+  for (const k of [P.DALAT_FROM, ...P.windowKeys('2027-01-04', 0, 6)]) {
+    assert.ok(!P.hasTraining(dayOf(k)), `${k}: full rest`);
     assert.equal(plan.stateOf(k, '2027-02-01', new Set()), 'rest', `${k}: never counts as missed`);
   }
   assert.deepEqual(['2027-01-12', '2027-01-14', '2027-01-17'].map(k => dayOf(k).title), ['Chạy dễ 20 phút', 'Chạy dễ 30 phút', 'Chạy dễ 40 phút']);
+  // The first week starts slowly after the fever (Iker, 2026-12-29); a walk marks no jogging in Haba.
+  assert.deepEqual(P.windowKeys('2026-12-29', 0, 5).map(k => [dayOf(k).title, P.habaItems(dayOf(k)).join(' ')]), [
+    ['Đi bộ 20 phút', ''], ['Đi bộ 20 phút, core nhẹ', 'core'], ['Chạy dễ 20 phút', 'jog'],
+    ['Đi bộ 20 phút, core nhẹ', 'core'], ['Đi bộ 30 phút', ''], ['Chạy dễ 30 phút', 'jog']]);
+  assert.match(dayOf('2026-12-31').why ?? '', /37,5/);
   const titles: Record<string, RegExp> = {
     '2027-01-24': /^Chạy dài 1 tiếng 30 phút$/, '2027-01-31': /^Chạy dài 2 tiếng 30 phút$/, '2027-02-06': /Tết/,
     '2027-02-07': /^Chạy dài 3 tiếng$/, '2027-02-14': /Núi Dinh 5 tiếng/, '2027-02-20': /Núi Dinh 6 tiếng/,

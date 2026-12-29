@@ -94,7 +94,8 @@ change.
 
 | Week | Main work |
 |---|---|
-| 28 Dec - 10 Jan | No training: Iker had a fever on race day. These days cannot be marked and never count as missed |
+| 28 Dec - 3 Jan | Iker had a fever on race day. Walks and light core from 29 Dec, easy runs of 20 minutes on 31 Dec and 30 minutes on 3 Jan, only without fever |
+| 4 - 10 Jan | Rest. Alpha and Iker decide on 3 Jan if there is more to do. Full rest days cannot be marked and never count as missed |
 | 11 - 17 Jan | Three easy runs: 20, 30 and 40 minutes |
 | 18 - 31 Jan | Normal weeks again, long run 1 h 30, then 2 h 30 |
 | 1 - 7 Feb (Tết) | Light, no training on 6 Feb, long run 3 h on Sunday |

@@ -38,9 +38,9 @@ function fullRest(week: string, title: string, care: P.Item): P.Day {
   };
 }
 
-/** The days with no training: the two weeks after the first race, Tết, after the night run, before the race. */
+/** The days with no training: the day after the first race, the second week after it, Tết, after the night run, before the race. */
 export function isFullRest(date: P.DayKey): boolean {
-  return (date >= P.DALAT_FROM && date <= '2027-01-10') || ['2027-02-06', '2027-02-28', '2027-03-17', '2027-03-18'].includes(date);
+  return date === P.DALAT_FROM || (date >= '2027-01-04' && date <= '2027-01-10') || ['2027-02-06', '2027-02-28', '2027-03-17', '2027-03-18'].includes(date);
 }
 
 /** The dates of the Đà Lạt plan that do not follow the normal week, or null. */
@@ -50,6 +50,23 @@ export function dalatDate(date: P.DayKey, week: string, w: Week): P.Recipe | nul
   const rest = (title: string, care: P.Item): P.Recipe => ({ date, week, type: 'custom', why: care.note ?? care.text, day: fullRest(week, title, care) });
   const run = (min: number, note?: string): P.Recipe => ({ date, week, type: 'weekday', am: null, pm: { kind: 'run', min, ...(note ? { note } : {}) } });
   const tempo = (min: number): P.Recipe => ({ date, week, type: 'weekday', am: null, pm: { kind: 'run', min, tempo: true } });
+  // The first week, changed on 2026-12-29: no fever any more (36 degrees), and Iker wants to start. Walks and light core
+  // first, the first easy run on Thursday, only when the fever does not come back.
+  const walk = (min: number, core: boolean): P.Recipe => ({ date, week, type: 'weekday',
+    title: core ? `Đi bộ ${min} phút, core nhẹ` : `Đi bộ ${min} phút`,
+    why: 'Sốt lại (từ 37,5 độ), ho sâu hoặc mệt lạ: nghỉ, không tập.',
+    am: core ? { core: 1, text: 'Core nhẹ ở nhà, mỗi bài 1 hiệp.', note: 'Làm chậm. Không cố.' } : null,
+    pm: { kind: 'run', min, text: `Đi bộ ${min} phút, chậm và thoải mái.`, note: 'Đường bằng. Chưa chạy hôm nay.' } });
+  const firstRun = (min: number, why: string): P.Recipe => ({ date, week, type: 'weekday', why, am: null,
+    pm: { kind: 'run', min, note: 'Thật chậm, nói chuyện được cả câu. Tức ngực, chóng mặt hoặc tim đập nhanh lạ: dừng ngay và đi khám.' } });
+  switch (date) {
+    case '2026-12-29': return walk(20, false);
+    case '2026-12-30': return walk(20, true);
+    case '2026-12-31': return firstRun(20, 'Chỉ chạy nếu thứ Ba và thứ Tư đều dưới 37,5 độ và thấy khỏe. Nếu không: nghỉ.');
+    case '2027-01-01': return walk(20, true);
+    case '2027-01-02': return walk(30, false);
+    case '2027-01-03': return firstRun(30, 'Chỉ chạy nếu buổi thứ Năm thấy khỏe và không sốt lại.');
+  }
   if (date <= '2027-01-03') return rest('Nghỉ hoàn toàn cho hết bệnh.', item('Cả ngày', 'care', 'Ngủ nhiều, uống nước đều. Không tập gì.',
     'Sốt từ 39 độ, tức ngực, khó thở hoặc nước tiểu nâu sẫm: đi cấp cứu ngay.'));
   if (date <= '2027-01-10') return rest('Nghỉ. Khỏe hẳn thì đi bộ nhẹ.', item('Khi rảnh', 'care', 'Đi bộ nhẹ 20 phút, nếu đã hết sốt và thấy khỏe hẳn.',

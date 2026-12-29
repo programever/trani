@@ -1,54 +1,12 @@
 {
   "date": "2027-01-03",
   "week": "Đà Lạt · hồi phục 1",
-  "type": "custom",
-  "why": "Sốt từ 39 độ, tức ngực, khó thở hoặc nước tiểu nâu sẫm: đi cấp cứu ngay.",
-  "day": {
-    "kind": "rest",
-    "title": "Nghỉ hoàn toàn cho hết bệnh.",
-    "week": "Đà Lạt · hồi phục 1",
-    "sections": [
-      {
-        "name": "Sáng",
-        "items": [
-          {
-            "time": "7:30",
-            "tag": "eat",
-            "text": "Ăn sáng vừa: tinh bột và đạm."
-          }
-        ]
-      },
-      {
-        "name": "Trưa",
-        "items": [
-          {
-            "time": "12:00",
-            "tag": "eat",
-            "text": "Ăn trưa vừa: tinh bột, đạm và rau."
-          },
-          {
-            "time": "Cả ngày",
-            "tag": "care",
-            "text": "Ngủ nhiều, uống nước đều. Không tập gì.",
-            "note": "Sốt từ 39 độ, tức ngực, khó thở hoặc nước tiểu nâu sẫm: đi cấp cứu ngay."
-          }
-        ]
-      },
-      {
-        "name": "Tối",
-        "items": [
-          {
-            "time": "19:00",
-            "tag": "eat",
-            "text": "Ăn tối vừa: tinh bột, đạm và rau."
-          },
-          {
-            "time": "22:00",
-            "tag": "care",
-            "text": "Đi ngủ. Ngủ đủ 8 tiếng."
-          }
-        ]
-      }
-    ]
+  "type": "weekday",
+  "why": "Chỉ chạy nếu buổi thứ Năm thấy khỏe và không sốt lại.",
+  "am": null,
+  "pm": {
+    "kind": "run",
+    "min": 30,
+    "note": "Thật chậm, nói chuyện được cả câu. Tức ngực, chóng mặt hoặc tim đập nhanh lạ: dừng ngay và đi khám."
   }
 }
