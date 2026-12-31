@@ -18,6 +18,12 @@ are listed here only when Alpha copies them in.
 
 ---
 
+## 2026-12-31 (Thursday)
+
+- Iker told Alpha: running since Tuesday 29 December, not only walking as planned. On the
+  page both Tuesday and Wednesday are marked "Dễ" (easy). The distance, the time and the
+  temperatures are not known yet.
+
 ## 2026-12-29 (Tuesday)
 
 - Iker set the target for Dalat Ultra Trail: finish in 21 hours (Saturday 20 March, 17:00).
