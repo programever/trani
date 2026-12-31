@@ -6,7 +6,8 @@
 export type VideoKey =
   | 'plank' | 'side' | 'deadbug' | 'birddog' | 'bridge' | 'bandbridge'
   | 'stepup' | 'split' | 'bandsquat' | 'sidewalk' | 'calf'
-  | 'bentcalf' | 'stepdown';
+  | 'bentcalf' | 'stepdown'
+  | 'planklift' | 'sidelift' | 'onebridge';
 
 /** id: the YouTube video id. name: the exercise as the plan calls it. by: the channel. note: what to look at. */
 export interface Video { id: string; name: string; by: string; note: string }
@@ -18,6 +19,10 @@ export const VIDEOS: Record<VideoKey, Video> = {
   birddog: { id: 'ZdAHe9_HeEw', name: 'Bird Dog', by: 'NASM', note: 'Xem: lưng phẳng, tay và chân đối nhau duỗi thẳng, hông không xoay.' },
   bridge: { id: 'n6JiF2jp2Ns', name: 'Glute Bridge', by: 'Elixan Health', note: 'Xem: đẩy gót chân, siết mông, không ưỡn lưng.' },
   bandbridge: { id: '91uayvdKAQY', name: 'Glute Bridge với dây ngắn', by: 'Fitwirr', note: 'Xem: dây ngay trên gối, hai gối đẩy ra ngoài suốt bài.' },
+  // The harder core, 8 February to 7 March 2027 (Iker, 2026-12-31).
+  planklift: { id: 'yzUyHoNtfJ8', name: 'Plank nhấc chân', by: 'Teladoc Health', note: 'Xem: người thẳng như plank thường, nhấc từng chân lên một chút, hông không xoay.' },
+  sidelift: { id: 'ZR84WQVhdIE', name: 'Plank nghiêng nhấc chân', by: 'Endurance Physio', note: 'Xem: hông giữ cao, nâng chân trên lên chậm, rồi hạ xuống chậm.' },
+  onebridge: { id: '3NXv0Nany-Q', name: 'Glute Bridge một chân', by: 'Orillia Sports Medicine', note: 'Xem: một chân duỗi thẳng, hai đùi song song, đẩy gót chân kia, hông ngang.' },
   stepup: { id: 'URHdW9js6DM', name: 'Bước lên bậc (Step-up)', by: 'NASM', note: 'Xem: cả bàn chân trên bậc, đẩy lên bằng chân trên, chân dưới không bật.' },
   split: { id: 'VPhhE6bBzZE', name: 'Bulgarian Split Squat', by: 'Jack Hanrahan Fitness', note: 'Xem: chân sau gác lên ghế, hạ chậm, gối trước hướng theo mũi chân.' },
   bandsquat: { id: 'GiHdZ518VIE', name: 'Squat với dây dài', by: 'Horton Barbell', note: 'Xem: đứng lên dây, ngồi xuống như ngồi ghế, lưng thẳng, ngực mở.' },
@@ -29,7 +34,7 @@ export const VIDEOS: Record<VideoKey, Video> = {
 
 /** The order on the tab: the core first, then the legs (session A), then the calves (session B). */
 export const GROUPS: readonly { name: string; keys: readonly VideoKey[] }[] = [
-  { name: 'Core', keys: ['plank', 'side', 'deadbug', 'birddog', 'bridge', 'bandbridge'] },
+  { name: 'Core', keys: ['plank', 'side', 'deadbug', 'birddog', 'bridge', 'bandbridge', 'planklift', 'sidelift', 'onebridge'] },
   { name: 'Bài ở nhà A: chân', keys: ['stepup', 'split', 'stepdown', 'bandsquat', 'sidewalk', 'calf'] },
   { name: 'Bài ở nhà B: bắp chân', keys: ['bentcalf'] },
 ];

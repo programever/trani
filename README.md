@@ -110,6 +110,11 @@ The target is 21 hours (Iker, 2026-12-29). For it, the plan has four even runs a
 medium speed (28 Jan, 11 Feb, 25 Feb, 4 Mar), because the first 50 km of the race are
 runnable. The race page has the times for 21 hours.
 
+From 8 February to 7 March the core is harder (Iker, 2026-12-31): plank with a foot
+lift, side plank with a leg lift, and the glute bridge on one leg. Dead bug and bird dog
+stay the same. From 8 March it is the easy set again. The dates are in `src/plan.ts`
+(`HARD_CORE_FROM`, `HARD_CORE_TO`).
+
 If the fever stays longer, move the weeks by hand in `src/dalat.ts`. **To do before
 15 March 2027**, when the race tab opens: the race page has the times
 for only four points. Add the other stations, the gear list and the checklist.
@@ -309,7 +314,7 @@ nothing is counted twice. The code is `src/haba-mark.ts`, a copy of
 | `tools/next-day.ts` | Writes the recipe files of today and the next seven days (reads Firestore for done days and feels). |
 | `tools/daily.sh` | The morning run: next-day, test, build, commit, push. Started by the user timer `trani.timer` on Alpha's box. |
 | `tools/gen-days.mjs` | Collects `days/*.json` into `src/days.generated.ts`. Run by `npm run check` and `npm run build`. |
-| `tools/make-voice.mjs` | Makes the voice with edge-tts (Microsoft's free voice, `vi-VN-HoaiMyNeural`, like Rebo) and ffmpeg. Run it after changing a line in `src/guide.ts`; the tests fail until you do. It asks the service only once, for all 30 lines together: the free service refuses for a long time when asked many times in a row. |
+| `tools/make-voice.mjs` | Makes the voice with edge-tts (Microsoft's free voice, `vi-VN-HoaiMyNeural`, like Rebo) and ffmpeg. Run it after changing a line in `src/guide.ts`; the tests fail until you do. It asks the service only once, for all 33 lines together: the free service refuses for a long time when asked many times in a row. |
 | `src/manifest.webmanifest`, `src/icon*` | Home-screen icon and app name. |
 | `test/plan.test.ts` | Tests for the plan, the rules, the day files and the voice guide. |
 | `test/browser.test.ts` | Test of the whole page in a headless browser against the real database. It marks one day that is not done yet and puts it back. |

@@ -25,6 +25,7 @@ are listed here only when Alpha copies them in.
   temperatures are not known yet.
 - Later the same day Iker said: back to normal. Alpha replaced the rest week of 4 - 10
   January with easy runs (30, 40, 50 minutes) and made the week after it longer.
+- Iker said yes to three harder core exercises from 8 February to 7 March.
 
 ## 2026-12-29 (Tuesday)
 

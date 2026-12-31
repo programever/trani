@@ -337,7 +337,7 @@ test('voice guide: timings of one set', () => {
 });
 
 test('voice guide: every core exercise has one, and every line it says is in voice.mp3', () => {
-  assert.equal(Object.keys(G.VOICE_LINES).length, 30, '30 lines, no near copies (Iker, 2026-10-21)');
+  assert.equal(Object.keys(G.VOICE_LINES).length, 33, '33 lines, no near copies (Iker, 2026-10-21)');
   assert.deepEqual(VOICE_TEXT, G.VOICE_LINES, 'the voice file is out of date: run node tools/make-voice.mjs');
   let n = 0;
   for (const k of allDays()) {
@@ -426,6 +426,20 @@ test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
   const soft = P.expand(R.generate('2027-02-11', { done: new Set(['2027-02-10']), feels: new Map([['2027-02-10', 'cramp' as const]]) }));
   assert.equal(soft.title, 'Chạy đều mức vừa 40 phút');
   assert.match(textOf(soft), /Chạy đều mức vừa 40 phút \(Z3\)/);
+});
+
+test('the harder core from 8 February to 7 March (Iker, 2026-12-31)', () => {
+  const hard = ['planklift', 'sidelift', 'onebridge'];
+  const seen = (k: P.DayKey) => stepsOf(dayOf(k)).flatMap(x => x.guide ? [x.guide.ex as string] : []);
+  for (const k of allDays()) for (const ex of seen(k)) {
+    if (hard.includes(ex)) assert.ok(k >= '2027-02-08' && k <= '2027-03-07', `${k}: ${ex} outside its weeks`);
+    if (['plank', 'side', 'bridge', 'bandbridge'].includes(ex)) assert.ok(k < '2027-02-08' || k > '2027-03-07', `${k}: old ${ex}`);
+  }
+  assert.deepEqual(seen('2027-02-08'), ['planklift', 'sidelift', 'deadbug', 'birddog', 'onebridge'], 'Monday');
+  assert.deepEqual(seen('2027-02-10'), ['planklift', 'sidelift', 'deadbug'], 'Wednesday');
+  assert.deepEqual(seen('2027-02-12'), ['planklift', 'sidelift', 'deadbug', 'birddog', 'onebridge'], 'Friday');
+  assert.deepEqual(seen('2027-03-08'), ['plank', 'side', 'deadbug', 'birddog', 'bridge'], 'the easy set again');
+  assert.ok(G.cues({ ex: 'sidelift', sets: 1, hold: 25 }, 1).some(c => c.clip === 'switch'), 'both sides');
 });
 
 test('downhill training starts after the marathon (Iker, 2026-11-29)', () => {

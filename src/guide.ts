@@ -6,7 +6,8 @@
 // then either counts the seconds down (plank) or counts every repetition at a steady pace.
 
 /** The core exercises that have a voice guide. */
-export type Ex = 'plank' | 'side' | 'deadbug' | 'birddog' | 'bridge' | 'bandbridge';
+export type Ex = 'plank' | 'side' | 'deadbug' | 'birddog' | 'bridge' | 'bandbridge'
+  | 'planklift' | 'sidelift' | 'onebridge';   // the harder core for Đà Lạt (Iker, 2026-12-31)
 
 /** hold: seconds to hold (side: per side). reps and pace: count reps, one every `pace` seconds. */
 export interface Guide { ex: Ex; sets: number; hold?: number; reps?: number; pace?: number }
@@ -20,21 +21,24 @@ const NUMBERS = ['một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám',
 const NAMES: Record<Ex, string> = {
   plank: 'Plank thẳng', side: 'Plank nghiêng', deadbug: 'Dead Bug', birddog: 'Bird Dog',
   bridge: 'Glute Bridge', bandbridge: 'Glute Bridge với dây',
+  planklift: 'Plank nhấc chân', sidelift: 'Plank nghiêng nhấc chân', onebridge: 'Glute Bridge một chân',
 };
-const ALTERNATE: readonly Ex[] = ['deadbug', 'birddog'];
+const ALTERNATE: readonly Ex[] = ['deadbug', 'birddog', 'onebridge'];
+/** Held on one side, then on the other. */
+const SIDES: readonly Ex[] = ['side', 'sidelift'];
 export const MAX_COUNT = 20;
 
 function cap(s: string): string { return s.charAt(0).toUpperCase() + s.slice(1); }
 
 /**
- * Every line the voice can say, by id: 30 lines (Iker, 2026-10-21: no near copies). The voice does not say the set
+ * Every line the voice can say, by id: 33 lines (Iker, 2026-10-21: no near copies). The voice does not say the set
  * number; the screen shows it. Each line is ONE sentence: tools/make-voice.mjs asks for all lines at once and cuts
  * the sound where each sentence ends.
  */
 export const VOICE_LINES: Record<string, string> = (() => {
   const out: Record<string, string> = {};
   for (const ex of Object.keys(NAMES) as Ex[]) {
-    const extra = ex === 'side' ? ', bên trái trước' : ALTERNATE.includes(ex) ? ', đổi bên mỗi lần' : '';
+    const extra = SIDES.includes(ex) ? ', bên trái trước' : ALTERNATE.includes(ex) ? ', đổi bên mỗi lần' : '';
     out[ex] = `${NAMES[ex]}${extra}, vào tư thế.`;
   }
   NUMBERS.forEach((n, i) => { out[`n${i + 1}`] = cap(n) + '.'; });
@@ -72,10 +76,10 @@ export function cues(g: Guide, set: number): Cue[] {
   const out: Cue[] = [{ at: 0, clip: g.ex, big: '', small: 'Vào tư thế' }];
   let end: number;
   if (g.hold) {
-    const first = g.ex === 'side' ? 'Bên trái' : name;
+    const first = SIDES.includes(g.ex) ? 'Bên trái' : name;
     out.push(...countIn(LEAD, first), ...holdCues(LEAD, g.hold, first));
     end = LEAD + g.hold;
-    if (g.ex === 'side') {
+    if (SIDES.includes(g.ex)) {
       out.push({ at: end, clip: 'switch', big: '', small: 'Đổi bên' }, ...countIn(end + 5, 'Bên phải'), ...holdCues(end + 5, g.hold, 'Bên phải'));
       end = end + 5 + g.hold;
     }

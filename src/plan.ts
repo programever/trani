@@ -217,14 +217,51 @@ export function weekIndex(key: DayKey): number {
 const plankSec = (key: DayKey): number => PLANK_SEC[weekIndex(key)] ?? 30;
 const sideSec = (key: DayKey): number => SIDE_SEC[weekIndex(key)] ?? 20;
 
+/** The harder core for Đà Lạt: from 8 February to 7 March 2027, then the easy set again (Iker, 2026-12-31). */
+export const HARD_CORE_FROM: DayKey = '2027-02-08';
+export const HARD_CORE_TO: DayKey = '2027-03-07';
+export const hardCore = (key: DayKey): boolean => key >= HARD_CORE_FROM && key <= HARD_CORE_TO;
+const BACK_TO_OLD = 'Đau lưng, vai hoặc gối: làm lại bài cũ, không nhấc chân.';
+const PLANK_LIFT = [
+  'Vào tư thế plank thẳng như thường: khuỷu tay ngay dưới vai, người thẳng một đường.',
+  'Nhấc chân phải lên khoảng một gang tay, gối thẳng. Giữ 2 giây, rồi hạ xuống nhẹ.',
+  'Đổi sang chân trái. Đổi chân đều đến khi hết giờ.',
+  'Hông không xoay, không nhún lên xuống. Siết bụng và mông.',
+  BACK_TO_OLD,
+];
+const SIDE_LIFT = [
+  'Vào tư thế plank nghiêng như thường: khuỷu tay ngay dưới vai, hông nâng cao.',
+  'Nâng chân trên lên chậm, khoảng hai gang tay. Giữ 1 giây, rồi hạ xuống chậm.',
+  'Lặp lại đến khi hết giờ, rồi đổi bên.',
+  'Mũi chân hướng ra trước, không xoay lên trần nhà. Hông không xệ xuống.',
+  'Mỏi ở mông bên dưới là đúng. Cơ này giữ hông và gối vững khi chạy.',
+  BACK_TO_OLD,
+];
+const ONE_BRIDGE = [
+  'Nằm ngửa, co gối, hai gót chân gần mông.',
+  'Duỗi thẳng một chân, hai đùi song song với nhau.',
+  'Đẩy gót chân còn lại xuống sàn, siết mông, nâng hông lên. Giữ 2 giây, rồi hạ xuống chậm.',
+  'Mỗi lần đổi một chân: lần này chân phải, lần sau chân trái.',
+  'Hông ngang, không nghiêng về một bên. Bị chuột rút sau đùi: đưa gót chân lại gần mông hơn.',
+  BACK_TO_OLD,
+];
+/** The three exercises that get harder, or their normal version. sets: plank and bridge; sideSets: side plank. */
+const plankStep = (name: string, sets: number, key: DayKey): Step => hardCore(key)
+  ? { name: `${name}Plank nhấc chân`, dose: `${sets} x ${plankSec(key)} giây`, note: PLANK_LIFT, video: 'planklift', guide: { ex: 'planklift', sets, hold: plankSec(key) } }
+  : { name: name ? `${name}Plank` : 'Plank thẳng', dose: `${sets} x ${plankSec(key)} giây`, note: PLANK, video: 'plank', guide: { ex: 'plank', sets, hold: plankSec(key) } };
+const sideStep = (name: string, sets: number, key: DayKey): Step => hardCore(key)
+  ? { name: `${name}Plank nghiêng nhấc chân`, dose: `${sets} x ${sideSec(key)} giây mỗi bên`, note: SIDE_LIFT, video: 'sidelift', guide: { ex: 'sidelift', sets, hold: sideSec(key) } }
+  : { name: name ? `${name}Plank nghiêng` : 'Plank nghiêng (Side Plank)', dose: `${sets} x ${sideSec(key)} giây mỗi bên`, note: SIDE_PLANK, video: 'side', guide: { ex: 'side', sets, hold: sideSec(key) } };
+const oneBridge = (name: string, sets: number): Step => (
+  { name: `${name}Glute Bridge một chân`, dose: `${sets} x 10 mỗi chân`, note: ONE_BRIDGE, video: 'onebridge', guide: { ex: 'onebridge', sets, reps: 20, pace: PACE_BRIDGE } });
+
 function core(sets: number, key: DayKey): Step[] {
   return [
-    { name: 'Plank thẳng', dose: `${sets} x ${plankSec(key)} giây`, note: PLANK, video: 'plank', guide: { ex: 'plank', sets, hold: plankSec(key) } },
-    { name: 'Plank nghiêng (Side Plank)', dose: `${sets} x ${sideSec(key)} giây mỗi bên`, note: SIDE_PLANK, video: 'side',
-      guide: { ex: 'side', sets, hold: sideSec(key) } },
+    plankStep('', sets, key),
+    sideStep('', sets, key),
     { name: 'Dead Bug', dose: `${sets} x 10 mỗi bên`, note: DEAD_BUG, video: 'deadbug', guide: { ex: 'deadbug', sets, reps: 20, pace: PACE_HOLD } },
     { name: 'Bird Dog', dose: `${sets} x 10 mỗi bên`, note: BIRD_DOG, video: 'birddog', guide: { ex: 'birddog', sets, reps: 20, pace: PACE_HOLD } },
-    { name: 'Glute Bridge', dose: `${sets} x 15`, note: BRIDGE, video: 'bridge', guide: { ex: 'bridge', sets, reps: 15, pace: PACE_BRIDGE } },
+    hardCore(key) ? oneBridge('', sets) : { name: 'Glute Bridge', dose: `${sets} x 15`, note: BRIDGE, video: 'bridge', guide: { ex: 'bridge', sets, reps: 15, pace: PACE_BRIDGE } },
   ];
 }
 
@@ -346,8 +383,8 @@ function homeA(sets: number, key: DayKey): Step[] {
     { name: 'Squat với dây dài', dose: `${sets} x 15`, note: BAND_SQUAT, video: 'bandsquat' },
     { name: 'Bước ngang với dây ngắn', dose: `${sets} lần x 10 bước mỗi bên`, note: SIDE_WALK, video: 'sidewalk' },
     { name: 'Nhón gót một chân trên bậc thang', dose: `${sets} x 12 mỗi chân`, note: CALF, video: 'calf' },
-    { name: 'Core: Plank', dose: `${sets} x ${plankSec(key)} giây`, note: PLANK, video: 'plank', guide: { ex: 'plank', sets, hold: plankSec(key) } },
-    { name: 'Core: Plank nghiêng', dose: `${c} x ${sideSec(key)} giây mỗi bên`, note: SIDE_PLANK, video: 'side', guide: { ex: 'side', sets: c, hold: sideSec(key) } },
+    plankStep('Core: ', sets, key),
+    sideStep('Core: ', c, key),
     { name: 'Core: Dead Bug', dose: `${c} x 10 mỗi bên`, note: DEAD_BUG, video: 'deadbug', guide: { ex: 'deadbug', sets: c, reps: 20, pace: PACE_HOLD } },
   ];
 }
@@ -372,11 +409,11 @@ function homeB(sets: number, withLegs: boolean, key: DayKey): Step[] {
     { name: 'Nhón gót gối gập', dose: `${sets} x 15 mỗi chân`, note: BENT_CALF, video: 'bentcalf' },
   );
   steps.push(
-    { name: 'Core: Plank', dose: `${sets} x ${plankSec(key)} giây`, note: PLANK, video: 'plank', guide: { ex: 'plank', sets, hold: plankSec(key) } },
-    { name: 'Core: Plank nghiêng', dose: `${sets} x ${sideSec(key)} giây mỗi bên`, note: SIDE_PLANK, video: 'side', guide: { ex: 'side', sets, hold: sideSec(key) } },
+    plankStep('Core: ', sets, key),
+    sideStep('Core: ', sets, key),
     { name: 'Core: Dead Bug', dose: `${sets} x 10 mỗi bên`, note: DEAD_BUG, video: 'deadbug', guide: { ex: 'deadbug', sets, reps: 20, pace: PACE_HOLD } },
     { name: 'Core: Bird Dog', dose: `${sets} x 10 mỗi bên`, note: BIRD_DOG, video: 'birddog', guide: { ex: 'birddog', sets, reps: 20, pace: PACE_HOLD } },
-    { name: 'Core: Glute Bridge với dây ngắn', dose: `${sets} x 15`, note: BAND_BRIDGE, video: 'bandbridge', guide: { ex: 'bandbridge', sets, reps: 15, pace: PACE_BRIDGE } },
+    hardCore(key) ? oneBridge('Core: ', sets) : { name: 'Core: Glute Bridge với dây ngắn', dose: `${sets} x 15`, note: BAND_BRIDGE, video: 'bandbridge', guide: { ex: 'bandbridge', sets, reps: 15, pace: PACE_BRIDGE } },
   );
   return steps;
 }
