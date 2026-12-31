@@ -11,8 +11,8 @@ const REST = { am: [], amMin: 0, reps: 0, work: 0, steady: 0, pack: 0, sets: 1, 
 /** One row per week, from 28 Dec 2026 to the week of the race. They follow the 10 weeks of the first race. */
 export const DALAT_WEEKS: readonly Week[] = [
   { ...REST, label: 'Đà Lạt · hồi phục 1' },
-  { ...REST, label: 'Đà Lạt · hồi phục 2' },
-  { ...REST, label: 'Đà Lạt · chạy lại' },
+  { ...REST, label: 'Đà Lạt · chạy lại 1', sets: 2 },
+  { ...REST, label: 'Đà Lạt · chạy lại 2', sets: 2 },
   { label: 'Đà Lạt · tập đều lại 1', am: [], amMin: 0, reps: 0, work: 0, steady: 30, pack: 0, sets: 2, sat: 40, sun: { long: 90 } },
   { label: 'Đà Lạt · tập đều lại 2', am: [1], amMin: 30, reps: 5, work: 3, steady: 35, pack: 0, sets: 3, sat: 60, sun: { long: 150 } },
   { label: 'Đà Lạt · tuần Tết, tập nhẹ', am: [], amMin: 0, reps: 4, work: 3, steady: 30, pack: 0, sets: 2, sat: 0, sun: { long: 180 } },
@@ -38,9 +38,9 @@ function fullRest(week: string, title: string, care: P.Item): P.Day {
   };
 }
 
-/** The days with no training: the day after the first race, the second week after it, Tết, after the night run, before the race. */
+/** The days with no training: the day after the first race, Tết, after the night run, before the race. */
 export function isFullRest(date: P.DayKey): boolean {
-  return date === P.DALAT_FROM || (date >= '2027-01-04' && date <= '2027-01-10') || ['2027-02-06', '2027-02-28', '2027-03-17', '2027-03-18'].includes(date);
+  return date === P.DALAT_FROM || ['2027-02-06', '2027-02-28', '2027-03-17', '2027-03-18'].includes(date);
 }
 
 /** The dates of the Đà Lạt plan that do not follow the normal week, or null. */
@@ -69,12 +69,17 @@ export function dalatDate(date: P.DayKey, week: string, w: Week): P.Recipe | nul
   }
   if (date <= '2027-01-03') return rest('Nghỉ hoàn toàn cho hết bệnh.', item('Cả ngày', 'care', 'Ngủ nhiều, uống nước đều. Không tập gì.',
     'Sốt từ 39 độ, tức ngực, khó thở hoặc nước tiểu nâu sẫm: đi cấp cứu ngay.'));
-  if (date <= '2027-01-10') return rest('Nghỉ. Khỏe hẳn thì đi bộ nhẹ.', item('Khi rảnh', 'care', 'Đi bộ nhẹ 20 phút, nếu đã hết sốt và thấy khỏe hẳn.',
-    'Còn sốt, còn ho hoặc còn mệt: nghỉ tiếp và báo Alpha để lùi lịch.'));
+  // 4 - 17 January: easy runs only. It was a rest week first; Iker is back to normal (2026-12-31).
+  const easy = 'Chỉ chạy dễ. Thấy mệt lạ, tức ngực hoặc tim đập nhanh: dừng lại và đi khám.';
   switch (date) {
-    case '2027-01-12': return run(20, 'Buổi chạy đầu tiên sau khi bệnh. Thật chậm. Thấy mệt lạ, tức ngực hoặc tim đập nhanh: dừng lại và đi khám.');
-    case '2027-01-14': return run(30, 'Thật chậm. Thấy mệt lạ, tức ngực hoặc tim đập nhanh: dừng lại và đi khám.');
-    case '2027-01-17': return run(40);
+    case '2027-01-05': return run(30, easy);
+    case '2027-01-07': return run(40, easy);
+    case '2027-01-09': return walk(30, false);
+    case '2027-01-10': return run(50, easy);
+    case '2027-01-12': return run(40, easy);
+    case '2027-01-14': return run(40, easy);
+    case '2027-01-16': return run(30, easy);
+    case '2027-01-17': return run(60, easy);
     case '2027-01-19': return run(40);
     case '2027-01-28': return tempo(40);
     case '2027-02-11': return tempo(50);
@@ -93,7 +98,7 @@ export function dalatDate(date: P.DayKey, week: string, w: Week): P.Recipe | nul
     case P.RACE: return { date, week, type: 'race' };
   }
   // The other days of the weeks with almost no training: core only.
-  if (!w.steady) return { date, week, type: 'rest', coreSets: 1 };
+  if (!w.steady) return { date, week, type: 'rest', coreSets: w.sets };
   if (P.weekday(date) === 0) return { date, week, type: 'rest', coreSets: w.sets };
   return null;
 }

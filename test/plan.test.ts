@@ -393,11 +393,12 @@ test('every exercise has a video, and every video is used (Iker, 2026-10-22)', (
 });
 
 test('the plan for Đà Lạt (Iker, 2026-12-28)', () => {
-  for (const k of [P.DALAT_FROM, ...P.windowKeys('2027-01-04', 0, 6)]) {
+  for (const k of [P.DALAT_FROM]) {
     assert.ok(!P.hasTraining(dayOf(k)), `${k}: full rest`);
     assert.equal(plan.stateOf(k, '2027-02-01', new Set()), 'rest', `${k}: never counts as missed`);
   }
-  assert.deepEqual(['2027-01-12', '2027-01-14', '2027-01-17'].map(k => dayOf(k).title), ['Chạy dễ 20 phút', 'Chạy dễ 30 phút', 'Chạy dễ 40 phút']);
+  assert.deepEqual(['2027-01-05', '2027-01-07', '2027-01-10', '2027-01-12', '2027-01-14', '2027-01-16', '2027-01-17'].map(k => dayOf(k).title),
+    [30, 40, 50, 40, 40, 30, 60].map(m => `Chạy dễ ${P.dur(m)}`));
   // The first week starts slowly after the fever (Iker, 2026-12-29); a walk marks no jogging in Haba.
   assert.deepEqual(P.windowKeys('2026-12-29', 0, 5).map(k => [dayOf(k).title, P.habaItems(dayOf(k)).join(' ')]), [
     ['Đi bộ 20 phút', ''], ['Đi bộ 20 phút, core nhẹ', 'core'], ['Chạy dễ 20 phút', 'jog'],

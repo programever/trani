@@ -23,6 +23,8 @@ are listed here only when Alpha copies them in.
 - Iker told Alpha: running since Tuesday 29 December, not only walking as planned. On the
   page both Tuesday and Wednesday are marked "Dễ" (easy). The distance, the time and the
   temperatures are not known yet.
+- Later the same day Iker said: back to normal. Alpha replaced the rest week of 4 - 10
+  January with easy runs (30, 40, 50 minutes) and made the week after it longer.
 
 ## 2026-12-29 (Tuesday)
 

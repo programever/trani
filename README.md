@@ -95,8 +95,8 @@ change.
 | Week | Main work |
 |---|---|
 | 28 Dec - 3 Jan | Iker had a fever on race day. Walks and light core from 29 Dec, easy runs of 20 minutes on 31 Dec and 30 minutes on 3 Jan, only without fever |
-| 4 - 10 Jan | Rest. Alpha and Iker decide on 3 Jan if there is more to do. Full rest days cannot be marked and never count as missed |
-| 11 - 17 Jan | Three easy runs: 20, 30 and 40 minutes |
+| 4 - 10 Jan | Easy runs of 30, 40 and 50 minutes, light core (Iker is back to normal, 2026-12-31) |
+| 11 - 17 Jan | Four easy runs: 40, 40, 30 and 60 minutes, light core |
 | 18 - 31 Jan | Normal weeks again, long run 1 h 30, then 2 h 30 |
 | 1 - 7 Feb (Tết) | Light, no training on 6 Feb, long run 3 h on Sunday |
 | 8 - 14 Feb | Núi Dinh by day, 5 hours, on Sunday |
