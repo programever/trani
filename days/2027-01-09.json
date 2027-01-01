@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-09",
+  "week": "Đà Lạt · chạy lại 1",
+  "type": "weekday",
+  "title": "Đi bộ 30 phút",
+  "why": "Sốt lại (từ 37,5 độ), ho sâu hoặc mệt lạ: nghỉ, không tập.",
+  "am": null,
+  "pm": {
+    "kind": "run",
+    "min": 30,
+    "text": "Đi bộ 30 phút, chậm và thoải mái.",
+    "note": "Đường bằng. Chưa chạy hôm nay."
+  }
+}
